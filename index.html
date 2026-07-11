@@ -4,6 +4,56 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AZ Music Studios — Recording Studio in Montreal</title>
+  <meta name="description" content="Montreal recording studio for pro recording, mixing, mastering & production. 20M+ streams, 5.0-star rated, founded 2016 by Anthony Zappavigna. Book a session.">
+  <meta property="og:title" content="AZ Music Studios — Recording Studio in Montreal">
+  <meta property="og:description" content="Pro recording, mixing, mastering & production. 20M+ streams, 5-star rated.">
+  <meta property="og:image" content="https://www.azmusicstudios.com/Images/Wide%202.jpg">
+  <meta property="og:url" content="https://www.azmusicstudios.com/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "AZ Music Studios",
+    "description": "Professional recording, mixing, mastering and music production studio in Montreal, founded in 2016 by producer and engineer Anthony Zappavigna.",
+    "url": "https://www.azmusicstudios.com/",
+    "logo": "https://www.azmusicstudios.com/Brand_assets/Logo-White.png",
+    "image": "https://www.azmusicstudios.com/Images/Wide%202.jpg",
+    "email": "azmusicstudios1@gmail.com",
+    "telephone": "+1-438-398-2439",
+    "priceRange": "$$",
+    "foundingDate": "2016",
+    "founder": {
+      "@type": "Person",
+      "name": "Anthony Zappavigna"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Montreal",
+      "addressRegion": "QC",
+      "addressCountry": "CA"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "09:00",
+      "closes": "23:00"
+    },
+    "sameAs": [
+      "https://www.instagram.com/azmusicstudios",
+      "https://www.youtube.com/azmusicstudios",
+      "https://www.tiktok.com/@azmusicbeats",
+      "https://x.com/azmusicstudios",
+      "https://www.facebook.com/AzMusicStudios/"
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "77"
+    }
+  }
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -138,8 +188,8 @@
 
     /* ---- Scroll indicator ---- */
     @keyframes scrollBounce {
-      0%, 100% { transform: translateX(-50%) translateY(0); }
-      55%       { transform: translateX(-50%) translateY(8px); }
+      0%, 100% { transform: translateY(0); }
+      55%       { transform: translateY(8px); }
     }
     .scroll-indicator { animation: scrollBounce 2.2s ease-in-out infinite; }
 
@@ -285,7 +335,7 @@
   <!-- ============================================================
        HERO
   ============================================================ -->
-  <section class="relative min-h-screen flex items-center justify-center overflow-hidden grain" style="padding-top: 80px;">
+  <section class="relative min-h-screen flex items-center justify-center overflow-hidden grain" style="padding-top: 80px; padding-right: 30px;">
 
     <!-- Background photo -->
     <div class="absolute inset-0" aria-hidden="true">
@@ -345,12 +395,11 @@
           <div class="font-body text-white/50 text-sm mt-1">Happy Artists</div>
         </div>
       </div>
-    </div>
-
-    <!-- Scroll indicator -->
-    <div class="scroll-indicator absolute bottom-8 flex flex-col items-center gap-2 opacity-40" style="left:50%;transform:translateX(-50%)">
-      <span class="font-body text-xs tracking-[0.15em] uppercase text-white">Scroll</span>
-      <div class="w-px h-12" style="background: linear-gradient(180deg,#E8252C,transparent);"></div>
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator flex flex-col items-center gap-2 opacity-40 mt-8" style="margin-left: 30px;">
+        <span class="font-body text-xs tracking-[0.15em] uppercase text-white">Scroll</span>
+        <div class="w-px h-12" style="background: linear-gradient(180deg,#E8252C,transparent);"></div>
+      </div>
     </div>
   </section>
 
