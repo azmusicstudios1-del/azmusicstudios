@@ -99,6 +99,33 @@
     .delay-3 { transition-delay: 0.30s; }
     .delay-4 { transition-delay: 0.40s; }
 
+    /* Artist photo grid */
+    .artist-card { position: relative; overflow: hidden; aspect-ratio: 1/1; cursor: pointer; }
+    .artist-card .artist-photo {
+      width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block;
+      filter: grayscale(1) brightness(0.45);
+      transition: filter 0.45s ease, transform 0.5s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    .artist-card:hover .artist-photo { filter: grayscale(0) brightness(1); transform: scale(1.07); }
+    .artist-card .artist-overlay {
+      position: absolute; inset: 0; z-index: 1;
+      background: linear-gradient(to top, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.08) 45%, transparent 70%);
+      pointer-events: none;
+    }
+    .artist-card .artist-name {
+      position: absolute; bottom: 13px; left: 15px; z-index: 2;
+      font-family: 'Poppins', sans-serif; font-size: 10px; font-weight: 600;
+      letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.7);
+      transition: color 0.3s ease;
+    }
+    .artist-card:hover .artist-name { color: white; }
+
+    /* Logo hover brightness */
+    .logo-wrap { opacity: 0.3; transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.34,1.56,0.64,1); }
+    .logo-wrap:hover { opacity: 1; transform: scale(1.06); }
+    .logo-wrap img { transition: filter 0.3s ease; }
+    .logo-wrap:hover img { filter: brightness(0) invert(1) drop-shadow(0 0 12px rgba(255,255,255,0.5)) !important; }
+
     /* ---- Hero load animations ---- */
     @keyframes fadeUp {
       from { opacity: 0; transform: translateY(20px); }
@@ -310,11 +337,11 @@
           <div class="font-body text-white/50 text-sm mt-1">Years of Experience</div>
         </div>
         <div class="stat-item">
-          <div class="font-display text-3xl text-brand-red" style="letter-spacing:-0.02em">500+</div>
+          <div class="font-display text-3xl text-brand-red" style="letter-spacing:-0.02em">1000+</div>
           <div class="font-body text-white/50 text-sm mt-1">Tracks Produced</div>
         </div>
         <div class="stat-item">
-          <div class="font-display text-3xl text-brand-red" style="letter-spacing:-0.02em">200+</div>
+          <div class="font-display text-3xl text-brand-red" style="letter-spacing:-0.02em">500+</div>
           <div class="font-body text-white/50 text-sm mt-1">Happy Artists</div>
         </div>
       </div>
@@ -642,171 +669,106 @@
   </section>
 
   <!-- ============================================================
+       LABEL LOGOS — THEY TRUST US
+  ============================================================ -->
+  <section style="background: #17182A; border-top: 1px solid rgba(255,255,255,0.07); border-bottom: 1px solid rgba(255,255,255,0.07); position: relative; overflow: hidden;">
+    <!-- Subtle red ambient glow centered -->
+    <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:60%;height:200%;background:radial-gradient(ellipse at center,rgba(232,37,44,0.04) 0%,transparent 65%);pointer-events:none;" aria-hidden="true"></div>
+    <div class="max-w-6xl mx-auto px-6 lg:px-8 py-16 relative">
+      <div class="reveal flex items-center justify-center gap-3 mb-14">
+        <div class="waveform-line w-6"></div>
+        <p class="font-heading text-xs font-semibold tracking-[0.28em] uppercase" style="color:rgba(255,255,255,0.3);">They Trust Us</p>
+        <div class="waveform-line w-6"></div>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center w-full">
+
+        <!-- Believe -->
+        <div class="reveal delay-1 flex justify-center">
+          <div class="logo-wrap">
+            <img src="Images/Believe_Black.png" alt="Believe"
+                 style="max-height:80px;max-width:100%;width:auto;filter:brightness(0) invert(1);display:block;" />
+          </div>
+        </div>
+
+        <!-- Sony -->
+        <div class="reveal delay-2 flex justify-center">
+          <div class="logo-wrap">
+            <img src="Images/Sony.png" alt="Sony Music"
+                 style="max-height:80px;max-width:100%;width:auto;filter:brightness(0) invert(1);display:block;" />
+          </div>
+        </div>
+
+        <!-- Universal Music Group -->
+        <div class="reveal delay-3 flex justify-center">
+          <div class="logo-wrap">
+            <img src="Images/universal-music-group-vector-logo-seeklogo/universal-music-group-seeklogo.png" alt="Universal Music Group"
+                 style="max-height:120px;max-width:100%;width:auto;filter:brightness(0) invert(1);display:block;" />
+          </div>
+        </div>
+
+        <!-- Warner Music Group -->
+        <div class="reveal delay-4 flex justify-center">
+          <div class="logo-wrap">
+            <img src="Images/warner-music-group-vector-logo-seeklogo/warner-music-group-seeklogo.png" alt="Warner Music Group"
+                 style="max-height:120px;max-width:100%;width:auto;filter:brightness(0) invert(1);display:block;" />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
        CLIENTS
   ============================================================ -->
-  <section id="clients" class="relative py-24 overflow-hidden" style="border-top: 1px solid rgba(255,255,255,0.06);">
-    <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
-      <div style="position:absolute;top:0;left:50%;transform:translateX(-50%);width:80%;height:1px;background:linear-gradient(90deg,transparent,rgba(112,130,155,0.2),transparent);"></div>
-    </div>
+  <section id="clients" class="relative overflow-hidden" style="border-top: 1px solid rgba(255,255,255,0.06);">
 
-    <div class="reveal max-w-7xl mx-auto px-6 lg:px-8 mb-14 text-center">
+    <div class="reveal max-w-7xl mx-auto px-6 lg:px-8 py-20 text-center">
       <div class="flex items-center justify-center gap-3 mb-4">
         <div class="waveform-line w-8"></div>
         <span class="font-heading text-xs font-semibold tracking-[0.2em] uppercase text-brand-red">Who We've Worked With</span>
         <div class="waveform-line w-8"></div>
       </div>
-      <h2 class="font-display text-5xl leading-none" style="letter-spacing:-0.02em;">OUR CLIENTS</h2>
+      <h2 class="font-display text-5xl leading-none mb-14" style="letter-spacing:-0.02em;">OUR CLIENTS</h2>
     </div>
 
-    <!-- Marquee rows -->
-    <div class="relative" style="mask-image: linear-gradient(90deg, transparent 0%, black 8%, black 92%, transparent 100%); -webkit-mask-image: linear-gradient(90deg, transparent 0%, black 8%, black 92%, transparent 100%);">
-
-      <!-- Row 1 — scrolls left -->
-      <div class="flex overflow-hidden mb-4">
-        <div class="flex shrink-0 gap-0 animate-marquee-left">
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Universal Music</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Warner Music</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Sony Music</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Milagro Records</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Rico Rich Records</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Ced Auger</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Thomas Argouin</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Gabriel Fredette</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Boutot</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Doohdead</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Sans Pression</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Og Cyrus</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Racoon</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Cadiem</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">YG MEO</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Day Vee</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Sarcass</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">AZËE</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Jazara</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">LeMind</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Nick Eyra</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Runn</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Chandler Leighton</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Mario McFly</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Dee Joyce</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Reney Ray</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Racine</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Ziko</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Karelle Beaudoin</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Stunnin</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Kmax</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Joémi Verdon</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <!-- Duplicate for seamless loop -->
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Universal Music</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Warner Music</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Sony Music</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Milagro Records</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Rico Rich Records</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Ced Auger</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Thomas Argouin</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Gabriel Fredette</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Boutot</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Doohdead</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Sans Pression</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Og Cyrus</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Racoon</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Cadiem</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">YG MEO</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Day Vee</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Sarcass</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">AZËE</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Jazara</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">LeMind</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Nick Eyra</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Runn</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Chandler Leighton</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Mario McFly</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Dee Joyce</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Reney Ray</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Racine</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Ziko</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Karelle Beaudoin</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Stunnin</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Kmax</span><span class="text-brand-red opacity-50 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/70 px-5 whitespace-nowrap">Joémi Verdon</span><span class="text-brand-red opacity-50 self-center">·</span>
-        </div>
-      </div>
-
-      <!-- Row 2 — scrolls right -->
-      <div class="flex overflow-hidden">
-        <div class="flex shrink-0 gap-0 animate-marquee-right">
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Irdens Exantus</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Sandy Duperval</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Virginie Peloquin</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Ariane Simard</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Erika Rollin</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Salimo</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Nawfal</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Lydia Blouin</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Marie-Pierre Leduc</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Yan Etchevary</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Alex Roy</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Sarah Fortin</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Dan P</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Dclatt</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Barck</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Gwapo Mystizo</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Angela Maalouf</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Moritz</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Rory Hope</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Maeva Grelet</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Jihan Elo</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Shreez</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Ruffsound</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Lilou Morin</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Komedza</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Elise Painchaud</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Back To The 80s Band</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Ruffneck</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Pete</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Farfadet</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Sins'99</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">St-Saoul</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Barck</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">3eb</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <!-- Duplicate for seamless loop -->
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Irdens Exantus</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Sandy Duperval</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Virginie Peloquin</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Ariane Simard</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Erika Rollin</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Salimo</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Nawfal</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Lydia Blouin</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Marie-Pierre Leduc</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Yan Etchevary</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Alex Roy</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Sarah Fortin</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Dan P</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Dclatt</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Barck</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Gwapo Mystizo</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Angela Maalouf</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Moritz</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Rory Hope</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Maeva Grelet</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Jihan Elo</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Shreez</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Ruffsound</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Lilou Morin</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Komedza</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Elise Painchaud</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Back To The 80s Band</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Ruffneck</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Pete</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Farfadet</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Sins'99</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">St-Saoul</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">Barck</span><span class="text-brand-red opacity-30 self-center">·</span>
-          <span class="font-heading text-sm font-semibold text-white/40 px-5 whitespace-nowrap">3eb</span><span class="text-brand-red opacity-30 self-center">·</span>
-        </div>
-      </div>
-
+    <!-- Photo grid -->
+    <div class="max-w-screen-xl mx-auto px-6 pb-20">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-1">
+      <div class="artist-card"><img src="Images/artists/AZËE.jpeg" alt="AZËE" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">AZËE</span></div>
+      <div class="artist-card"><img src="Images/artists/Gabriel.jpg" alt="Gabriel Fredette" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Gabriel Fredette</span></div>
+      <div class="artist-card"><img src="Images/artists/Boutot.jpeg" alt="Boutot" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Boutot</span></div>
+      <div class="artist-card"><img src="Images/artists/Cadiem.jpeg" alt="Cadiem" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Cadiem</span></div>
+      <div class="artist-card"><img src="Images/artists/Ced.jpeg" alt="Ced Auger" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Ced Auger</span></div>
+      <div class="artist-card"><img src="Images/artists/Chandler.jpg" alt="Chandler Leighton" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Chandler Leighton</span></div>
+      <div class="artist-card"><img src="Images/artists/Claudia.jpeg" alt="Claudia" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Claudia</span></div>
+      <div class="artist-card"><img src="Images/artists/Day%20vee.jpeg" alt="Day Vee" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Day Vee</span></div>
+      <div class="artist-card"><img src="Images/artists/Dee%20joyce.jpeg" alt="Dee Joyce" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Dee Joyce</span></div>
+      <div class="artist-card"><img src="Images/artists/Doodhead.jpg" alt="Doohdead" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Doohdead</span></div>
+      <div class="artist-card"><img src="Images/artists/Erika.jpg" alt="Erika Rollin" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Erika Rollin</span></div>
+      <div class="artist-card"><img src="Images/artists/Ariane.jpeg" alt="Ariane Simard" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Ariane Simard</span></div>
+      <div class="artist-card"><img src="Images/artists/Irdens.webp" alt="Irdens Exantus" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Irdens Exantus</span></div>
+      <div class="artist-card"><img src="Images/artists/Jazara.webp" alt="Jazara" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Jazara</span></div>
+      <div class="artist-card"><img src="Images/artists/Justin%20roy.jpg" alt="Justin Roy" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Justin Roy</span></div>
+      <div class="artist-card"><img src="Images/artists/Lemind.jpg" alt="LeMind" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">LeMind</span></div>
+      <div class="artist-card"><img src="Images/artists/Lilou.jpeg" alt="Lilou Morin" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Lilou Morin</span></div>
+      <div class="artist-card"><img src="Images/artists/Lydia.jpeg" alt="Lydia Blouin" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Lydia Blouin</span></div>
+      <div class="artist-card"><img src="Images/artists/Maeva.jpeg" alt="Maeva Grelet" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Maeva Grelet</span></div>
+      <div class="artist-card"><img src="Images/artists/Og.jpeg" alt="Og Cyrus" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Og Cyrus</span></div>
+      <div class="artist-card"><img src="Images/artists/Raccoon.png" alt="Racoon" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Racoon</span></div>
+      <div class="artist-card"><img src="Images/artists/Reney.jpeg" alt="Reney Ray" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Reney Ray</span></div>
+      <div class="artist-card"><img src="Images/artists/Ruffsound.jpg" alt="Ruffsound" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Ruffsound</span></div>
+      <div class="artist-card"><img src="Images/artists/SP.webp" alt="Sans Pression" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Sans Pression</span></div>
+      <div class="artist-card"><img src="Images/artists/Salimo.jpg" alt="Salimo" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Salimo</span></div>
+      <div class="artist-card"><img src="Images/artists/Sandy.jpg" alt="Sandy Duperval" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Sandy Duperval</span></div>
+      <div class="artist-card"><img src="Images/artists/Shreez.jpg" alt="Shreez" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Shreez</span></div>
+      <div class="artist-card"><img src="Images/artists/St%20saoul.jpeg" alt="St-Saoul" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">St-Saoul</span></div>
+      <div class="artist-card"><img src="Images/artists/Yan.jpeg" alt="Yan Etchevary" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Yan Etchevary</span></div>
+      <div class="artist-card"><img src="Images/artists/Yg%20Meo.jpeg" alt="YG MEO" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">YG MEO</span></div>
+      <div class="artist-card"><img src="Images/artists/farfadet.jpg" alt="Farfadet" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Farfadet</span></div>
+      <div class="artist-card"><img src="Images/artists/sarcass.jpeg" alt="Sarcass" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Sarcass</span></div>
+    </div>
+    <p class="text-center mt-8 font-heading text-xs font-semibold tracking-[0.22em] uppercase" style="color:rgba(255,255,255,0.3);">and many more</p>
     </div>
   </section>
 
@@ -836,7 +798,7 @@
             <svg width="16" height="16" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
           </div>
-          <span class="font-heading text-white/50 text-sm font-medium">5.0 · 77 reviews on Google</span>
+          <a href="https://www.google.com/search?q=az+music+studios&oq=az+music+studios&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIGCAEQIxgnMg0IAhAuGK8BGMcBGIAEMgcIAxAAGIAEMgcIBBAAGIAEMgYIBRBFGDwyBggGEEUYPDIGCAcQRRg80gEIMTM1MGowajeoAgCwAgA&sourceid=chrome&source=chrome.ob&ie=UTF-8#mpd=~488051786002559173/customers/reviews" target="_blank" rel="noopener" class="font-heading text-white/50 text-sm font-medium hover:text-white/80 transition-colors duration-200">5.0 · 77 reviews on Google</a>
         </div>
       </div>
 
