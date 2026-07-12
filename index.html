@@ -286,7 +286,7 @@
         <a href="#contact"
            class="btn-primary inline-flex items-center gap-2 px-5 py-2.5 bg-brand-red text-white text-sm font-heading font-semibold rounded tracking-wide transition-opacity duration-200 hover:opacity-90 focus-visible:ring-2 focus-visible:ring-brand-red focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark"
            style="box-shadow: 0 4px 20px rgba(232,37,44,0.35);">
-          Book a Session
+          <span data-i18n="nav.book">Book a Session</span>
         </a>
         <div class="flex items-center gap-3">
           <button onclick="toggleLang()" class="lang-btn px-2.5 py-1 font-heading text-xs font-semibold tracking-widest text-white/50 hover:text-white rounded border border-white/15 hover:border-white/30 transition-colors duration-200 cursor-pointer" style="letter-spacing:0.1em;">FR</button>
@@ -332,7 +332,7 @@
       <a href="consultation.html" class="block hover:text-white transition-colors"><span data-i18n="nav.consult">Consultation</span></a>
       <a href="contact.html"      class="block hover:text-white transition-colors"><span data-i18n="nav.contact">Contact</span></a>
       <button onclick="toggleLang()" class="lang-btn block text-left text-white/50 hover:text-white font-heading font-semibold text-sm tracking-wide transition-colors">FR / EN</button>
-      <a href="#contact"          class="inline-block mt-2 px-5 py-2.5 bg-brand-red text-white rounded text-sm font-semibold tracking-wide">Book a Session</a>
+      <a href="#contact"          class="inline-block mt-2 px-5 py-2.5 bg-brand-red text-white rounded text-sm font-semibold tracking-wide" data-i18n="nav.book">Book a Session</a>
     </div>
   </header>
 
@@ -367,7 +367,7 @@
         IN MONTREAL
       </h1>
 
-      <p class="hero-3 font-body text-white/70 text-lg mb-10 max-w-lg mx-auto" style="line-height: 1.75;">
+      <p class="hero-3 font-body text-white/70 text-lg mb-10 max-w-lg mx-auto" style="line-height: 1.75;" data-i18n="idx.heroSub">
         Professional recording, mixing, and mastering for musicians and artists who demand the best. Your sound, perfected.
       </p>
 
@@ -375,11 +375,11 @@
         <a href="#contact"
            class="btn-primary inline-flex items-center gap-2 px-8 py-4 bg-brand-red text-white font-heading font-semibold text-sm tracking-wider rounded transition-opacity duration-200 hover:opacity-90 focus-visible:ring-2 focus-visible:ring-brand-red focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark"
            style="box-shadow: 0 8px 32px rgba(232,37,44,0.4);">
-          Book a Session
+          <span data-i18n="idx.heroBook">Book a Session</span>
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
         <a href="#services"
-           class="btn-outline inline-flex items-center gap-2 px-8 py-4 text-white font-heading font-semibold text-sm tracking-wider rounded border border-white/30 transition-colors duration-200 hover:border-brand-red hover:text-brand-red focus-visible:ring-2 focus-visible:ring-white/30">
+           class="btn-outline inline-flex items-center gap-2 px-8 py-4 text-white font-heading font-semibold text-sm tracking-wider rounded border border-white/30 transition-colors duration-200 hover:border-brand-red hover:text-brand-red focus-visible:ring-2 focus-visible:ring-white/30" data-i18n="idx.heroSvcs">
           Our Services
         </a>
       </div>
@@ -434,14 +434,14 @@
           <div class="w-12 h-12 rounded flex items-center justify-center mb-6" style="background: rgba(232,37,44,0.12); border: 1px solid rgba(232,37,44,0.2);">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
           </div>
-          <h3 class="font-heading text-lg font-semibold mb-3">Recording</h3>
-          <p class="font-body text-white/50 text-sm flex-1" style="line-height:1.75;">World-class acoustics and gear to capture your performance with unmatched clarity and warmth.</p>
+          <h3 class="font-heading text-lg font-semibold mb-3" data-i18n="idx.rec">Recording</h3>
+          <p class="font-body text-white/50 text-sm flex-1" style="line-height:1.75;" data-i18n="idx.recDesc">World-class acoustics and gear to capture your performance with unmatched clarity and warmth.</p>
           <div class="mt-6 pt-5 border-t border-white/08 flex items-center justify-between">
             <div class="flex items-center gap-2 text-brand-red text-sm font-heading font-medium cursor-pointer hover:gap-3 transition-all duration-200">
-              Learn more
+              <span data-i18n="idx.learnMore">Learn more</span>
               <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
-            <button onclick="openRates('recording')" class="font-heading text-xs font-semibold tracking-wider uppercase text-white/40 hover:text-white transition-colors duration-200 focus-visible:outline-none border border-white/10 hover:border-white/30 px-3 py-1.5 rounded">
+            <button onclick="openRates('recording')" class="font-heading text-xs font-semibold tracking-wider uppercase text-white/40 hover:text-white transition-colors duration-200 focus-visible:outline-none border border-white/10 hover:border-white/30 px-3 py-1.5 rounded" data-i18n="idx.rates">
               Rates
             </button>
           </div>
@@ -449,18 +449,18 @@
 
         <!-- Card 2: Mixing — highlighted -->
         <div class="reveal delay-2 service-card rounded p-7 cursor-default relative flex flex-col" style="background: rgba(232,37,44,0.08); border: 1px solid rgba(232,37,44,0.3); box-shadow: 0 4px 32px rgba(232,37,44,0.18);">
-          <div class="absolute top-4 right-4 px-2 py-0.5 rounded-full bg-brand-red text-white text-xs font-heading font-semibold tracking-wide">Popular</div>
+          <div class="absolute top-4 right-4 px-2 py-0.5 rounded-full bg-brand-red text-white text-xs font-heading font-semibold tracking-wide" data-i18n="idx.popular">Popular</div>
           <div class="w-12 h-12 rounded flex items-center justify-center mb-6" style="background: rgba(232,37,44,0.2); border: 1px solid rgba(232,37,44,0.35);">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
           </div>
-          <h3 class="font-heading text-lg font-semibold mb-3">Mixing</h3>
-          <p class="font-body text-white/50 text-sm flex-1" style="line-height:1.75;">Surgical balancing and creative processing that gives every element its perfect place in the mix.</p>
+          <h3 class="font-heading text-lg font-semibold mb-3" data-i18n="idx.mix">Mixing</h3>
+          <p class="font-body text-white/50 text-sm flex-1" style="line-height:1.75;" data-i18n="idx.mixDesc">Surgical balancing and creative processing that gives every element its perfect place in the mix.</p>
           <div class="mt-6 pt-5 border-t border-white/08 flex items-center justify-between">
             <div class="flex items-center gap-2 text-brand-red text-sm font-heading font-medium cursor-pointer hover:gap-3 transition-all duration-200">
-              Learn more
+              <span data-i18n="idx.learnMore">Learn more</span>
               <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
-            <button onclick="openRates('mixing')" class="font-heading text-xs font-semibold tracking-wider uppercase text-white/40 hover:text-white transition-colors duration-200 focus-visible:outline-none border border-white/10 hover:border-white/30 px-3 py-1.5 rounded">
+            <button onclick="openRates('mixing')" class="font-heading text-xs font-semibold tracking-wider uppercase text-white/40 hover:text-white transition-colors duration-200 focus-visible:outline-none border border-white/10 hover:border-white/30 px-3 py-1.5 rounded" data-i18n="idx.rates">
               Rates
             </button>
           </div>
@@ -471,14 +471,14 @@
           <div class="w-12 h-12 rounded flex items-center justify-center mb-6" style="background: rgba(232,37,44,0.12); border: 1px solid rgba(232,37,44,0.2);">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
           </div>
-          <h3 class="font-heading text-lg font-semibold mb-3">Mastering</h3>
-          <p class="font-body text-white/50 text-sm flex-1" style="line-height:1.75;">Radio-ready loudness and translates perfectly across every platform and playback system.</p>
+          <h3 class="font-heading text-lg font-semibold mb-3" data-i18n="idx.master">Mastering</h3>
+          <p class="font-body text-white/50 text-sm flex-1" style="line-height:1.75;" data-i18n="idx.masterDesc">Radio-ready loudness and translates perfectly across every platform and playback system.</p>
           <div class="mt-6 pt-5 border-t border-white/08 flex items-center justify-between">
             <div class="flex items-center gap-2 text-brand-red text-sm font-heading font-medium cursor-pointer hover:gap-3 transition-all duration-200">
-              Learn more
+              <span data-i18n="idx.learnMore">Learn more</span>
               <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
-            <button onclick="openRates('mastering')" class="font-heading text-xs font-semibold tracking-wider uppercase text-white/40 hover:text-white transition-colors duration-200 focus-visible:outline-none border border-white/10 hover:border-white/30 px-3 py-1.5 rounded">
+            <button onclick="openRates('mastering')" class="font-heading text-xs font-semibold tracking-wider uppercase text-white/40 hover:text-white transition-colors duration-200 focus-visible:outline-none border border-white/10 hover:border-white/30 px-3 py-1.5 rounded" data-i18n="idx.rates">
               Rates
             </button>
           </div>
@@ -489,14 +489,14 @@
           <div class="w-12 h-12 rounded flex items-center justify-center mb-6" style="background: rgba(232,37,44,0.12); border: 1px solid rgba(232,37,44,0.2);">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
           </div>
-          <h3 class="font-heading text-lg font-semibold mb-3">Production</h3>
-          <p class="font-body text-white/50 text-sm flex-1" style="line-height:1.75;">Full music production from beat creation to final arrangement. We help shape your artistic vision.</p>
+          <h3 class="font-heading text-lg font-semibold mb-3" data-i18n="idx.prod">Production</h3>
+          <p class="font-body text-white/50 text-sm flex-1" style="line-height:1.75;" data-i18n="idx.prodDesc">Full music production from beat creation to final arrangement. We help shape your artistic vision.</p>
           <div class="mt-6 pt-5 border-t border-white/08 flex items-center justify-between">
             <div class="flex items-center gap-2 text-brand-red text-sm font-heading font-medium cursor-pointer hover:gap-3 transition-all duration-200">
-              Learn more
+              <span data-i18n="idx.learnMore">Learn more</span>
               <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
-            <button onclick="openRates('production')" class="font-heading text-xs font-semibold tracking-wider uppercase text-white/40 hover:text-white transition-colors duration-200 focus-visible:outline-none border border-white/10 hover:border-white/30 px-3 py-1.5 rounded">
+            <button onclick="openRates('production')" class="font-heading text-xs font-semibold tracking-wider uppercase text-white/40 hover:text-white transition-colors duration-200 focus-visible:outline-none border border-white/10 hover:border-white/30 px-3 py-1.5 rounded" data-i18n="idx.rates">
               Rates
             </button>
           </div>
@@ -536,10 +536,10 @@
         </div>
         <h2 class="font-display text-5xl leading-none mb-6" style="letter-spacing:-0.02em;">ABOUT<br/><span class="text-brand-red">AZ MUSIC</span></h2>
 
-        <p class="font-body text-white/60 text-base mb-5" style="line-height:1.8;">
+        <p class="font-body text-white/60 text-base mb-5" style="line-height:1.8;" data-i18n="idx.aboutP1">
           Founded in Montreal in 2016 by producer, songwriter, and engineer Anthony Zappavigna, AZ Music Studios was built on a single belief: every artist deserves a space where their creative vision can thrive without compromise.
         </p>
-        <p class="font-body text-white/60 text-base mb-10" style="line-height:1.8;">
+        <p class="font-body text-white/60 text-base mb-10" style="line-height:1.8;" data-i18n="idx.aboutP2">
           From emerging artists cutting their first demo to established acts putting the finishing touches on a full album, we've been the trusted partner for Montreal's most ambitious musicians.
         </p>
 
@@ -549,26 +549,26 @@
             <div class="w-5 h-5 rounded-full bg-brand-red/20 flex items-center justify-center flex-shrink-0 mt-0.5">
               <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
-            <span class="font-body text-white/70 text-sm">From Neve pre-amps and compressors to Neumann U87 microphones and UAD output gear</span>
+            <span class="font-body text-white/70 text-sm" data-i18n="idx.feat1">From Neve pre-amps and compressors to Neumann U87 microphones and UAD output gear</span>
           </li>
           <li class="flex items-start gap-3">
             <div class="w-5 h-5 rounded-full bg-brand-red/20 flex items-center justify-center flex-shrink-0 mt-0.5">
               <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
-            <span class="font-body text-white/70 text-sm">Acoustically treated iso booth and control room</span>
+            <span class="font-body text-white/70 text-sm" data-i18n="idx.feat2">Acoustically treated iso booth and control room</span>
           </li>
           <li class="flex items-start gap-3">
             <div class="w-5 h-5 rounded-full bg-brand-red/20 flex items-center justify-center flex-shrink-0 mt-0.5">
               <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
-            <span class="font-body text-white/70 text-sm">Over 20 million streams worldwide</span>
+            <span class="font-body text-white/70 text-sm" data-i18n="idx.feat3">Over 20 million streams worldwide</span>
           </li>
         </ul>
 
         <a href="#contact"
            class="btn-primary inline-flex items-center gap-2 px-8 py-4 bg-brand-red text-white font-heading font-semibold text-sm tracking-wider rounded transition-opacity duration-200 hover:opacity-90 focus-visible:ring-2 focus-visible:ring-brand-red focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark"
            style="box-shadow: 0 8px 32px rgba(232,37,44,0.4);">
-          Work With Us
+          <span data-i18n="idx.workWith">Work With Us</span>
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
       </div>
@@ -597,17 +597,17 @@
         <div class="reveal delay-1 studio-panel relative rounded overflow-hidden col-span-2 lg:col-span-1" style="aspect-ratio:4/3; box-shadow:0 8px 32px rgba(0,0,0,0.5);">
           <img loading="lazy" decoding="async" src="Images/Wide.jpg" alt="AZ Music Studios control room with mixing desk, Montreal" class="w-full h-full object-cover" style="max-width:none;" width="1920" height="1080"/>
           <div class="absolute inset-0" style="background: linear-gradient(to top, rgba(23,24,42,0.8) 0%, transparent 60%);"></div>
-          <div class="studio-label absolute bottom-4 left-4 font-heading text-sm font-semibold text-white">Control Room</div>
+          <div class="studio-label absolute bottom-4 left-4 font-heading text-sm font-semibold text-white" data-i18n="idx.ctrlRoom">Control Room</div>
         </div>
         <div class="reveal delay-2 studio-panel relative rounded overflow-hidden" style="aspect-ratio:4/3; box-shadow:0 8px 32px rgba(0,0,0,0.5);">
           <img loading="lazy" decoding="async" src="Images/Mic.jpg" alt="Tracking Vocals & Instruments" class="w-full h-full object-cover" style="max-width:none;" width="1920" height="1080"/>
           <div class="absolute inset-0" style="background: linear-gradient(to top, rgba(23,24,42,0.8) 0%, transparent 60%);"></div>
-          <div class="studio-label absolute bottom-4 left-4 font-heading text-sm font-semibold text-white">Tracking Vocals / Instruments</div>
+          <div class="studio-label absolute bottom-4 left-4 font-heading text-sm font-semibold text-white" data-i18n="idx.tracking">Tracking Vocals / Instruments</div>
         </div>
         <div class="reveal delay-3 studio-panel relative rounded overflow-hidden" style="aspect-ratio:4/3; box-shadow:0 8px 32px rgba(0,0,0,0.5);">
           <img loading="lazy" decoding="async" src="Images/Booth.jpg" alt="Acoustically treated isolation booth at AZ Music Studios" class="w-full h-full object-cover" style="max-width:none;" width="1920" height="1080"/>
           <div class="absolute inset-0" style="background: linear-gradient(to top, rgba(23,24,42,0.8) 0%, transparent 60%);"></div>
-          <div class="studio-label absolute bottom-4 left-4 font-heading text-sm font-semibold text-white">Iso Booth</div>
+          <div class="studio-label absolute bottom-4 left-4 font-heading text-sm font-semibold text-white" data-i18n="idx.isoBooth">Iso Booth</div>
         </div>
       </div>
     </div>
@@ -1118,8 +1118,8 @@
           <div class="waveform-line w-8"></div>
           <span class="font-heading text-xs font-semibold tracking-[0.2em] uppercase text-brand-red"><span data-i18n="idx.ctaLabel">Get In Touch</span></span>
         </div>
-        <h2 class="font-display text-5xl leading-none mb-6" style="letter-spacing:-0.02em;">BOOK YOUR<br/><span class="text-brand-red">SESSION</span></h2>
-        <p class="font-body text-white/60 text-base mb-10" style="line-height:1.8;">
+        <h2 class="font-display text-5xl leading-none mb-6" style="letter-spacing:-0.02em;"><span data-i18n="idx.ctaTitle1">BOOK YOUR</span><br/><span class="text-brand-red" data-i18n="idx.ctaTitle2">SESSION</span></h2>
+        <p class="font-body text-white/60 text-base mb-10" style="line-height:1.8;" data-i18n="idx.ctaSub">
           Ready to start your next project? Reach out and we'll get back to you within 24 hours to discuss your needs and set up a session.
         </p>
 
@@ -1130,7 +1130,7 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             </div>
             <div>
-              <div class="font-body text-white/40 text-xs mb-0.5">Email</div>
+              <div class="font-body text-white/40 text-xs mb-0.5" data-i18n="idx.emailLbl">Email</div>
               <a href="mailto:azmusicstudios1@gmail.com" class="font-heading text-sm font-medium text-white hover:text-brand-red transition-colors duration-200">azmusicstudios1@gmail.com</a>
             </div>
           </div>
@@ -1139,7 +1139,7 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
             </div>
             <div>
-              <div class="font-body text-white/40 text-xs mb-0.5">Location</div>
+              <div class="font-body text-white/40 text-xs mb-0.5" data-i18n="idx.locLbl">Location</div>
               <span class="font-heading text-sm font-medium text-white">Montreal, Quebec, Canada</span>
             </div>
           </div>
@@ -1148,8 +1148,8 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
             </div>
             <div>
-              <div class="font-body text-white/40 text-xs mb-0.5">Studio Hours</div>
-              <span class="font-heading text-sm font-medium text-white">Mon–Sun: 9AM – 11PM</span>
+              <div class="font-body text-white/40 text-xs mb-0.5" data-i18n="idx.hoursLbl">Studio Hours</div>
+              <span class="font-heading text-sm font-medium text-white" data-i18n="idx.hoursVal">Mon–Sun: 9AM – 11PM</span>
             </div>
           </div>
         </div>
@@ -1161,35 +1161,35 @@
           <input type="text" name="_gotcha" style="display:none;" tabindex="-1" autocomplete="off" />
           <div class="grid sm:grid-cols-2 gap-5">
             <div>
-              <label class="font-heading text-xs font-semibold tracking-wide text-white/50 uppercase block mb-2">First Name</label>
+              <label class="font-heading text-xs font-semibold tracking-wide text-white/50 uppercase block mb-2" data-i18n="idx.fName">First Name</label>
               <input type="text" name="first_name" placeholder="Anthony" class="form-input w-full rounded px-4 py-3 font-body text-sm text-white placeholder-white/25 transition-colors duration-200" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);" />
             </div>
             <div>
-              <label class="font-heading text-xs font-semibold tracking-wide text-white/50 uppercase block mb-2">Last Name</label>
+              <label class="font-heading text-xs font-semibold tracking-wide text-white/50 uppercase block mb-2" data-i18n="idx.lName">Last Name</label>
               <input type="text" name="last_name" placeholder="Zappavigna" class="form-input w-full rounded px-4 py-3 font-body text-sm text-white placeholder-white/25 transition-colors duration-200" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);" />
             </div>
           </div>
           <div>
-            <label class="font-heading text-xs font-semibold tracking-wide text-white/50 uppercase block mb-2">Email</label>
+            <label class="font-heading text-xs font-semibold tracking-wide text-white/50 uppercase block mb-2" data-i18n="idx.formEmail">Email</label>
             <input type="email" name="email" placeholder="your@email.com" class="form-input w-full rounded px-4 py-3 font-body text-sm text-white placeholder-white/25 transition-colors duration-200" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);" />
           </div>
           <div>
-            <label class="font-heading text-xs font-semibold tracking-wide text-white/50 uppercase block mb-2">Service</label>
+            <label class="font-heading text-xs font-semibold tracking-wide text-white/50 uppercase block mb-2" data-i18n="idx.formSvc">Service</label>
             <select name="service" class="form-input w-full rounded px-4 py-3 font-body text-sm text-white/60 transition-colors duration-200" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);">
-              <option value="" disabled selected>Select a service...</option>
-              <option value="recording">Recording</option>
-              <option value="mixing">Mixing</option>
-              <option value="mastering">Mastering</option>
-              <option value="production">Production</option>
+              <option value="" disabled selected data-i18n="idx.svcDefault">Select a service...</option>
+              <option value="recording" data-i18n="idx.svcRec">Recording</option>
+              <option value="mixing" data-i18n="idx.svcMix">Mixing</option>
+              <option value="mastering" data-i18n="idx.svcMaster">Mastering</option>
+              <option value="production" data-i18n="idx.svcProd">Production</option>
             </select>
           </div>
           <div>
-            <label class="font-heading text-xs font-semibold tracking-wide text-white/50 uppercase block mb-2">Message</label>
+            <label class="font-heading text-xs font-semibold tracking-wide text-white/50 uppercase block mb-2" data-i18n="idx.formMsg">Message</label>
             <textarea name="message" rows="4" placeholder="Tell us about your project..." class="form-input w-full rounded px-4 py-3 font-body text-sm text-white placeholder-white/25 transition-colors duration-200 resize-none" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);"></textarea>
           </div>
           <button type="submit" id="home-submit-btn"
                   class="btn-primary w-full py-4 bg-brand-red text-white font-heading font-semibold text-sm tracking-wider rounded transition-opacity duration-200 hover:opacity-90 focus-visible:ring-2 focus-visible:ring-brand-red focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark"
-                  style="box-shadow: 0 8px 32px rgba(232,37,44,0.4);">
+                  style="box-shadow: 0 8px 32px rgba(232,37,44,0.4);" data-i18n="idx.formSend">
             Send Message
           </button>
           <p id="home-form-msg" class="font-body text-sm text-center" style="display:none;"></p>
@@ -1277,7 +1277,7 @@
       <a href="#contact" onclick="closeRates()"
          class="flex items-center justify-center gap-2 w-full py-3.5 bg-brand-red text-white font-heading font-semibold text-sm tracking-wider rounded transition-opacity duration-200 hover:opacity-90"
          style="box-shadow: 0 8px 24px rgba(232,37,44,0.35);">
-        Book This Service
+        <span data-i18n="idx.modalBook">Book This Service</span>
         <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
       <p class="text-center font-body text-white/30 text-xs mt-3"><span data-i18n="idx.modalNote">Rates are negotiable — contact us for custom packages.</span></p>

@@ -199,7 +199,7 @@
         <a href="index.html#contact"
            class="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-red text-white text-sm font-heading font-semibold rounded tracking-wide transition-opacity duration-200 hover:opacity-90"
            style="box-shadow: 0 4px 20px rgba(232,37,44,0.35);">
-          Book a Session
+          <span data-i18n="nav.book">Book a Session</span>
         </a>
         <div class="flex items-center gap-3">
           <button onclick="toggleLang()" class="lang-btn px-2.5 py-1 font-heading text-xs font-semibold tracking-widest text-white/50 hover:text-white rounded border border-white/15 hover:border-white/30 transition-colors duration-200 cursor-pointer" style="letter-spacing:0.1em;">FR</button>
@@ -240,7 +240,7 @@
       <a href="consultation.html" class="block hover:text-white transition-colors"><span data-i18n="nav.consult">Consultation</span></a>
       <a href="contact.html"      class="block hover:text-white transition-colors"><span data-i18n="nav.contact">Contact</span></a>
       <button onclick="toggleLang()" class="lang-btn block text-left text-white/50 hover:text-white font-heading font-semibold text-sm tracking-wide transition-colors">FR / EN</button>
-      <a href="index.html#contact" class="inline-block mt-2 px-5 py-2.5 bg-brand-red text-white rounded text-sm font-semibold tracking-wide">Book a Session</a>
+      <a href="index.html#contact" class="inline-block mt-2 px-5 py-2.5 bg-brand-red text-white rounded text-sm font-semibold tracking-wide" data-i18n="nav.book">Book a Session</a>
     </div>
   </header>
 
@@ -285,7 +285,7 @@
           </div>
 
           <!-- Tier name -->
-          <div class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-brand-red mb-2">Recording</div>
+          <div class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-brand-red mb-2" data-i18n="svc.recLabel">Recording</div>
 
           <!-- Price -->
           <div class="font-display text-4xl text-white mb-1" style="letter-spacing:-0.02em;">$80<span class="text-white/40 text-xl font-body font-normal">/hr</span></div>
@@ -340,15 +340,15 @@
 
         <!-- Mixing — featured -->
         <div class="reveal delay-2 pricing-card featured relative">
-          <div class="absolute top-4 right-4 px-2.5 py-0.5 rounded-full bg-brand-red text-white text-xs font-heading font-semibold tracking-wide">Popular</div>
+          <div class="absolute top-4 right-4 px-2.5 py-0.5 rounded-full bg-brand-red text-white text-xs font-heading font-semibold tracking-wide" data-i18n="idx.popular">Popular</div>
 
           <div class="w-11 h-11 rounded-lg flex items-center justify-center mb-6 flex-shrink-0" style="background: rgba(232,37,44,0.2); border: 1px solid rgba(232,37,44,0.35);">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
           </div>
 
-          <div class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-brand-red mb-2">Mixing</div>
+          <div class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-brand-red mb-2" data-i18n="svc.mixLabel">Mixing</div>
           <div class="font-display text-4xl text-white mb-1" style="letter-spacing:-0.02em;">$250</div>
-          <div class="font-body text-white/40 text-xs mb-6" style="border-bottom: 1px solid rgba(232,37,44,0.15); padding-bottom: 20px;">per single</div>
+          <div class="font-body text-white/40 text-xs mb-6" style="border-bottom: 1px solid rgba(232,37,44,0.15); padding-bottom: 20px;" data-i18n="svc.mixPer">per single</div>
 
           <div class="space-y-3 flex-1 mb-8">
             <div class="flex items-center gap-3">
@@ -377,7 +377,7 @@
             </div>
           </div>
 
-          <a href="index.html#contact" class="btn-cta featured">Get Started</a>
+          <a href="index.html#contact" class="btn-cta featured" data-i18n="svc.bookNow">Get Started</a>
         </div>
 
         <!-- Mastering -->
@@ -386,7 +386,7 @@
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
           </div>
 
-          <div class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-brand-red mb-2">Mastering</div>
+          <div class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-brand-red mb-2" data-i18n="svc.masterLabel">Mastering</div>
           <div class="font-display text-4xl text-white mb-1" style="letter-spacing:-0.02em;">$100</div>
           <div class="font-body text-white/40 text-xs mb-6" style="border-bottom: 1px solid rgba(255,255,255,0.07); padding-bottom: 20px;">per single</div>
 
@@ -417,7 +417,7 @@
             </div>
           </div>
 
-          <a href="index.html#contact" class="btn-cta">Book Now</a>
+          <a href="index.html#contact" class="btn-cta" data-i18n="svc.bookNow">Book Now</a>
         </div>
 
         <!-- Production -->
@@ -426,7 +426,7 @@
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
           </div>
 
-          <div class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-brand-red mb-2">Production</div>
+          <div class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-brand-red mb-2" data-i18n="svc.prodLabel">Production</div>
           <div class="font-display text-4xl text-white mb-1" style="letter-spacing:-0.02em;">Custom</div>
           <div class="font-body text-white/40 text-xs mb-6" style="border-bottom: 1px solid rgba(255,255,255,0.07); padding-bottom: 20px;"><span data-i18n="svc.prodPer">tailored to your project</span></div>
 
@@ -457,7 +457,7 @@
             </div>
           </div>
 
-          <a href="index.html#contact" class="btn-cta">Contact Us</a>
+          <a href="index.html#contact" class="btn-cta" data-i18n="svc.contactUs">Contact Us</a>
         </div>
 
       </div>
@@ -479,7 +479,7 @@
           <span class="font-heading text-xs font-semibold tracking-[0.2em] uppercase text-brand-red"><span data-i18n="svc.addLabel">More Options</span></span>
           <div class="waveform-line w-8"></div>
         </div>
-        <h2 class="font-display text-4xl md:text-5xl leading-none" style="letter-spacing:-0.02em;">ADD-ONS &amp; EXTRAS</h2>
+        <h2 class="font-display text-4xl md:text-5xl leading-none" style="letter-spacing:-0.02em;" data-i18n="svc.addTitle">ADD-ONS &amp; EXTRAS</h2>
       </div>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -512,15 +512,15 @@
   <section class="relative py-24 overflow-hidden" style="background: rgba(232,37,44,0.06); border-top: 1px solid rgba(232,37,44,0.12); border-bottom: 1px solid rgba(232,37,44,0.12);">
     <div class="reveal max-w-2xl mx-auto px-6 text-center">
       <h2 class="font-display text-4xl md:text-5xl leading-none mb-5" style="letter-spacing:-0.02em;">
-        READY TO MAKE<br/><span class="text-brand-red">YOUR RECORD?</span>
+        <span data-i18n="svc.ctaTitle">READY TO MAKE<br/><span class="text-brand-red">YOUR RECORD?</span></span>
       </h2>
       <p class="font-body text-white/55 text-base mb-8" style="line-height:1.75;">
-        Get in touch and we'll respond within 24 hours to set up your session.
+        <span data-i18n="svc.ctaSub">Get in touch and we'll respond within 24 hours to set up your session.</span>
       </p>
       <a href="index.html#contact"
          class="inline-flex items-center gap-2 px-10 py-4 bg-brand-red text-white font-heading font-semibold text-sm tracking-wider rounded transition-opacity duration-200 hover:opacity-90"
          style="box-shadow: 0 8px 32px rgba(232,37,44,0.4);">
-        Book a Session
+        <span data-i18n="svc.ctaBook">Book a Session</span>
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
     </div>

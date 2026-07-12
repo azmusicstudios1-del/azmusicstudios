@@ -223,7 +223,7 @@
         <a href="index.html#contact"
            class="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-red text-white text-sm font-heading font-semibold rounded tracking-wide transition-opacity duration-200 hover:opacity-90"
            style="box-shadow:0 4px 20px rgba(232,37,44,0.35);">
-          Book a Session
+          <span data-i18n="nav.book">Book a Session</span>
         </a>
         <div class="flex items-center gap-3">
           <button onclick="toggleLang()" class="lang-btn px-2.5 py-1 font-heading text-xs font-semibold tracking-widest text-white/50 hover:text-white rounded border border-white/15 hover:border-white/30 transition-colors duration-200 cursor-pointer" style="letter-spacing:0.1em;">FR</button>
@@ -256,11 +256,11 @@
       <a href="studio.html"        class="block hover:text-white transition-colors"><span data-i18n="nav.studio">Studio</span></a>
       <a href="music.html"         class="block hover:text-white transition-colors"><span data-i18n="nav.music">Music</span></a>
       <a href="films.html"         class="block hover:text-white transition-colors"><span data-i18n="nav.films">AZ Films</span></a>
-      <a href="courses.html"       class="block text-white">Courses</a>
+      <a href="courses.html"       class="block text-white"><span data-i18n="nav.courses">Courses</span></a>
       <a href="consultation.html"  class="block hover:text-white transition-colors"><span data-i18n="nav.consult">Consultation</span></a>
       <a href="contact.html" class="block hover:text-white transition-colors"><span data-i18n="nav.contact">Contact</span></a>
       <button onclick="toggleLang()" class="lang-btn block text-left text-white/50 hover:text-white font-heading font-semibold text-sm tracking-wide transition-colors">FR / EN</button>
-      <a href="index.html#contact" class="inline-block mt-2 px-5 py-2.5 bg-brand-red text-white rounded text-sm font-semibold tracking-wide">Book a Session</a>
+      <a href="index.html#contact" class="inline-block mt-2 px-5 py-2.5 bg-brand-red text-white rounded text-sm font-semibold tracking-wide" data-i18n="nav.book">Book a Session</a>
     </div>
   </header>
 
@@ -423,7 +423,7 @@
           <!-- Card body -->
           <div class="p-7">
             <p class="font-heading text-xs font-semibold tracking-[0.15em] uppercase text-white/40 mb-1"><span data-i18n="crs.opt1Label">Option 01</span></p>
-            <h3 class="font-display text-2xl leading-tight mb-4" style="letter-spacing:-0.01em;">The Foundation<br/>Course</h3>
+            <h3 class="font-display text-2xl leading-tight mb-4" style="letter-spacing:-0.01em;" data-i18n="crs.opt1Title">The Foundation<br/>Course</h3>
 
             <!-- Price -->
             <div class="flex items-start gap-1 mb-5">
@@ -435,7 +435,7 @@
               Whether you're just starting out or already have a bit of knowledge and want to expand on it — this course is great for all skill levels.
             </p>
 
-            <a href="index.html#contact" class="book-btn mb-7">Book Now</a>
+            <a href="index.html#contact" class="book-btn mb-7" data-i18n="svc.bookNow">Book Now</a>
 
             <!-- Features -->
             <div class="mt-6 space-y-0">
@@ -496,7 +496,7 @@
           <!-- Card body -->
           <div class="p-7">
             <p class="font-heading text-xs font-semibold tracking-[0.15em] uppercase text-brand-red mb-1"><span data-i18n="crs.opt2Label">Option 02 — Most Popular</span></p>
-            <h3 class="font-display text-2xl leading-tight mb-4" style="letter-spacing:-0.01em;">The Full Immersion<br/>Course</h3>
+            <h3 class="font-display text-2xl leading-tight mb-4" style="letter-spacing:-0.01em;" data-i18n="crs.opt2Title">The Full Immersion<br/>Course</h3>
 
             <!-- Price -->
             <div class="flex items-start gap-1 mb-5">
@@ -508,7 +508,7 @@
               This course is geared towards individuals who want a deeper, more immersive learning experience. Both courses cover the same topics — you simply get more time and depth with this option.
             </p>
 
-            <a href="index.html#contact" class="book-btn mb-7" style="background:#E8252C;border-color:#E8252C;">Book Now</a>
+            <a href="index.html#contact" class="book-btn mb-7" style="background:#E8252C;border-color:#E8252C;" data-i18n="svc.bookNow">Book Now</a>
 
             <!-- Features -->
             <div class="mt-6 space-y-0">

@@ -203,7 +203,7 @@
         <a href="index.html#contact"
            class="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-red text-white text-sm font-heading font-semibold rounded tracking-wide transition-opacity duration-200 hover:opacity-90"
            style="box-shadow:0 4px 20px rgba(232,37,44,0.35);">
-          Book a Session
+          <span data-i18n="nav.book">Book a Session</span>
         </a>
         <div class="flex items-center gap-3">
           <button onclick="toggleLang()" class="lang-btn px-2.5 py-1 font-heading text-xs font-semibold tracking-widest text-white/50 hover:text-white rounded border border-white/15 hover:border-white/30 transition-colors duration-200 cursor-pointer" style="letter-spacing:0.1em;">FR</button>
@@ -235,12 +235,12 @@
       <a href="about.html"        class="block hover:text-white transition-colors"><span data-i18n="nav.about">About</span></a>
       <a href="studio.html"       class="block hover:text-white transition-colors"><span data-i18n="nav.studio">Studio</span></a>
       <a href="music.html"        class="block hover:text-white transition-colors"><span data-i18n="nav.music">Music</span></a>
-      <a href="films.html"        class="block text-white">AZ Films</a>
+      <a href="films.html"        class="block text-white"><span data-i18n="nav.films">AZ Films</span></a>
       <a href="courses.html"      class="block hover:text-white transition-colors"><span data-i18n="nav.courses">Courses</span></a>
       <a href="consultation.html" class="block hover:text-white transition-colors"><span data-i18n="nav.consult">Consultation</span></a>
       <a href="contact.html"      class="block hover:text-white transition-colors"><span data-i18n="nav.contact">Contact</span></a>
       <button onclick="toggleLang()" class="lang-btn block text-left text-white/50 hover:text-white font-heading font-semibold text-sm tracking-wide transition-colors">FR / EN</button>
-      <a href="index.html#contact" class="inline-block mt-2 px-5 py-2.5 bg-brand-red text-white rounded text-sm font-semibold tracking-wide">Book a Session</a>
+      <a href="index.html#contact" class="inline-block mt-2 px-5 py-2.5 bg-brand-red text-white rounded text-sm font-semibold tracking-wide" data-i18n="nav.book">Book a Session</a>
     </div>
   </header>
 
@@ -272,12 +272,12 @@
       </h1>
 
       <p class="font-body text-white/60 text-lg md:text-xl max-w-xl mx-auto mb-10" style="line-height:1.7;">
-        Your music deserves a visual identity. We craft cinematic music videos, reels, and podcast content that bring your creative vision to life — frame by frame.
+        <span data-i18n="flm.heroSub">Your music deserves a visual identity. We craft cinematic music videos, reels, and podcast content that bring your creative vision to life — frame by frame.</span>
       </p>
 
       <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
         <a href="#pricing" class="cta-btn">
-          View Packages
+          <span data-i18n="flm.pkgBtn">View Packages</span>
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M4 9l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
         <a href="contact.html" class="cta-btn-outline"><span data-i18n="flm.touchBtn">Get in Touch</span></a>
@@ -310,10 +310,10 @@
           <div class="waveform-line w-8"></div>
         </div>
         <h2 class="font-display text-5xl md:text-6xl leading-none mb-5" style="letter-spacing:-0.02em;">
-          YOUR VISION,<br/><span class="text-brand-red">OUR LENS</span>
+          <span data-i18n="flm.offerTitle">YOUR VISION,<br/><span class="text-brand-red">OUR LENS</span></span>
         </h2>
         <p class="font-body text-white/50 text-base max-w-2xl mx-auto" style="line-height:1.75;">
-          From concept to final cut, AZ Films handles every visual aspect of your project. Whether it's a high-energy music video, a polished podcast, or a social media reel — we've got the gear and the eye to make it happen.
+          <span data-i18n="flm.offerSub">From concept to final cut, AZ Films handles every visual aspect of your project. Whether it's a high-energy music video, a polished podcast, or a social media reel — we've got the gear and the eye to make it happen.</span>
         </p>
       </div>
 
@@ -324,8 +324,8 @@
           <div class="service-icon">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
           </div>
-          <p class="font-heading text-sm font-semibold text-white mb-1">Music Video</p>
-          <p class="font-body text-xs text-white/40" style="line-height:1.6;">Cinematic shoots tailored to your sound</p>
+          <p class="font-heading text-sm font-semibold text-white mb-1" data-i18n="flm.vid">Music Video</p>
+          <p class="font-body text-xs text-white/40" style="line-height:1.6;" data-i18n="flm.vidDesc">Cinematic shoots tailored to your sound</p>
         </div>
 
         <!-- Video Editing -->
@@ -333,8 +333,8 @@
           <div class="service-icon">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
           </div>
-          <p class="font-heading text-sm font-semibold text-white mb-1">Video Editing</p>
-          <p class="font-body text-xs text-white/40" style="line-height:1.6;">Tight cuts, smooth pacing, pro delivery</p>
+          <p class="font-heading text-sm font-semibold text-white mb-1" data-i18n="flm.edit">Video Editing</p>
+          <p class="font-body text-xs text-white/40" style="line-height:1.6;" data-i18n="flm.editDesc">Tight cuts, smooth pacing, pro delivery</p>
         </div>
 
         <!-- Color Grading -->
@@ -342,8 +342,8 @@
           <div class="service-icon">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 1 0 20"/><path d="M2 12h20"/></svg>
           </div>
-          <p class="font-heading text-sm font-semibold text-white mb-1">Color Grading</p>
-          <p class="font-body text-xs text-white/40" style="line-height:1.6;">Cinematic tones that match your mood</p>
+          <p class="font-heading text-sm font-semibold text-white mb-1" data-i18n="flm.grade">Color Grading</p>
+          <p class="font-body text-xs text-white/40" style="line-height:1.6;" data-i18n="flm.gradeDesc">Cinematic tones that match your mood</p>
         </div>
 
         <!-- Basic Effects -->
@@ -351,8 +351,8 @@
           <div class="service-icon">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
           </div>
-          <p class="font-heading text-sm font-semibold text-white mb-1">Basic Effects</p>
-          <p class="font-body text-xs text-white/40" style="line-height:1.6;">Titles, transitions & motion graphics</p>
+          <p class="font-heading text-sm font-semibold text-white mb-1" data-i18n="flm.fx">Basic Effects</p>
+          <p class="font-body text-xs text-white/40" style="line-height:1.6;" data-i18n="flm.fxDesc">Titles, transitions & motion graphics</p>
         </div>
 
         <!-- Podcast Editing -->
@@ -360,7 +360,7 @@
           <div class="service-icon">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
           </div>
-          <p class="font-heading text-sm font-semibold text-white mb-1">Podcast Editing</p>
+          <p class="font-heading text-sm font-semibold text-white mb-1" data-i18n="flm.podcast">Podcast Editing</p>
           <p class="font-body text-xs text-white/40" style="line-height:1.6;">Audio-synced, export-ready episodes</p>
         </div>
 
@@ -386,7 +386,7 @@
           <div class="waveform-line w-8"></div>
         </div>
         <h2 class="font-display text-5xl md:text-6xl leading-none" style="letter-spacing:-0.02em;">
-          WATCH THE<br/><span class="text-brand-red">WORK</span>
+          <span data-i18n="flm.gallTitle">WATCH THE<br/><span class="text-brand-red">WORK</span></span>
         </h2>
       </div>
 

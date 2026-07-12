@@ -226,7 +226,7 @@
         <a href="#form"
            class="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-red text-white text-sm font-heading font-semibold rounded tracking-wide transition-opacity duration-200 hover:opacity-90"
            style="box-shadow:0 4px 20px rgba(232,37,44,0.35);">
-          Send a Message
+          <span data-i18n="nav.sendMsg">Send a Message</span>
         </a>
         <div class="flex items-center gap-3">
           <button onclick="toggleLang()" class="lang-btn px-2.5 py-1 font-heading text-xs font-semibold tracking-widest text-white/50 hover:text-white rounded border border-white/15 hover:border-white/30 transition-colors duration-200 cursor-pointer" style="letter-spacing:0.1em;">FR</button>
@@ -261,9 +261,9 @@
       <a href="films.html"         class="block hover:text-white transition-colors"><span data-i18n="nav.films">AZ Films</span></a>
       <a href="courses.html"       class="block hover:text-white transition-colors"><span data-i18n="nav.courses">Courses</span></a>
       <a href="consultation.html"  class="block hover:text-white transition-colors"><span data-i18n="nav.consult">Consultation</span></a>
-      <a href="contact.html"       class="block text-white">Contact</a>
+      <a href="contact.html"       class="block text-white"><span data-i18n="nav.contact">Contact</span></a>
       <button onclick="toggleLang()" class="lang-btn block text-left text-white/50 hover:text-white font-heading font-semibold text-sm tracking-wide transition-colors">FR / EN</button>
-      <a href="#form" class="inline-block mt-2 px-5 py-2.5 bg-brand-red text-white rounded text-sm font-semibold tracking-wide">Send a Message</a>
+      <a href="#form" class="inline-block mt-2 px-5 py-2.5 bg-brand-red text-white rounded text-sm font-semibold tracking-wide" data-i18n="nav.sendMsg">Send a Message</a>
     </div>
   </header>
 
@@ -296,7 +296,7 @@
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
           </div>
           <div>
-            <p class="font-heading text-xs font-semibold tracking-wider uppercase text-white/30 mb-0.5">Email</p>
+            <p class="font-heading text-xs font-semibold tracking-wider uppercase text-white/30 mb-0.5" data-i18n="cnt.emailLbl">Email</p>
             <a href="mailto:azmusicstudios1@gmail.com" class="font-body text-sm text-white/70 hover:text-brand-red transition-colors duration-200 break-all">azmusicstudios1@gmail.com</a>
           </div>
         </div>
@@ -305,7 +305,7 @@
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
           </div>
           <div>
-            <p class="font-heading text-xs font-semibold tracking-wider uppercase text-white/30 mb-0.5">Location</p>
+            <p class="font-heading text-xs font-semibold tracking-wider uppercase text-white/30 mb-0.5" data-i18n="cnt.locLbl">Location</p>
             <p class="font-body text-sm text-white/70">Montreal, Quebec, Canada</p>
           </div>
         </div>
@@ -314,7 +314,7 @@
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           </div>
           <div>
-            <p class="font-heading text-xs font-semibold tracking-wider uppercase text-white/30 mb-0.5">Phone</p>
+            <p class="font-heading text-xs font-semibold tracking-wider uppercase text-white/30 mb-0.5" data-i18n="cnt.phoneLbl">Phone</p>
             <a href="tel:4383982439" class="font-body text-sm text-white/70 hover:text-brand-red transition-colors duration-200">(438) 398-2439</a>
           </div>
         </div>
@@ -362,7 +362,7 @@
 
         <div class="faq-item">
           <button class="faq-btn" onclick="toggleFaq(this)">
-            <span class="faq-q">How long does a mix usually take?</span>
+            <span class="faq-q" data-i18n="cnt.q1">How long does a mix usually take?</span>
             <span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
           </button>
           <div class="faq-a"><p>Depends on how busy Anthony is at any given time, but on average usually 7 days. If more or less we'll let you know.</p></div>
@@ -370,7 +370,7 @@
 
         <div class="faq-item">
           <button class="faq-btn" onclick="toggleFaq(this)">
-            <span class="faq-q">Is my mix included in the recording price?</span>
+            <span class="faq-q" data-i18n="cnt.q2">Is my mix included in the recording price?</span>
             <span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
           </button>
           <div class="faq-a"><p>No. At the end of your recording session you will receive a rough MP3 version of your song. Professional mixing and mastering is separate — rates can be found on the <a href="services.html" style="color:#E8252C;text-decoration:underline;">Services</a> page.</p></div>
@@ -378,7 +378,7 @@
 
         <div class="faq-item">
           <button class="faq-btn" onclick="toggleFaq(this)">
-            <span class="faq-q">How should I send my files for mixing and mastering?</span>
+            <span class="faq-q" data-i18n="cnt.q3">How should I send my files for mixing and mastering?</span>
             <span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
           </button>
           <div class="faq-a"><p>All files should be sent in WAV format. Vocals should have NO effects on them. Beat files can be left exactly how you have them with effects. If you recorded in Logic or Ableton, you can also just send the entire session file.</p></div>
@@ -386,7 +386,7 @@
 
         <div class="faq-item">
           <button class="faq-btn" onclick="toggleFaq(this)">
-            <span class="faq-q">I'm in a rush — is it possible to get a faster return time?</span>
+            <span class="faq-q" data-i18n="cnt.q4">I'm in a rush — is it possible to get a faster return time?</span>
             <span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
           </button>
           <div class="faq-a"><p>Yes, it is possible, but it comes with an additional fee. Whatever mixing/mastering rate you chose, there will be an additional $60 fee. However, you get bumped to the front of the list and will receive the song back within roughly 48 hours.</p></div>
@@ -394,7 +394,7 @@
 
         <div class="faq-item">
           <button class="faq-btn" onclick="toggleFaq(this)">
-            <span class="faq-q">Can you mix the song with me being there?</span>
+            <span class="faq-q" data-i18n="cnt.q5">Can you mix the song with me being there?</span>
             <span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
           </button>
           <div class="faq-a"><p>Generally, Anthony is very busy and does the mixing and mastering process on his own. Having the client present usually slows down the process. However, Anthony will always get an understanding of the direction the artist is trying to go with the song before diving into it. He is also always open to making revisions once the mix has been sent.</p></div>
@@ -402,7 +402,7 @@
 
         <div class="faq-item">
           <button class="faq-btn" onclick="toggleFaq(this)">
-            <span class="faq-q">Will the quality of the mix still sound professional if I record it on my own?</span>
+            <span class="faq-q" data-i18n="cnt.q6">Will the quality of the mix still sound professional if I record it on my own?</span>
             <span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
           </button>
           <div class="faq-a"><p>This gets a yes and no. A lot of people prefer to record on their own using their home setup. If your home setup quality is good, it will translate to a great mix. However, if the acoustics of your room are poor or your microphone isn't great, the mix might not reach its full 100%. It will still be cleaned up to its full potential, but might not sound the same as something recorded at AZ Music Studios.</p></div>
@@ -410,7 +410,7 @@
 
         <div class="faq-item">
           <button class="faq-btn" onclick="toggleFaq(this)">
-            <span class="faq-q">How much notice do I have to give to book a recording session?</span>
+            <span class="faq-q" data-i18n="cnt.q7">How much notice do I have to give to book a recording session?</span>
             <span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
           </button>
           <div class="faq-a"><p>As much notice as possible please — a few days in advance at least. Last minute sessions will very rarely work in your favour due to our busy schedule. Please reach out by email or social media to check availability and set up a session.</p></div>
@@ -418,7 +418,7 @@
 
         <div class="faq-item">
           <button class="faq-btn" onclick="toggleFaq(this)">
-            <span class="faq-q">Can you make my mix sound like _______ song?</span>
+            <span class="faq-q" data-i18n="cnt.q8">Can you make my mix sound like _______ song?</span>
             <span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
           </button>
           <div class="faq-a"><p>Yes. If there is a certain style or vibe you have in mind for your song, just send a reference track. Anthony can replicate any effect, style, or vibe if he hears an example of it.</p></div>
@@ -477,32 +477,32 @@
             <input type="text" name="_gotcha" style="display:none;" tabindex="-1" autocomplete="off" />
             <div class="grid sm:grid-cols-2 gap-4">
               <div>
-                <label class="font-heading text-xs font-semibold tracking-wider uppercase text-white/30 mb-2 block">Name</label>
+                <label class="font-heading text-xs font-semibold tracking-wider uppercase text-white/30 mb-2 block" data-i18n="cnt.nameLbl">Name</label>
                 <input type="text" name="name" placeholder="Your name" required class="form-input" />
               </div>
               <div>
-                <label class="font-heading text-xs font-semibold tracking-wider uppercase text-white/30 mb-2 block">Email</label>
+                <label class="font-heading text-xs font-semibold tracking-wider uppercase text-white/30 mb-2 block" data-i18n="cnt.emailFormLbl">Email</label>
                 <input type="email" name="email" placeholder="your@email.com" required class="form-input" />
               </div>
             </div>
 
             <div>
-              <label class="font-heading text-xs font-semibold tracking-wider uppercase text-white/30 mb-2 block">Subject</label>
+              <label class="font-heading text-xs font-semibold tracking-wider uppercase text-white/30 mb-2 block" data-i18n="cnt.subjectLbl">Subject</label>
               <input type="text" name="subject" placeholder="Recording session, mixing inquiry…" class="form-input" />
             </div>
 
             <div>
-              <label class="font-heading text-xs font-semibold tracking-wider uppercase text-white/30 mb-2 block">Message</label>
+              <label class="font-heading text-xs font-semibold tracking-wider uppercase text-white/30 mb-2 block" data-i18n="cnt.msgLbl">Message</label>
               <textarea name="message" placeholder="Tell us about your project…" rows="5" required
                         class="form-input resize-none" style="resize:none;"></textarea>
             </div>
 
             <div class="pt-2 flex items-center justify-between gap-4">
               <button type="submit" class="submit-btn">
-                Send Message
+                <span data-i18n="cnt.sendBtn">Send Message</span>
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </button>
-              <p id="form-msg" class="font-body text-brand-red text-sm" style="display:none;">Message sent!</p>
+              <p id="form-msg" class="font-body text-brand-red text-sm" style="display:none;" data-i18n="cnt.sentMsg">Message sent!</p>
             </div>
           </form>
         </div>

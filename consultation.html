@@ -157,7 +157,7 @@
         <a href="#book"
            class="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-red text-white text-sm font-heading font-semibold rounded tracking-wide transition-opacity duration-200 hover:opacity-90"
            style="box-shadow:0 4px 20px rgba(232,37,44,0.35);">
-          Book a Call
+          <span data-i18n="nav.bookCall">Book a Call</span>
         </a>
         <div class="flex items-center gap-3">
           <button onclick="toggleLang()" class="lang-btn px-2.5 py-1 font-heading text-xs font-semibold tracking-widest text-white/50 hover:text-white rounded border border-white/15 hover:border-white/30 transition-colors duration-200 cursor-pointer" style="letter-spacing:0.1em;">FR</button>
@@ -190,10 +190,10 @@
       <a href="studio.html"        class="block hover:text-white transition-colors"><span data-i18n="nav.studio">Studio</span></a>
       <a href="music.html"         class="block hover:text-white transition-colors"><span data-i18n="nav.music">Music</span></a>
       <a href="courses.html"        class="block hover:text-white transition-colors"><span data-i18n="nav.courses">Courses</span></a>
-      <a href="consultation.html"  class="block text-white">Consultation</a>
+      <a href="consultation.html"  class="block text-white"><span data-i18n="nav.consult">Consultation</span></a>
       <a href="contact.html" class="block hover:text-white transition-colors"><span data-i18n="nav.contact">Contact</span></a>
       <button onclick="toggleLang()" class="lang-btn block text-left text-white/50 hover:text-white font-heading font-semibold text-sm tracking-wide transition-colors">FR / EN</button>
-      <a href="#book" class="inline-block mt-2 px-5 py-2.5 bg-brand-red text-white rounded text-sm font-semibold tracking-wide">Book a Call</a>
+      <a href="#book" class="inline-block mt-2 px-5 py-2.5 bg-brand-red text-white rounded text-sm font-semibold tracking-wide" data-i18n="nav.bookCall">Book a Call</a>
     </div>
   </header>
 
@@ -229,11 +229,11 @@
             <a href="#book"
                class="inline-flex items-center gap-2 px-8 py-4 bg-brand-red text-white font-heading font-semibold text-sm tracking-wider rounded transition-opacity duration-200 hover:opacity-90"
                style="box-shadow:0 8px 32px rgba(232,37,44,0.4);">
-              Book a Call — $100
+              <span data-i18n="con.bookCall">Book a Call</span> — $100
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
             <a href="#reasons"
-               class="inline-flex items-center gap-2 px-8 py-4 text-white font-heading font-semibold text-sm tracking-wider rounded border border-white/20 hover:border-brand-red hover:text-brand-red transition-colors duration-200">
+               class="inline-flex items-center gap-2 px-8 py-4 text-white font-heading font-semibold text-sm tracking-wider rounded border border-white/20 hover:border-brand-red hover:text-brand-red transition-colors duration-200" data-i18n="idx.learnMore">
               Learn More
             </a>
           </div>
@@ -282,37 +282,37 @@
             <div class="reveal delay-1 reason-item">
               <span class="reason-num">01</span>
               <p class="font-body text-white/65 text-base" style="line-height:1.75;">
-                You have general questions about the music industry and want clear, direct answers from someone who's been doing this full-time.
+                <span data-i18n="con.r1">You have general questions about the music industry and want clear, direct answers from someone who's been doing this full-time.</span>
               </p>
             </div>
             <div class="reveal delay-2 reason-item">
               <span class="reason-num">02</span>
               <p class="font-body text-white/65 text-base" style="line-height:1.75;">
-                You want to understand the business side of audio engineering — how to price yourself, find clients, and build a sustainable career.
+                <span data-i18n="con.r2">You want to understand the business side of audio engineering — how to price yourself, find clients, and build a sustainable career.</span>
               </p>
             </div>
             <div class="reveal delay-3 reason-item">
               <span class="reason-num">03</span>
               <p class="font-body text-white/65 text-base" style="line-height:1.75;">
-                You want a personal mix critiqued by Anthony — get honest, professional feedback on your work directly, not from a forum.
+                <span data-i18n="con.r3">You want a personal mix critiqued by Anthony — get honest, professional feedback on your work directly, not from a forum.</span>
               </p>
             </div>
             <div class="reveal delay-4 reason-item">
               <span class="reason-num">04</span>
               <p class="font-body text-white/65 text-base" style="line-height:1.75;">
-                You want proven strategies to attract more clients and grow your brand in a competitive market.
+                <span data-i18n="con.r4">You want proven strategies to attract more clients and grow your brand in a competitive market.</span>
               </p>
             </div>
             <div class="reveal delay-5 reason-item">
               <span class="reason-num">05</span>
               <p class="font-body text-white/65 text-base" style="line-height:1.75;">
-                You want tailored guidance on your engineering career — wherever you are right now, whether you're just starting out or trying to level up.
+                <span data-i18n="con.r5">You want tailored guidance on your engineering career — wherever you are right now, whether you're just starting out or trying to level up.</span>
               </p>
             </div>
           </div>
 
           <p class="reveal font-body text-white/40 text-sm mt-8" style="line-height:1.7;">
-            These are just a few examples. Whatever you want to cover on the call is entirely up to you — the hour is yours.
+            <span data-i18n="con.rNote">These are just a few examples. Whatever you want to cover on the call is entirely up to you — the hour is yours.</span>
           </p>
         </div>
 
@@ -352,7 +352,7 @@
         <div class="absolute -top-4 left-1/2 -translate-x-1/2">
           <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-brand-red text-white font-heading text-xs font-semibold tracking-wider uppercase"
                 style="box-shadow:0 4px 20px rgba(232,37,44,0.5);">
-            🔥 On Sale — Limited Time
+            <span data-i18n="con.onSale">🔥 On Sale — Limited Time</span>
           </span>
         </div>
 
@@ -397,7 +397,7 @@
         <a href="index.html#contact"
            class="flex items-center justify-center gap-2 w-full py-4 bg-brand-red text-white font-heading font-semibold text-sm tracking-wider rounded-xl transition-opacity duration-200 hover:opacity-90 mt-2"
            style="box-shadow:0 6px 28px rgba(232,37,44,0.45);">
-          Book Your Session
+          <span data-i18n="con.bookBtn">Book Your Session</span>
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
 
