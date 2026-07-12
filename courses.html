@@ -210,14 +210,14 @@
         <img src="Brand_assets/Logo-White.png" alt="AZ Music Studios" style="height:360px;width:auto;max-width:none;margin-top:-140px;margin-left:-109px;" width="1500" height="1200"/>
       </a>
       <ul class="hidden md:flex items-center gap-8 font-heading text-sm font-medium tracking-wide text-white/70">
-        <li><a href="services.html"      class="nav-link hover:text-white transition-colors duration-200">Services</a></li>
-        <li><a href="about.html"         class="nav-link hover:text-white transition-colors duration-200">About</a></li>
-        <li><a href="studio.html"        class="nav-link hover:text-white transition-colors duration-200">Studio</a></li>
-        <li><a href="music.html"         class="nav-link hover:text-white transition-colors duration-200">Music</a></li>
-        <li><a href="films.html" class="nav-link hover:text-white transition-colors duration-200">AZ Films</a></li>
-        <li><a href="courses.html"       class="nav-link text-white transition-colors duration-200">Courses</a></li>
-        <li><a href="consultation.html"  class="nav-link hover:text-white transition-colors duration-200">Consultation</a></li>
-        <li><a href="contact.html" class="nav-link hover:text-white transition-colors duration-200">Contact</a></li>
+        <li><a href="services.html"      class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.services">Services</span></a></li>
+        <li><a href="about.html"         class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.about">About</span></a></li>
+        <li><a href="studio.html"        class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.studio">Studio</span></a></li>
+        <li><a href="music.html"         class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.music">Music</span></a></li>
+        <li><a href="films.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.films">AZ Films</span></a></li>
+        <li><a href="courses.html"       class="nav-link text-white transition-colors duration-200"><span data-i18n="nav.courses">Courses</span></a></li>
+        <li><a href="consultation.html"  class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.consult">Consultation</span></a></li>
+        <li><a href="contact.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.contact">Contact</span></a></li>
       </ul>
       <div class="hidden md:flex flex-col items-end gap-2">
         <a href="index.html#contact"
@@ -250,14 +250,15 @@
       </button>
     </nav>
     <div id="mobile-menu" class="hidden md:hidden px-6 pb-6 font-heading text-sm font-medium space-y-4 text-white/80 border-t border-white/10 pt-4">
-      <a href="services.html"      class="block hover:text-white transition-colors">Services</a>
-      <a href="about.html"         class="block hover:text-white transition-colors">About</a>
-      <a href="studio.html"        class="block hover:text-white transition-colors">Studio</a>
-      <a href="music.html"         class="block hover:text-white transition-colors">Music</a>
-      <a href="films.html"         class="block hover:text-white transition-colors">AZ Films</a>
+      <a href="services.html"      class="block hover:text-white transition-colors"><span data-i18n="nav.services">Services</span></a>
+      <a href="about.html"         class="block hover:text-white transition-colors"><span data-i18n="nav.about">About</span></a>
+      <a href="studio.html"        class="block hover:text-white transition-colors"><span data-i18n="nav.studio">Studio</span></a>
+      <a href="music.html"         class="block hover:text-white transition-colors"><span data-i18n="nav.music">Music</span></a>
+      <a href="films.html"         class="block hover:text-white transition-colors"><span data-i18n="nav.films">AZ Films</span></a>
       <a href="courses.html"       class="block text-white">Courses</a>
-      <a href="consultation.html"  class="block hover:text-white transition-colors">Consultation</a>
-      <a href="contact.html" class="block hover:text-white transition-colors">Contact</a>
+      <a href="consultation.html"  class="block hover:text-white transition-colors"><span data-i18n="nav.consult">Consultation</span></a>
+      <a href="contact.html" class="block hover:text-white transition-colors"><span data-i18n="nav.contact">Contact</span></a>
+      <button onclick="toggleLang()" class="lang-btn block text-left text-white/50 hover:text-white font-heading font-semibold text-sm tracking-wide transition-colors">FR / EN</button>
       <a href="index.html#contact" class="inline-block mt-2 px-5 py-2.5 bg-brand-red text-white rounded text-sm font-semibold tracking-wide">Book a Session</a>
     </div>
   </header>
@@ -274,7 +275,7 @@
     <div class="max-w-3xl mx-auto px-6 text-center">
       <div class="ha1 flex items-center justify-center gap-3 mb-6">
         <div class="waveform-line w-8"></div>
-        <span class="font-heading text-xs font-semibold tracking-[0.22em] uppercase text-brand-red">Private One-on-One</span>
+        <span class="font-heading text-xs font-semibold tracking-[0.22em] uppercase text-brand-red"><span data-i18n="crs.heroLabel">Private One-on-One</span></span>
         <div class="waveform-line w-8"></div>
       </div>
 
@@ -305,7 +306,7 @@
         <div class="reveal text-center mb-14">
           <div class="flex items-center justify-center gap-3 mb-4">
             <div class="waveform-line w-8"></div>
-            <span class="font-heading text-xs font-semibold tracking-[0.22em] uppercase text-brand-red">Curriculum</span>
+            <span class="font-heading text-xs font-semibold tracking-[0.22em] uppercase text-brand-red"><span data-i18n="crs.currLabel">Curriculum</span></span>
             <div class="waveform-line w-8"></div>
           </div>
           <h2 class="font-display text-4xl md:text-6xl leading-none" style="letter-spacing:-0.02em;">
@@ -382,7 +383,7 @@
       <div class="reveal text-center mb-6">
         <div class="flex items-center justify-center gap-3 mb-4">
           <div class="waveform-line w-8"></div>
-          <span class="font-heading text-xs font-semibold tracking-[0.22em] uppercase text-brand-red">Pricing</span>
+          <span class="font-heading text-xs font-semibold tracking-[0.22em] uppercase text-brand-red"><span data-i18n="crs.pricingLabel">Pricing</span></span>
           <div class="waveform-line w-8"></div>
         </div>
         <h2 class="font-display text-4xl md:text-6xl leading-none mb-6" style="letter-spacing:-0.02em;">
@@ -420,7 +421,7 @@
 
           <!-- Card body -->
           <div class="p-7">
-            <p class="font-heading text-xs font-semibold tracking-[0.15em] uppercase text-white/40 mb-1">Option 01</p>
+            <p class="font-heading text-xs font-semibold tracking-[0.15em] uppercase text-white/40 mb-1"><span data-i18n="crs.opt1Label">Option 01</span></p>
             <h3 class="font-display text-2xl leading-tight mb-4" style="letter-spacing:-0.01em;">The Foundation<br/>Course</h3>
 
             <!-- Price -->
@@ -493,7 +494,7 @@
 
           <!-- Card body -->
           <div class="p-7">
-            <p class="font-heading text-xs font-semibold tracking-[0.15em] uppercase text-brand-red mb-1">Option 02 — Most Popular</p>
+            <p class="font-heading text-xs font-semibold tracking-[0.15em] uppercase text-brand-red mb-1"><span data-i18n="crs.opt2Label">Option 02 — Most Popular</span></p>
             <h3 class="font-display text-2xl leading-tight mb-4" style="letter-spacing:-0.01em;">The Full Immersion<br/>Course</h3>
 
             <!-- Price -->
@@ -558,9 +559,9 @@
   <footer style="border-top:1px solid rgba(255,255,255,0.07);background:rgba(0,0,0,0.2);">
     <div style="border-bottom:1px solid rgba(255,255,255,0.06);" class="py-12">
       <div class="max-w-xl mx-auto px-6 text-center">
-        <p class="font-heading text-xs font-semibold tracking-[0.2em] uppercase text-brand-red mb-2">Stay in the loop</p>
-        <h3 class="font-display text-2xl mb-2" style="letter-spacing:-0.01em;">JOIN THE MAILING LIST</h3>
-        <p class="font-body text-white/40 text-sm mb-6" style="line-height:1.7;">New releases, studio news, and exclusive content — straight to your inbox.</p>
+        <p class="font-heading text-xs font-semibold tracking-[0.2em] uppercase text-brand-red mb-2"><span data-i18n="footer.stay">Stay in the loop</span></p>
+        <h3 class="font-display text-2xl mb-2" style="letter-spacing:-0.01em;"><span data-i18n="footer.title">JOIN THE MAILING LIST</span></h3>
+        <p class="font-body text-white/40 text-sm mb-6" style="line-height:1.7;"><span data-i18n="footer.desc">New releases, studio news, and exclusive content — straight to your inbox.</span></p>
         <form id="mail-form" class="flex gap-2 max-w-sm mx-auto"
               onsubmit="event.preventDefault();document.getElementById('subscribe-msg').style.display='block';this.reset();">
           <input type="email" placeholder="your@email.com" required
@@ -573,11 +574,11 @@
             Subscribe
           </button>
         </form>
-        <p id="subscribe-msg" class="font-body text-xs mt-3 text-brand-red" style="display:none;">You're on the list!</p>
+        <p id="subscribe-msg" class="font-body text-xs mt-3 text-brand-red" style="display:none;"><span data-i18n="footer.subMsg">You're on the list!</span></p>
       </div>
     </div>
     <div class="max-w-7xl mx-auto px-6 lg:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
-      <p class="font-body text-white/30 text-sm text-center">© 2026 AZ Music Studios. All rights reserved. Montreal, QC.</p>
+      <p class="font-body text-white/30 text-sm text-center"><span data-i18n="footer.copy">© 2026 AZ Music Studios. All rights reserved. Montreal, QC.</span></p>
       <div class="flex items-center gap-5">
         <a href="https://www.instagram.com/azmusicstudios?igsh=bnJuOW5mOTFqOHB5&utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon text-white/40 hover:text-brand-red">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
@@ -614,5 +615,6 @@
     })();
   </script>
 
+  <script src="lang.js"></script>
 </body>
 </html>
