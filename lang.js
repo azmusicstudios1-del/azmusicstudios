@@ -65,6 +65,7 @@
       /* INDEX — music */
       'idx.musicLabel':   'Listen Now',
       'idx.musicTitle':   'OUR MUSIC',
+      'credit.all':       'Produced, co-written, recorded, mixed &amp; mastered',
       'idx.spotify':      'Listen on Spotify',
       /* INDEX — trust / clients */
       'idx.trust':        'They Trust Us',
@@ -293,6 +294,7 @@
       /* INDEX — music */
       'idx.musicLabel':   'Écoutez maintenant',
       'idx.musicTitle':   'NOTRE MUSIQUE',
+      'credit.all':       'Réalisé, co-composé, enregistré, mixé et masterisé',
       'idx.spotify':      'Écouter sur Spotify',
       /* INDEX — trust / clients */
       'idx.trust':        'Ils nous font confiance',
