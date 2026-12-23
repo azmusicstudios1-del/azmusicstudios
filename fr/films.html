@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vidéoclips et montage vidéo à Montréal | AZ Films</title>
+  <meta name="description" content="Production de vidéoclips, de reels et de podcasts à Montréal par AZ Films, l'équipe vidéo d'AZ Music Studios. Réservez votre tournage.">
+  <meta property="og:title" content="Vidéoclips et montage vidéo à Montréal | AZ Films">
+  <meta property="og:description" content="Production de vidéoclips, de reels et de podcasts à Montréal par AZ Films, l'équipe vidéo d'AZ Music Studios. Réservez votre tournage.">
+  <meta property="og:image" content="https://www.azmusicstudios.com/Images/Wide%202.jpg">
+  <meta property="og:url" content="https://www.azmusicstudios.com/fr/films.html">
+  <meta property="og:locale" content="fr_CA">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.azmusicstudios.com/fr/films.html">
+  <link rel="alternate" hreflang="en" href="https://www.azmusicstudios.com/films.html">
+  <link rel="alternate" hreflang="fr" href="https://www.azmusicstudios.com/fr/films.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.azmusicstudios.com/films.html">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Poppins:wght@400;500;600;700&amp;family=Karla:wght@400;500&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { brand: { dark:'#17182A', mid:'#70829B', red:'#E8252C' } },
+          fontFamily: {
+            display: ['Anton','sans-serif'],
+            heading: ['Poppins','sans-serif'],
+            body:    ['Karla','sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    ::-webkit-scrollbar { width:6px; }
+    ::-webkit-scrollbar-track { background:#17182A; }
+    ::-webkit-scrollbar-thumb { background:#E8252C; border-radius:3px; }
+    html { scroll-behavior:smooth; }
+
+    .nav-link { position:relative; }
+    .nav-link::after {
+      content:''; position:absolute; bottom:-2px; left:0;
+      width:0; height:2px; background:#E8252C;
+      transition:width 0.3s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    .nav-link:hover::after { width:100%; }
+
+    .social-icon { transition:transform 0.25s cubic-bezier(0.34,1.56,0.64,1), color 0.2s ease; }
+    .social-icon:hover { transform:scale(1.3); }
+
+    .waveform-line {
+      background:linear-gradient(90deg,transparent 0%,#E8252C 30%,#E8252C 70%,transparent 100%);
+      height:2px;
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.75s cubic-bezier(0.4,0,0.2,1), transform 0.75s cubic-bezier(0.4,0,0.2,1);
+    }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+    .delay-1 { transition-delay:0.1s; }
+    .delay-2 { transition-delay:0.2s; }
+    .delay-3 { transition-delay:0.3s; }
+    .delay-4 { transition-delay:0.4s; }
+    .delay-5 { transition-delay:0.5s; }
+    .delay-6 { transition-delay:0.6s; }
+
+    /* Hero */
+    .hero-bg {
+      position: absolute; inset: 0;
+      background-image: url('/Images/Wide 2.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+    .hero-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(23,24,42,0.92) 0%, rgba(23,24,42,0.75) 50%, rgba(23,24,42,0.88) 100%);
+    }
+
+    /* Service cards */
+    .service-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 12px;
+      padding: 24px 20px;
+      text-align: center;
+      transition: border-color 0.25s ease, background 0.25s ease, transform 0.25s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    .service-card:hover {
+      border-color: rgba(232,37,44,0.3);
+      background: rgba(232,37,44,0.04);
+      transform: translateY(-4px);
+    }
+    .service-icon {
+      width: 44px; height: 44px; border-radius: 10px;
+      background: rgba(232,37,44,0.1);
+      border: 1px solid rgba(232,37,44,0.2);
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 14px;
+    }
+
+    /* Pricing cards */
+    .price-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px;
+      padding: 40px 36px;
+      position: relative;
+      transition: border-color 0.3s ease, transform 0.3s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    .price-card:hover {
+      border-color: rgba(232,37,44,0.3);
+      transform: translateY(-6px);
+    }
+    .price-card.featured {
+      border-color: rgba(232,37,44,0.4);
+      background: rgba(232,37,44,0.05);
+    }
+    .price-card.featured:hover {
+      border-color: rgba(232,37,44,0.6);
+    }
+    .price-feature {
+      display: flex; align-items: flex-start; gap: 10px;
+      padding: 9px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      font-family: 'Karla', sans-serif;
+      font-size: 14px;
+      color: rgba(255,255,255,0.65);
+    }
+    .price-feature:last-child { border-bottom: none; }
+    .feature-check {
+      color: #E8252C; flex-shrink: 0; margin-top: 1px;
+    }
+
+    /* Equipment */
+    .eq-item {
+      display: flex; align-items: flex-start; gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .eq-item:last-child { border-bottom: none; }
+    .eq-dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: #E8252C; flex-shrink: 0;
+      margin-top: 7px;
+    }
+
+    /* CTA button */
+    .cta-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 14px 36px;
+      background: #E8252C; color: white;
+      font-family: 'Poppins', sans-serif; font-weight: 600;
+      font-size: 14px; letter-spacing: 0.05em;
+      border-radius: 6px;
+      transition: opacity 0.2s ease;
+      box-shadow: 0 8px 32px rgba(232,37,44,0.4);
+      text-decoration: none;
+    }
+    .cta-btn:hover { opacity: 0.88; }
+    .cta-btn-outline {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 14px 36px;
+      background: transparent; color: white;
+      font-family: 'Poppins', sans-serif; font-weight: 600;
+      font-size: 14px; letter-spacing: 0.05em;
+      border-radius: 6px;
+      border: 1px solid rgba(255,255,255,0.2);
+      transition: border-color 0.2s ease, background 0.2s ease;
+      text-decoration: none;
+    }
+    .cta-btn-outline:hover { border-color: #E8252C; background: rgba(232,37,44,0.06); }
+
+    @keyframes fadeUp {
+      from { opacity:0; transform:translateY(20px); }
+      to   { opacity:1; transform:translateY(0); }
+    }
+    .hero-content { animation: fadeUp 0.9s cubic-bezier(0.4,0,0.2,1) 0.1s both; }
+  </style>
+</head>
+<body class="bg-brand-dark font-body text-white overflow-x-hidden">
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <header id="top" class="fixed top-0 left-0 right-0 z-50" style="background:rgba(23,24,42,0.92);backdrop-filter:blur(16px);border-bottom:1px solid rgba(112,130,155,0.12);">
+    <nav class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between h-28">
+      <a href="index.html" class="flex-shrink-0 block overflow-hidden" style="height:76px;width:240px;">
+        <img src="/Brand_assets/Logo-White.png" alt="AZ Music Studios" style="height:360px;width:auto;max-width:none;margin-top:-140px;margin-left:-109px;" width="1500" height="1200">
+      </a>
+      <ul class="hidden md:flex items-center gap-8 font-heading text-sm font-medium tracking-wide text-white/70">
+        <li><a href="services.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.services">Services</span></a></li>
+        <li><a href="about.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.about">À propos</span></a></li>
+        <li><a href="studio.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.studio">Studio</span></a></li>
+        <li><a href="music.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.music">Musique</span></a></li>
+        <li><a href="films.html" class="nav-link text-white transition-colors duration-200"><span data-i18n="nav.films">AZ Films</span></a></li>
+        <li><a href="courses.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.courses">Cours</span></a></li>
+        <li><a href="consultation.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.consult">Consultation</span></a></li>
+        <li><a href="contact.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.contact">Contact</span></a></li>
+      </ul>
+      <div class="hidden md:flex flex-col items-end gap-2">
+        <a href="index.html#contact" class="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-red text-white text-sm font-heading font-semibold rounded tracking-wide transition-opacity duration-200 hover:opacity-90" style="box-shadow:0 4px 20px rgba(232,37,44,0.35);">
+          <span data-i18n="nav.book">Réserver</span>
+        </a>
+        <div class="flex items-center gap-3">
+          <a href="/films.html" hreflang="en" lang="en" aria-label="English version" class="lang-btn px-2.5 py-1 font-heading text-xs font-semibold tracking-widest text-white/50 hover:text-white rounded border border-white/15 hover:border-white/30 transition-colors duration-200 cursor-pointer" style="letter-spacing:0.1em;">EN</a>
+          <a href="https://www.instagram.com/azmusicstudios?igsh=bnJuOW5mOTFqOHB5&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon text-white/40 hover:text-brand-red">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+          <a href="https://www.facebook.com/share/1PXFc9gZhV/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon text-white/40 hover:text-brand-red">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+          </a>
+          <a href="https://www.tiktok.com/@azmusicbeats" target="_blank" rel="noopener" aria-label="TikTok" class="social-icon text-white/40 hover:text-brand-red">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"></path></svg>
+          </a>
+          <a href="https://www.youtube.com/azmusicstudios" target="_blank" rel="noopener" aria-label="YouTube" class="social-icon text-white/40 hover:text-brand-red">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"></path><polygon points="9.75,15.02 15.5,12 9.75,8.98"></polygon></svg>
+          </a>
+          <a href="https://x.com/azmusicstudios" target="_blank" rel="noopener" aria-label="X" class="social-icon text-white/40 hover:text-brand-red">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+          </a>
+        </div>
+      </div>
+      <button id="menu-btn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Ouvrir le menu">
+        <span class="w-6 h-0.5 bg-white rounded"></span>
+        <span class="w-6 h-0.5 bg-white rounded"></span>
+        <span class="w-6 h-0.5 bg-white rounded"></span>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-6 font-heading text-sm font-medium space-y-4 text-white/80 border-t border-white/10 pt-4">
+      <a href="services.html" class="block hover:text-white transition-colors"><span data-i18n="nav.services">Services</span></a>
+      <a href="about.html" class="block hover:text-white transition-colors"><span data-i18n="nav.about">À propos</span></a>
+      <a href="studio.html" class="block hover:text-white transition-colors"><span data-i18n="nav.studio">Studio</span></a>
+      <a href="music.html" class="block hover:text-white transition-colors"><span data-i18n="nav.music">Musique</span></a>
+      <a href="films.html" class="block text-white"><span data-i18n="nav.films">AZ Films</span></a>
+      <a href="courses.html" class="block hover:text-white transition-colors"><span data-i18n="nav.courses">Cours</span></a>
+      <a href="consultation.html" class="block hover:text-white transition-colors"><span data-i18n="nav.consult">Consultation</span></a>
+      <a href="contact.html" class="block hover:text-white transition-colors"><span data-i18n="nav.contact">Contact</span></a>
+      <a href="/films.html" hreflang="en" lang="en" aria-label="English version" class="lang-btn block text-left text-white/50 hover:text-white font-heading font-semibold text-sm tracking-wide transition-colors">EN</a>
+      <a href="index.html#contact" class="inline-block mt-2 px-5 py-2.5 bg-brand-red text-white rounded text-sm font-semibold tracking-wide" data-i18n="nav.book">Réserver</a>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-28">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+
+    <!-- Grain texture -->
+    <svg class="absolute inset-0 w-full h-full opacity-[0.035] pointer-events-none" aria-hidden="true">
+      <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter>
+      <rect width="100%" height="100%" filter="url(#grain)"></rect>
+    </svg>
+
+    <!-- Radial glow -->
+    <div class="absolute inset-0 pointer-events-none" style="background:radial-gradient(ellipse 60% 55% at 50% 60%, rgba(232,37,44,0.08) 0%, transparent 70%);"></div>
+
+    <div class="hero-content relative z-10 text-center px-6 max-w-4xl mx-auto">
+      <div class="flex items-center justify-center gap-3 mb-6">
+        <div class="waveform-line w-10"></div>
+        <span class="font-heading text-xs font-semibold tracking-[0.25em] uppercase text-brand-red"><span data-i18n="flm.heroLabel">Production visuelle</span></span>
+        <div class="waveform-line w-10"></div>
+      </div>
+
+      <h1 class="font-display leading-none mb-6" style="font-size:clamp(64px,12vw,148px);letter-spacing:-0.02em;">
+        AZ <span class="text-brand-red">FILMS</span>
+      </h1>
+
+      <p class="font-body text-white/60 text-lg md:text-xl max-w-xl mx-auto mb-10" style="line-height:1.7;">
+        <span data-i18n="flm.heroSub">Votre musique mérite une identité visuelle. Nous créons des clips cinématographiques, des reels et des contenus podcast qui donnent vie à votre vision créative.</span>
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#pricing" class="cta-btn">
+          <span data-i18n="flm.pkgBtn">Voir les forfaits</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M4 9l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </a>
+        <a href="contact.html" class="cta-btn-outline"><span data-i18n="flm.touchBtn">Nous contacter</span></a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-50">
+      <span class="font-heading text-xs tracking-[0.2em] uppercase text-white/50"><span data-i18n="flm.scroll">Défiler</span></span>
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="animation:bounce 1.6s ease-in-out infinite;">
+        <path d="M8 3v10M4 9l4 4 4-4" stroke="rgba(232,37,44,0.8)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+    </div>
+    <style>@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}</style>
+  </section>
+
+  <!-- ============================================================
+       WHAT WE DO
+  ============================================================ -->
+  <section class="relative py-28 overflow-hidden" style="background:#17182A;">
+    <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+      <div style="position:absolute;top:-5%;right:-5%;width:40%;height:50%;background:radial-gradient(ellipse at center,rgba(232,37,44,0.05) 0%,transparent 65%);"></div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-6 lg:px-8">
+      <div class="reveal text-center mb-16">
+        <div class="flex items-center justify-center gap-3 mb-4">
+          <div class="waveform-line w-8"></div>
+          <span class="font-heading text-xs font-semibold tracking-[0.2em] uppercase text-brand-red"><span data-i18n="flm.offerLabel">Ce que nous offrons</span></span>
+          <div class="waveform-line w-8"></div>
+        </div>
+        <h2 class="font-display text-5xl md:text-6xl leading-none mb-5" style="letter-spacing: -0.02em; line-height: 1.16;">
+          <span data-i18n="flm.offerTitle">VOTRE VISION,<br>NOTRE OBJECTIF</span>
+        </h2>
+        <p class="font-body text-white/50 text-base max-w-2xl mx-auto" style="line-height:1.75;">
+          <span data-i18n="flm.offerSub">Du concept à la coupe finale, AZ Films gère chaque aspect visuel de votre projet. Qu'il s'agisse d'un clip énergique, de reels brandés ou d'un contenu podcast soigné — nous donnons vie à votre vision.</span>
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+
+        <!-- Music Video -->
+        <div class="reveal delay-1 service-card">
+          <div class="service-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2"></rect></svg>
+          </div>
+          <p class="font-heading text-sm font-semibold text-white mb-1" data-i18n="flm.vid">Clip vidéo</p>
+          <p class="font-body text-xs text-white/40" style="line-height:1.6;" data-i18n="flm.vidDesc">Tournages cinématographiques adaptés à votre son</p>
+        </div>
+
+        <!-- Video Editing -->
+        <div class="reveal delay-2 service-card">
+          <div class="service-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg>
+          </div>
+          <p class="font-heading text-sm font-semibold text-white mb-1" data-i18n="flm.edit">Montage vidéo</p>
+          <p class="font-body text-xs text-white/40" style="line-height:1.6;" data-i18n="flm.editDesc">Coupes précises, rythme fluide, livraison pro</p>
+        </div>
+
+        <!-- Color Grading -->
+        <div class="reveal delay-3 service-card">
+          <div class="service-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a10 10 0 0 1 0 20"></path><path d="M2 12h20"></path></svg>
+          </div>
+          <p class="font-heading text-sm font-semibold text-white mb-1" data-i18n="flm.grade">Étalonnage couleur</p>
+          <p class="font-body text-xs text-white/40" style="line-height:1.6;" data-i18n="flm.gradeDesc">Tons cinématographiques accordés à votre ambiance</p>
+        </div>
+
+        <!-- Basic Effects -->
+        <div class="reveal delay-4 service-card">
+          <div class="service-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </div>
+          <p class="font-heading text-sm font-semibold text-white mb-1" data-i18n="flm.fx">Effets de base</p>
+          <p class="font-body text-xs text-white/40" style="line-height:1.6;" data-i18n="flm.fxDesc">Titres, transitions &amp; motion design</p>
+        </div>
+
+        <!-- Podcast Editing -->
+        <div class="reveal delay-5 service-card">
+          <div class="service-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8252C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>
+          </div>
+          <p class="font-heading text-sm font-semibold text-white mb-1" data-i18n="flm.podcast">Montage podcast</p>
+          <p class="font-body text-xs text-white/40" style="line-height:1.6;">Épisodes synchronisés, prêts à publier</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       VIDEO GALLERY
+  ============================================================ -->
+  <section class="relative py-28 overflow-hidden" style="background:linear-gradient(180deg,#17182A 0%,rgba(23,24,42,0.97) 100%);border-top:1px solid rgba(255,255,255,0.05);">
+    <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+      <div style="position:absolute;top:-5%;left:-5%;width:40%;height:50%;background:radial-gradient(ellipse at center,rgba(232,37,44,0.05) 0%,transparent 65%);"></div>
+      <div style="position:absolute;bottom:0;right:-5%;width:35%;height:45%;background:radial-gradient(ellipse at center,rgba(112,130,155,0.04) 0%,transparent 65%);"></div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-6 lg:px-8">
+
+      <div class="reveal text-center mb-16">
+        <div class="flex items-center justify-center gap-3 mb-4">
+          <div class="waveform-line w-8"></div>
+          <span class="font-heading text-xs font-semibold tracking-[0.2em] uppercase text-brand-red"><span data-i18n="flm.gallLabel">Notre travail</span></span>
+          <div class="waveform-line w-8"></div>
+        </div>
+        <h2 class="font-display text-5xl md:text-6xl leading-none" style="letter-spacing: -0.02em; line-height: 1.16;">
+          <span data-i18n="flm.gallTitle">NOS<br>RÉALISATIONS</span>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+
+        <div class="reveal delay-1 video-card" onclick="playVideo(this,'XKyl0haoB5c')">
+          <div class="video-thumb">
+            <img loading="lazy" decoding="async" src="https://img.youtube.com/vi/XKyl0haoB5c/hqdefault.jpg" alt="Vidéoclip AZ Films 1, produit par AZ Music Studios à Montréal" class="video-thumb-img" width="480" height="360">
+            <div class="video-overlay"></div>
+            <div class="play-btn" aria-label="Lire la vidéo">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"></polygon></svg>
+            </div>
+          </div>
+          <div class="video-iframe-wrap" style="display:none;"></div>
+        </div>
+
+        <div class="reveal delay-2 video-card" onclick="playVideo(this,'d4FtQahNPts')">
+          <div class="video-thumb">
+            <img loading="lazy" decoding="async" src="https://img.youtube.com/vi/d4FtQahNPts/hqdefault.jpg" alt="Vidéoclip AZ Films 2, produit par AZ Music Studios à Montréal" class="video-thumb-img" width="480" height="360">
+            <div class="video-overlay"></div>
+            <div class="play-btn" aria-label="Lire la vidéo">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"></polygon></svg>
+            </div>
+          </div>
+          <div class="video-iframe-wrap" style="display:none;"></div>
+        </div>
+
+        <div class="reveal delay-3 video-card" onclick="playVideo(this,'dEnIe6EM5tM')">
+          <div class="video-thumb">
+            <img loading="lazy" decoding="async" src="https://img.youtube.com/vi/dEnIe6EM5tM/hqdefault.jpg" alt="Vidéoclip AZ Films 3, produit par AZ Music Studios à Montréal" class="video-thumb-img" width="480" height="360">
+            <div class="video-overlay"></div>
+            <div class="play-btn" aria-label="Lire la vidéo">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"></polygon></svg>
+            </div>
+          </div>
+          <div class="video-iframe-wrap" style="display:none;"></div>
+        </div>
+
+        <div class="reveal delay-4 video-card" onclick="playVideo(this,'6I-K10Qmf48')">
+          <div class="video-thumb">
+            <img loading="lazy" decoding="async" src="https://img.youtube.com/vi/6I-K10Qmf48/hqdefault.jpg" alt="Vidéoclip AZ Films 4, produit par AZ Music Studios à Montréal" class="video-thumb-img" width="480" height="360">
+            <div class="video-overlay"></div>
+            <div class="play-btn" aria-label="Lire la vidéo">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"></polygon></svg>
+            </div>
+          </div>
+          <div class="video-iframe-wrap" style="display:none;"></div>
+        </div>
+
+        <div class="reveal delay-1 video-card" onclick="playVideo(this,'DgiffJ8MhMU')">
+          <div class="video-thumb">
+            <img loading="lazy" decoding="async" src="https://img.youtube.com/vi/DgiffJ8MhMU/hqdefault.jpg" alt="Vidéoclip AZ Films 5, produit par AZ Music Studios à Montréal" class="video-thumb-img" width="480" height="360">
+            <div class="video-overlay"></div>
+            <div class="play-btn" aria-label="Lire la vidéo">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"></polygon></svg>
+            </div>
+          </div>
+          <div class="video-iframe-wrap" style="display:none;"></div>
+        </div>
+
+        <div class="reveal delay-2 video-card" onclick="playVideo(this,'HdimA47Ss9s')">
+          <div class="video-thumb">
+            <img loading="lazy" decoding="async" src="https://img.youtube.com/vi/HdimA47Ss9s/hqdefault.jpg" alt="Vidéoclip AZ Films 6, produit par AZ Music Studios à Montréal" class="video-thumb-img" width="480" height="360">
+            <div class="video-overlay"></div>
+            <div class="play-btn" aria-label="Lire la vidéo">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"></polygon></svg>
+            </div>
+          </div>
+          <div class="video-iframe-wrap" style="display:none;"></div>
+        </div>
+
+        <div class="reveal delay-3 video-card" onclick="playVideo(this,'WjXTKSTx3IY')">
+          <div class="video-thumb">
+            <img loading="lazy" decoding="async" src="https://img.youtube.com/vi/WjXTKSTx3IY/hqdefault.jpg" alt="Vidéoclip AZ Films 7, produit par AZ Music Studios à Montréal" class="video-thumb-img" width="480" height="360">
+            <div class="video-overlay"></div>
+            <div class="play-btn" aria-label="Lire la vidéo">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"></polygon></svg>
+            </div>
+          </div>
+          <div class="video-iframe-wrap" style="display:none;"></div>
+        </div>
+
+        <div class="reveal delay-4 video-card" onclick="playVideo(this,'W_Mp6HGFGRQ')">
+          <div class="video-thumb">
+            <img loading="lazy" decoding="async" src="https://img.youtube.com/vi/W_Mp6HGFGRQ/hqdefault.jpg" alt="Vidéoclip AZ Films 8, produit par AZ Music Studios à Montréal" class="video-thumb-img" width="480" height="360">
+            <div class="video-overlay"></div>
+            <div class="play-btn" aria-label="Lire la vidéo">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"></polygon></svg>
+            </div>
+          </div>
+          <div class="video-iframe-wrap" style="display:none;"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .video-card {
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      background: #000;
+      aspect-ratio: 16/9;
+      position: relative;
+    }
+    .video-thumb {
+      position: absolute; inset: 0;
+      transition: opacity 0.2s ease;
+    }
+    .video-thumb-img {
+      width: 100%; height: 100%;
+      object-fit: cover; object-position: center;
+      display: block;
+    }
+    .video-overlay {
+      position: absolute; inset: 0;
+      background: rgba(0,0,0,0.35);
+      transition: background 0.25s ease;
+    }
+    .video-card:hover .video-overlay { background: rgba(0,0,0,0.15); }
+    .play-btn {
+      position: absolute; top: 50%; left: 50%;
+      transform: translate(-50%,-50%);
+      width: 52px; height: 52px;
+      border-radius: 50%;
+      background: rgba(232,37,44,0.9);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 24px rgba(232,37,44,0.5);
+      transition: transform 0.25s cubic-bezier(0.34,1.56,0.64,1), background 0.2s ease;
+    }
+    .play-btn svg { margin-left: 3px; }
+    .video-card:hover .play-btn { transform: translate(-50%,-50%) scale(1.12); background: #E8252C; }
+    .video-iframe-wrap {
+      position: absolute; inset: 0;
+    }
+    .video-iframe-wrap iframe {
+      width: 100%; height: 100%;
+      border: none; display: block;
+    }
+  </style>
+
+  <script>
+    function playVideo(card, id) {
+      var thumb = card.querySelector('.video-thumb');
+      var wrap  = card.querySelector('.video-iframe-wrap');
+      thumb.style.display = 'none';
+      wrap.style.display  = 'block';
+      wrap.innerHTML = '<iframe src="https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0" allow="autoplay; encrypted-media" allowfullscreen></iframe>';
+      card.onclick = null;
+    }
+  </script>
+
+  <!-- ============================================================
+       PRICING
+  ============================================================ -->
+  <section id="pricing" class="relative py-28 overflow-hidden" style="background:linear-gradient(180deg,#17182A 0%,rgba(23,24,42,0.95) 100%);">
+    <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+      <div style="position:absolute;bottom:-10%;left:-5%;width:45%;height:60%;background:radial-gradient(ellipse at center,rgba(232,37,44,0.06) 0%,transparent 65%);"></div>
+      <div style="position:absolute;top:0;right:0;width:30%;height:40%;background:radial-gradient(ellipse at center,rgba(112,130,155,0.04) 0%,transparent 65%);"></div>
+    </div>
+
+    <div class="max-w-5xl mx-auto px-6 lg:px-8">
+
+      <div class="reveal text-center mb-16">
+        <div class="flex items-center justify-center gap-3 mb-4">
+          <div class="waveform-line w-8"></div>
+          <span class="font-heading text-xs font-semibold tracking-[0.2em] uppercase text-brand-red">Forfaits</span>
+          <div class="waveform-line w-8"></div>
+        </div>
+        <h2 class="font-display text-5xl md:text-6xl leading-none" style="letter-spacing: -0.02em; line-height: 1.16;">
+          CHOISISSEZ VOTRE<br><span class="text-brand-red">FORFAIT</span>
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 max-w-3xl mx-auto">
+
+        <!-- Music Video Card -->
+        <div class="reveal delay-1 price-card featured">
+          <!-- Badge -->
+          <div class="absolute -top-3 left-8">
+            <span class="bg-brand-red text-white font-heading font-semibold text-xs tracking-wider px-3 py-1 rounded">Le plus populaire</span>
+          </div>
+
+          <div class="mb-6">
+            <p class="font-heading text-xs font-semibold tracking-[0.2em] uppercase text-brand-red mb-2">Forfait visuel</p>
+            <h3 class="font-display text-3xl leading-none mb-1" style="letter-spacing:-0.01em;">VIDÉOCLIP</h3>
+            <p class="font-body text-white/40 text-sm">Production cinématographique, du début à la fin</p>
+          </div>
+
+          <div class="mb-8">
+            <span class="font-display text-5xl text-white" style="letter-spacing:-0.02em;">1&nbsp;000&nbsp;$</span>
+            <span class="font-body text-white/40 text-sm ml-2">et plus</span>
+          </div>
+
+          <ul class="mb-8 space-y-0">
+            <li class="price-feature"><span class="feature-check">✓</span>Jusqu'à 4 heures de tournage</li>
+            <li class="price-feature"><span class="feature-check">✓</span>Montage vidéo professionnel</li>
+            <li class="price-feature"><span class="feature-check">✓</span>Étalonnage complet des couleurs</li>
+            <li class="price-feature"><span class="feature-check">✓</span>Animations graphiques et titres de base</li>
+            <li class="price-feature"><span class="feature-check">✓</span>1 série de révisions incluse</li>
+            <li class="price-feature"><span class="feature-check">✓</span>Livraison finale prête à publier</li>
+          </ul>
+
+          <a href="contact.html" class="cta-btn w-full justify-center">
+            Réserver
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </a>
+        </div>
+
+        <!-- Reel / Podcast Card -->
+        <div class="reveal delay-2 price-card">
+          <div class="mb-6">
+            <p class="font-heading text-xs font-semibold tracking-[0.2em] uppercase text-brand-red mb-2">Forfait contenu</p>
+            <h3 class="font-display text-3xl leading-none mb-1" style="letter-spacing:-0.01em;">REEL ET PODCAST</h3>
+            <p class="font-body text-white/40 text-sm">Montage de contenu court et long</p>
+          </div>
+
+          <div class="mb-8">
+            <span class="font-display text-4xl text-white/80" style="letter-spacing:-0.02em;">Sur mesure</span>
+            <p class="font-body text-white/35 text-sm mt-1">Le prix varie selon le projet&nbsp;: parlons-en</p>
+          </div>
+
+          <ul class="mb-8 space-y-0">
+            <li class="price-feature"><span class="feature-check">✓</span>Reels Instagram / TikTok</li>
+            <li class="price-feature"><span class="feature-check">✓</span>Montage complet d'épisodes de podcast</li>
+            <li class="price-feature"><span class="feature-check">✓</span>Synchronisation et nettoyage audio</li>
+            <li class="price-feature"><span class="feature-check">✓</span>Sous-titres</li>
+            <li class="price-feature"><span class="feature-check">✓</span>Étalonnage des couleurs sur demande</li>
+            <li class="price-feature"><span class="feature-check">✓</span>Livraison en plusieurs formats</li>
+          </ul>
+
+          <a href="contact.html" class="cta-btn-outline w-full justify-center">
+            Contactez-nous
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EQUIPMENT
+  ============================================================ -->
+  <section class="relative py-28 overflow-hidden" style="background:#17182A;">
+    <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+      <div style="position:absolute;top:-10%;right:-5%;width:40%;height:50%;background:radial-gradient(ellipse at center,rgba(232,37,44,0.05) 0%,transparent 65%);"></div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-6 lg:px-8">
+
+      <div class="reveal text-center mb-20">
+        <div class="flex items-center justify-center gap-3 mb-4">
+          <div class="waveform-line w-8"></div>
+          <span class="font-heading text-xs font-semibold tracking-[0.2em] uppercase text-brand-red">Équipement vidéo</span>
+          <div class="waveform-line w-8"></div>
+        </div>
+        <h2 class="font-display text-5xl md:text-6xl leading-none" style="letter-spacing: -0.02em; line-height: 1.16;">L'ARSENAL<br><span class="text-brand-red">CAMÉRA</span></h2>
+        <p class="font-body text-white/40 text-sm mt-5 max-w-md mx-auto" style="line-height:1.75;">Caméras de cinéma, éclairage et supports professionnels&nbsp;: tout ce qu'il faut pour capter votre vision avec précision.</p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-8 gap-y-12 max-w-4xl mx-auto">
+
+        <!-- Cameras -->
+        <div class="reveal delay-1">
+          <div class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-brand-red mb-5 pb-3" style="border-bottom:1px solid rgba(232,37,44,0.25);">Caméras</div>
+          <ul class="space-y-0">
+            <li class="eq-item"><div class="eq-dot"></div><span class="font-body text-white/65 text-sm leading-snug">Zcam E2-F6</span></li>
+            <li class="eq-item"><div class="eq-dot"></div><span class="font-body text-white/65 text-sm leading-snug">Panasonic GH5</span></li>
+            <li class="eq-item"><div class="eq-dot"></div><span class="font-body text-white/65 text-sm leading-snug">Drone Mavic 2 Pro</span></li>
+          </ul>
+        </div>
+
+        <!-- Monitoring -->
+        <div class="reveal delay-2">
+          <div class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-brand-red mb-5 pb-3" style="border-bottom:1px solid rgba(232,37,44,0.25);">Écoute</div>
+          <ul class="space-y-0">
+            <li class="eq-item"><div class="eq-dot"></div><span class="font-body text-white/65 text-sm leading-snug">Moniteur Neewer</span></li>
+          </ul>
+        </div>
+
+        <!-- Lighting -->
+        <div class="reveal delay-3">
+          <div class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-brand-red mb-5 pb-3" style="border-bottom:1px solid rgba(232,37,44,0.25);">Éclairage</div>
+          <ul class="space-y-0">
+            <li class="eq-item"><div class="eq-dot"></div><span class="font-body text-white/65 text-sm leading-snug">Lumières Aperture</span></li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div class="reveal delay-4">
+          <div class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-brand-red mb-5 pb-3" style="border-bottom:1px solid rgba(232,37,44,0.25);">Support</div>
+          <ul class="space-y-0">
+            <li class="eq-item"><div class="eq-dot"></div><span class="font-body text-white/65 text-sm leading-snug">Trépied</span></li>
+          </ul>
+        </div>
+
+        <!-- Lenses -->
+        <div class="reveal delay-5">
+          <div class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-brand-red mb-5 pb-3" style="border-bottom:1px solid rgba(232,37,44,0.25);">Objectifs</div>
+          <ul class="space-y-0">
+            <li class="eq-item"><div class="eq-dot"></div><span class="font-body text-white/65 text-sm leading-snug">Sigma 18-35mm Art</span></li>
+            <li class="eq-item"><div class="eq-dot"></div><span class="font-body text-white/65 text-sm leading-snug">Sigma 50mm Art</span></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA BAND
+  ============================================================ -->
+  <section class="relative py-24 overflow-hidden" style="background:rgba(232,37,44,0.06);border-top:1px solid rgba(232,37,44,0.12);border-bottom:1px solid rgba(232,37,44,0.12);">
+    <div class="reveal max-w-2xl mx-auto px-6 text-center">
+      <h2 class="font-display text-4xl md:text-5xl leading-none mb-5" style="letter-spacing: -0.02em; line-height: 1.16;">
+        PRÊT À CRÉER<br><span class="text-brand-red">VOTRE VIDÉO&nbsp;?</span>
+      </h2>
+      <p class="font-body text-white/55 text-base mb-8" style="line-height:1.75;">
+        Parlez-nous de votre idée et nous la réaliserons, de la première image au montage final.
+      </p>
+      <a href="contact.html" class="inline-flex items-center gap-2 px-10 py-4 bg-brand-red text-white font-heading font-semibold text-sm tracking-wider rounded transition-opacity duration-200 hover:opacity-90" style="box-shadow:0 8px 32px rgba(232,37,44,0.4);">
+        Contactez-nous
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer style="border-top:1px solid rgba(255,255,255,0.07);background:rgba(0,0,0,0.2);">
+    <div style="border-bottom:1px solid rgba(255,255,255,0.06);" class="py-12">
+      <div class="max-w-xl mx-auto px-6 text-center">
+        <p class="font-heading text-xs font-semibold tracking-[0.2em] uppercase text-brand-red mb-2"><span data-i18n="footer.stay">Restez informé</span></p>
+        <h3 class="font-display text-2xl mb-2" style="letter-spacing:-0.01em;"><span data-i18n="footer.title">REJOIGNEZ LA LISTE</span></h3>
+        <p class="font-body text-white/40 text-sm mb-6" style="line-height:1.7;"><span data-i18n="footer.desc">Nouvelles sorties, actualités du studio et contenu exclusif — directement dans votre boîte mail.</span></p>
+        <form id="mail-form" class="flex gap-2 max-w-sm mx-auto" onsubmit="handleNewsletter(event)">
+          <input type="email" placeholder="votre@courriel.com" data-i18n-ph="ph.email" required="" class="flex-1 px-4 py-3 rounded font-body text-sm text-white placeholder-white/30 focus:outline-none" style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);transition:border-color 0.2s ease;" onfocus="this.style.borderColor='#E8252C'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'">
+          <button type="submit" class="px-5 py-3 bg-brand-red text-white font-heading font-semibold text-sm rounded hover:opacity-90" style="transition:opacity 0.2s ease;box-shadow:0 4px 20px rgba(232,37,44,0.3);flex-shrink:0;">
+            <span data-i18n="footer.sub">S'abonner</span>
+          </button>
+        </form>
+        <p id="subscribe-msg" class="font-body text-xs mt-3 text-brand-red" style="display:none;"><span data-i18n="footer.subMsg">Vous êtes sur la liste&nbsp;!</span></p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="font-body text-white/30 text-sm text-center"><span data-i18n="footer.copy">© 2026 AZ Music Studios. Tous droits réservés. Montréal, QC.</span></p>
+      <div class="flex items-center gap-5">
+        <a href="https://www.instagram.com/azmusicstudios?igsh=bnJuOW5mOTFqOHB5&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon text-white/40 hover:text-brand-red">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="https://www.facebook.com/share/1PXFc9gZhV/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon text-white/40 hover:text-brand-red">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+        <a href="https://www.tiktok.com/@azmusicbeats" target="_blank" rel="noopener" aria-label="TikTok" class="social-icon text-white/40 hover:text-brand-red">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"></path></svg>
+        </a>
+        <a href="https://www.youtube.com/azmusicstudios" target="_blank" rel="noopener" aria-label="YouTube" class="social-icon text-white/40 hover:text-brand-red">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"></path><polygon points="9.75,15.02 15.5,12 9.75,8.98"></polygon></svg>
+        </a>
+        <a href="https://x.com/azmusicstudios" target="_blank" rel="noopener" aria-label="X" class="social-icon text-white/40 hover:text-brand-red">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile menu toggle -->
+  <script>
+    document.getElementById('menu-btn').addEventListener('click', function() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+
+  <!-- Scroll reveal -->
+  <script>
+    (function() {
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      document.querySelectorAll('.reveal').forEach(function(el) {
+        observer.observe(el);
+      });
+    })();
+  </script>
+
+  <script src="/lang.js"></script>
+  <script src="/site.js"></script>
+
+
+</body></html>

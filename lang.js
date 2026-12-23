@@ -625,6 +625,11 @@
     }
   };
 
+  /* French spacing: keep « ? », « : », « $ »… on the same line as the word before */
+  Object.keys(T.fr).forEach(function (k) {
+    T.fr[k] = T.fr[k].replace(/ (?=[?!:;»%$](?![\w]))/g, '\u00a0').replace(/« /g, '«\u00a0');
+  });
+
   function apply(lang) {
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       var key = el.getAttribute('data-i18n');
@@ -638,11 +643,6 @@
         el.placeholder = T[lang][key];
       }
     });
-    document.querySelectorAll('.lang-btn').forEach(function (btn) {
-      btn.textContent = lang === 'en' ? 'FR' : 'EN';
-    });
-    document.documentElement.lang = lang;
-    localStorage.setItem('az_lang', lang);
   }
 
   /* Translate one key into the current language */
@@ -650,21 +650,34 @@
     return T[document.documentElement.lang === 'fr' ? 'fr' : 'en'][key];
   };
 
-  /* Re-apply the saved language to content added after page load */
-  window.applyLang = function () {
-    apply(localStorage.getItem('az_lang') || 'en');
-  };
+  /* English pages are at /, French pages at /fr/ (built by tools/build-fr.mjs). */
+  function current() { return document.documentElement.lang === 'fr' ? 'fr' : 'en'; }
+  function pref(v) {
+    try { return v ? localStorage.setItem('az_lang', v) : localStorage.getItem('az_lang'); } catch (e) { return null; }
+  }
+  function otherUrl() {
+    var a = document.querySelector('a.lang-btn');
+    return a && a.getAttribute('href') + location.search + location.hash;
+  }
+
+  /* Translate content added after page load */
+  window.applyLang = function () { apply(current()); };
 
   window.toggleLang = function () {
-    var cur = localStorage.getItem('az_lang') || 'en';
-    apply(cur === 'en' ? 'fr' : 'en');
+    pref(current() === 'fr' ? 'en' : 'fr');
+    location.href = otherUrl();
   };
 
   document.addEventListener('DOMContentLoaded', function () {
-    var saved = localStorage.getItem('az_lang') || 'en';
-    if (saved === 'fr') apply('fr');
-    document.querySelectorAll('.lang-btn').forEach(function (btn) {
-      btn.textContent = saved === 'en' ? 'FR' : 'EN';
+    /* Visitors who chose French before keep it when they open an English address */
+    if (current() === 'en' && pref() === 'fr') { location.replace(otherUrl()); return; }
+    if (current() === 'fr') apply('fr');
+    document.querySelectorAll('a.lang-btn').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        window.toggleLang();
+      });
     });
   });
 })();

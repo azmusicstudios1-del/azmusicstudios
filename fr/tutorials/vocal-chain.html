@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comment mixer une voix : ma chaîne vocale complète | AZ Music Studios</title>
+  <meta name="description" content="La chaîne vocale exacte que j'utilise chez AZ Music Studios : Melodyne, compression 1176 et LA-2A, Pultec, Saturn, soothe2 et réverbération, plugin par plugin.">
+  <meta property="og:title" content="Comment mixer une voix : ma chaîne vocale complète | AZ Music Studios">
+  <meta property="og:description" content="La chaîne vocale exacte que j'utilise chez AZ Music Studios : Melodyne, compression 1176 et LA-2A, Pultec, Saturn, soothe2 et réverbération, plugin par plugin.">
+  <meta property="og:image" content="https://www.azmusicstudios.com/Images/Wide%202.jpg">
+  <meta property="og:url" content="https://www.azmusicstudios.com/fr/tutorials/vocal-chain.html">
+  <meta property="og:locale" content="fr_CA">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.azmusicstudios.com/fr/tutorials/vocal-chain.html">
+  <link rel="alternate" hreflang="en" href="https://www.azmusicstudios.com/tutorials/vocal-chain.html">
+  <link rel="alternate" hreflang="fr" href="https://www.azmusicstudios.com/fr/tutorials/vocal-chain.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.azmusicstudios.com/tutorials/vocal-chain.html">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Poppins:wght@400;500;600;700&amp;family=Karla:wght@400;500&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#17182A',
+              mid:  '#70829B',
+              red:  '#E8252C',
+            }
+          },
+          fontFamily: {
+            display: ['Anton', 'sans-serif'],
+            heading: ['Poppins', 'sans-serif'],
+            body:    ['Karla', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #17182A; }
+    ::-webkit-scrollbar-thumb { background: #E8252C; border-radius: 3px; }
+
+    html { scroll-behavior: smooth; }
+
+    .nav-link { position: relative; }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -2px; left: 0;
+      width: 0; height: 2px;
+      background: #E8252C;
+      transition: width 0.3s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    .nav-link:hover::after { width: 100%; }
+
+    .social-icon { transition: transform 0.25s cubic-bezier(0.34,1.56,0.64,1), color 0.2s ease; }
+    .social-icon:hover { transform: scale(1.3); }
+
+    .waveform-line {
+      background: linear-gradient(90deg, transparent 0%, #E8252C 30%, #E8252C 70%, transparent 100%);
+      height: 2px;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .hero-text { animation: fadeUp 1s cubic-bezier(0.4,0,0.2,1) 0.2s both; }
+    .hero-sub  { animation: fadeUp 1s cubic-bezier(0.4,0,0.2,1) 0.45s both; }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.75s cubic-bezier(0.4,0,0.2,1), transform 0.75s cubic-bezier(0.4,0,0.2,1);
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-28px);
+      transition: opacity 0.75s cubic-bezier(0.4,0,0.2,1), transform 0.75s cubic-bezier(0.4,0,0.2,1);
+    }
+    .reveal-left.visible { opacity: 1; transform: translateX(0); }
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(28px);
+      transition: opacity 0.75s cubic-bezier(0.4,0,0.2,1), transform 0.75s cubic-bezier(0.4,0,0.2,1);
+    }
+    .reveal-right.visible { opacity: 1; transform: translateX(0); }
+    .delay-1 { transition-delay: 0.1s; }
+    .delay-2 { transition-delay: 0.2s; }
+    .delay-3 { transition-delay: 0.3s; }
+    .delay-4 { transition-delay: 0.4s; }
+
+    .social-icon { transition: transform 0.25s cubic-bezier(0.34,1.56,0.64,1), color 0.2s ease; }
+    .social-icon:hover { transform: scale(1.3); }
+
+    .section-rule {
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(112,130,155,0.15), transparent);
+    }
+
+    /* Article prose styles */
+    .prose-body p {
+      font-family: 'Karla', sans-serif;
+      font-size: 17px;
+      line-height: 1.8;
+      color: rgba(255,255,255,0.72);
+      margin-bottom: 1.25rem;
+    }
+    .prose-body strong {
+      color: rgba(255,255,255,0.92);
+      font-weight: 600;
+    }
+    .prose-body em {
+      color: rgba(255,255,255,0.5);
+      font-style: italic;
+    }
+    .prose-body ul {
+      margin: 1rem 0 1.25rem 0;
+      padding-left: 0;
+      list-style: none;
+    }
+    .prose-body ul li {
+      font-family: 'Karla', sans-serif;
+      font-size: 17px;
+      line-height: 1.8;
+      color: rgba(255,255,255,0.72);
+      padding-left: 1.25rem;
+      position: relative;
+      margin-bottom: 0.5rem;
+    }
+    .prose-body ul li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0.7em;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #E8252C;
+    }
+
+    /* Image placeholder boxes */
+    .img-placeholder {
+      width: 100%;
+      border-radius: 8px;
+      border: 2px dashed rgba(112,130,155,0.35);
+      background: rgba(255,255,255,0.025);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 48px 24px;
+      margin: 2rem 0;
+      text-align: center;
+    }
+    .img-placeholder-label {
+      font-family: 'Poppins', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #70829B;
+    }
+    .img-placeholder-desc {
+      font-family: 'Karla', sans-serif;
+      font-size: 13px;
+      color: rgba(112,130,155,0.6);
+    }
+
+    /* Step header */
+    .step-h2 {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(18px, 2.5vw, 22px);
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: -0.01em;
+      margin-top: 2.75rem;
+      margin-bottom: 0.875rem;
+    }
+
+    /* Chain glance block */
+    .chain-block {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(112,130,155,0.15);
+      border-left: 3px solid #E8252C;
+      border-radius: 6px;
+      padding: 16px 20px;
+      font-family: 'Karla', sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.65);
+      margin: 1.25rem 0;
+    }
+
+    /* CTA card */
+    .cta-card {
+      background: rgba(232,37,44,0.07);
+      border: 1px solid rgba(232,37,44,0.2);
+      border-radius: 10px;
+      padding: 36px 32px;
+    }
+  </style>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Comment je mixe les voix : ma chaîne vocale complète, plugin par plugin",
+  "description": "La chaîne vocale exacte que j'utilise chez AZ Music Studios : Melodyne, compression 1176 et LA-2A, Pultec, Saturn, soothe2 et réverbération, plugin par plugin.",
+  "author": {
+    "@type": "Person",
+    "name": "Anthony Zappavigna",
+    "url": "https://www.azmusicstudios.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AZ Music Studios",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.azmusicstudios.com/Brand_assets/Logo-White.png"
+    }
+  },
+  "datePublished": "2026-07-11",
+  "image": "https://www.azmusicstudios.com/Images/Wide%202.jpg",
+  "mainEntityOfPage": "https://www.azmusicstudios.com/fr/tutorials/vocal-chain.html",
+  "inLanguage": "fr"
+}
+  </script>
+</head>
+<body class="bg-brand-dark font-body text-white overflow-x-hidden">
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <header id="top" class="fixed top-0 left-0 right-0 z-50" style="background: rgba(23,24,42,0.92); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(112,130,155,0.12);">
+    <nav class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between h-28">
+      <a href="../index.html" class="flex-shrink-0 block overflow-hidden" style="height: 76px; width: 240px;">
+        <img src="/Brand_assets/Logo-White.png" alt="AZ Music Studios" style="height: 360px; width: auto; max-width: none; margin-top: -140px; margin-left: -109px;" width="1500" height="1200">
+      </a>
+
+      <ul class="hidden md:flex items-center gap-5 font-heading text-sm font-medium tracking-wide text-white/70" style="white-space: nowrap;">
+        <li><a href="../services.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.services">Services</span></a></li>
+        <li><a href="../about.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.about">À propos</span></a></li>
+        <li><a href="../studio.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.studio">Studio</span></a></li>
+        <li><a href="../music.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.music">Musique</span></a></li>
+        <li><a href="../films.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.films">AZ Films</span></a></li>
+        <li><a href="../courses.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.courses">Cours</span></a></li>
+        <li><a href="../consultation.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.consult">Consultation</span></a></li>
+        <li><a href="../contact.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.contact">Contact</span></a></li>
+        <li><a href="vocal-chain.html" class="nav-link text-white transition-colors duration-200">Tutoriels</a></li>
+      </ul>
+
+      <div class="hidden md:flex flex-col items-end gap-2">
+        <a href="../index.html#contact" class="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-red text-white text-sm font-heading font-semibold rounded tracking-wide transition-opacity duration-200 hover:opacity-90" style="box-shadow: rgba(232, 37, 44, 0.35) 0px 4px 20px; white-space: nowrap;">Réserver</a>
+        <div class="flex items-center gap-3">
+          <a href="/tutorials/vocal-chain.html" hreflang="en" lang="en" aria-label="English version" class="lang-btn px-2.5 py-1 font-heading text-xs font-semibold tracking-widest text-white/50 hover:text-white rounded border border-white/15 hover:border-white/30 transition-colors duration-200 cursor-pointer" style="letter-spacing:0.1em;">EN</a>
+          <a href="https://www.instagram.com/azmusicstudios?igsh=bnJuOW5mOTFqOHB5&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon text-white/40 hover:text-brand-red">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+          <a href="https://www.facebook.com/share/1PXFc9gZhV/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon text-white/40 hover:text-brand-red">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+          </a>
+          <a href="https://www.tiktok.com/@azmusicbeats" target="_blank" rel="noopener" aria-label="TikTok" class="social-icon text-white/40 hover:text-brand-red">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"></path></svg>
+          </a>
+          <a href="https://www.youtube.com/azmusicstudios" target="_blank" rel="noopener" aria-label="YouTube" class="social-icon text-white/40 hover:text-brand-red">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"></path><polygon points="9.75,15.02 15.5,12 9.75,8.98"></polygon></svg>
+          </a>
+          <a href="https://x.com/azmusicstudios" target="_blank" rel="noopener" aria-label="X" class="social-icon text-white/40 hover:text-brand-red">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+          </a>
+        </div>
+      </div>
+
+      <button id="menu-btn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Ouvrir le menu">
+        <span class="w-6 h-0.5 bg-white rounded"></span>
+        <span class="w-6 h-0.5 bg-white rounded"></span>
+        <span class="w-6 h-0.5 bg-white rounded"></span>
+      </button>
+    </nav>
+
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-6 font-heading text-sm font-medium space-y-4 text-white/80 border-t border-white/10 pt-4">
+      <a href="../services.html" class="block hover:text-white transition-colors"><span data-i18n="nav.services">Services</span></a>
+      <a href="../about.html" class="block hover:text-white transition-colors"><span data-i18n="nav.about">À propos</span></a>
+      <a href="../studio.html" class="block hover:text-white transition-colors"><span data-i18n="nav.studio">Studio</span></a>
+      <a href="../music.html" class="block hover:text-white transition-colors"><span data-i18n="nav.music">Musique</span></a>
+      <a href="../films.html" class="block hover:text-white transition-colors"><span data-i18n="nav.films">AZ Films</span></a>
+      <a href="../courses.html" class="block hover:text-white transition-colors"><span data-i18n="nav.courses">Cours</span></a>
+      <a href="../consultation.html" class="block hover:text-white transition-colors"><span data-i18n="nav.consult">Consultation</span></a>
+      <a href="../contact.html" class="block hover:text-white transition-colors"><span data-i18n="nav.contact">Contact</span></a>
+      <a href="vocal-chain.html" class="block text-white">Tutoriels</a>
+      <a href="/tutorials/vocal-chain.html" hreflang="en" lang="en" aria-label="English version" class="lang-btn block text-left text-white/50 hover:text-white font-heading font-semibold text-sm tracking-wide transition-colors">EN</a>
+      <a href="../index.html#contact" class="inline-block mt-2 px-5 py-2.5 bg-brand-red text-white rounded text-sm font-semibold tracking-wide" style="white-space: nowrap;">Réserver</a>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="relative" style="min-height: 60vh;">
+    <div class="absolute inset-0">
+      <img src="/Images/Wide 2.jpg" alt="Régie d'AZ Music Studios" class="w-full h-full object-cover object-center" width="1920" height="1080">
+      <div class="absolute inset-0" style="background: linear-gradient(to bottom, rgba(23,24,42,0.65) 0%, rgba(23,24,42,0.2) 40%, rgba(23,24,42,0.8) 75%, rgba(23,24,42,1) 100%);"></div>
+      <div class="absolute inset-0" style="background: rgba(232,37,44,0.04); mix-blend-mode: screen;"></div>
+      <svg class="absolute inset-0 w-full h-full opacity-[0.025] pointer-events-none" aria-hidden="true">
+        <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter>
+        <rect width="100%" height="100%" filter="url(#grain)"></rect>
+      </svg>
+    </div>
+
+    <div class="absolute bottom-0 left-0 right-0 px-6 pb-12 lg:pb-16">
+      <div class="max-w-3xl mx-auto">
+        <div class="hero-sub mb-3 flex items-center gap-3">
+          <a href="../courses.html" class="font-heading text-xs font-semibold tracking-[0.22em] uppercase text-brand-red hover:opacity-80 transition-opacity">Tutoriels</a>
+          <span class="text-white/20">·</span>
+          <span class="font-heading text-xs font-semibold tracking-[0.15em] uppercase text-white/35">Mixage</span>
+          <span class="text-white/20">·</span>
+          <span class="font-heading text-xs tracking-wide text-white/30">11 juillet 2026</span>
+        </div>
+        <h1 class="hero-text font-display leading-none mb-4" style="font-size: clamp(32px, 6vw, 64px); letter-spacing: -0.02em; line-height: 1.16;">
+          COMMENT JE MIXE LES VOIX&nbsp;:<br>MA CHAÎNE VOCALE COMPLÈTE
+        </h1>
+        <p class="hero-sub font-body text-white/50 text-base" style="max-width: 520px; line-height: 1.7;">
+          La chaîne exacte que j'utilise chez AZ Music Studios, dans l'ordre, avec la raison de chaque étape.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ARTICLE BODY
+  ============================================================ -->
+  <article>
+    <div class="max-w-3xl mx-auto px-6 lg:px-8 py-16">
+
+      <!-- Intro -->
+      <div class="reveal prose-body">
+        <p>Un bon mix de voix, ce n'est pas un plugin magique&nbsp;: c'est une suite de petits gestes précis qui s'additionnent. Voici la chaîne exacte que j'utilise sur les voix chez AZ Music Studios, dans l'ordre, avec la raison de chaque étape. Copiez-la, ajustez-la ou prenez seulement ce qui convient à votre chanson.</p>
+
+        <p class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-white/40 mt-6 mb-2">La chaîne en un coup d'œil</p>
+        <div class="chain-block">
+          Melodyne → Auto-Tune → EQ soustractif → dé-esseur → Fairchild → 1176 → LA-2A → Pultec → Spectre → Saturn 2 → soothe2 → réverbération plate → réverbération room → délai 1/8 → slap delay 1/16
+        </div>
+      </div>
+
+      <!-- Screenshot 1 placeholder -->
+      
+
+      <div class="section-rule my-2"></div>
+
+      <!-- Step 1 -->
+      <div class="reveal">
+        <h2 class="step-h2">Étape 1 — Justesse&nbsp;: Melodyne + Auto-Tune</h2>
+        <div class="prose-body">
+          <p>Je corrige d'abord la justesse, note par note, dans <strong>Melodyne</strong>&nbsp;: c'est transparent et précis, donc la voix reste naturelle. J'ajoute ensuite <strong>Auto-Tune pour la couleur</strong> par-dessus&nbsp;: pas pour corriger, mais pour donner ce brillant et ce caractère modernes. La correction d'abord, la saveur ensuite.</p>
+        </div>
+      </div>
+
+      <!-- Screenshot 2 placeholder -->
+      
+
+      <div class="section-rule my-2"></div>
+
+      <!-- Step 2 -->
+      <div class="reveal">
+        <h2 class="step-h2">Étape 2 — Nettoyage&nbsp;: EQ soustractif (FabFilter Pro-Q 4)</h2>
+        <div class="prose-body">
+          <p>Avant d'ajouter quoi que ce soit, j'enlève les problèmes. Un filtre passe-haut pour le grondement, des coupes étroites sur les résonances agressives, et on dompte la boue (souvent entre 200 et 400 Hz). C'est un <strong>EQ soustractif</strong>&nbsp;: seulement des coupes précises. C'est important de le faire avant la compression&nbsp;: le compresseur doit réagir à la voix, pas à des problèmes que vous n'avez pas encore réglés.</p>
+        </div>
+      </div>
+
+      <!-- Screenshot 3 placeholder -->
+      
+
+      <div class="section-rule my-2"></div>
+
+      <!-- Step 3 -->
+      <div class="reveal">
+        <h2 class="step-h2">Étape 3 — Adoucir les sifflantes&nbsp;: dé-esseur</h2>
+        <div class="prose-body">
+          <p>Les sifflantes, ces «&nbsp;s&nbsp;» et «&nbsp;ch&nbsp;» agressifs, empirent dès qu'on compresse et qu'on sature. Je les attrape donc tôt avec un <strong>dé-esseur réglé sur les sifflantes</strong>. En les contrôlant maintenant, le reste de la chaîne reste doux.</p>
+        </div>
+      </div>
+
+      <div class="section-rule my-2"></div>
+
+      <!-- Step 4 -->
+      <div class="reveal">
+        <h2 class="step-h2">Étape 4 — Couleur et contrôle&nbsp;: la compression</h2>
+        <div class="prose-body">
+          <p>C'est ici que la voix prend son attitude et sa constance. J'empile trois appareils qui font chacun un petit bout du travail&nbsp;:</p>
+          <ul>
+            <li><strong>Fairchild</strong> comme préampli et étage de couleur&nbsp;: une touche de chaleur harmonique vintage dès le départ.</li>
+            <li><strong>UAD 1176</strong>&nbsp;: un compresseur FET rapide qui applique environ <strong>3 dB</strong> de réduction de gain. Il attrape les transitoires, met la voix en avant et lui donne de l'attitude.</li>
+            <li><strong>UAD Teletronix LA-2A en mode «&nbsp;limit&nbsp;»</strong>&nbsp;: un compresseur optique doux qui colle le tout ensemble et garde la voix stable dans le mix.</li>
+          </ul>
+          <p>Le truc, c'est la <strong>compression en série</strong>&nbsp;: chaque appareil n'enlève que quelques dB, donc rien ne sonne écrasé. Mais ensemble, ils rendent la voix solide comme le roc.</p>
+        </div>
+      </div>
+
+      <!-- Screenshot 4 placeholder -->
+      
+
+      <div class="section-rule my-2"></div>
+
+      <!-- Step 5 -->
+      <div class="reveal">
+        <h2 class="step-h2">Étape 5 — Couleur&nbsp;: EQ additif (Pultec)</h2>
+        <div class="prose-body">
+          <p>Maintenant que la voix est contrôlée, j'ajoute du caractère. Le <strong>Pultec</strong> est réputé pour ses graves épais et son «&nbsp;air&nbsp;» soyeux dans les aigus. C'est un <strong>EQ additif</strong>&nbsp;: on sculpte l'ambiance, on ne règle pas de problèmes.</p>
+        </div>
+      </div>
+
+      <div class="section-rule my-2"></div>
+
+      <!-- Step 6 -->
+      <div class="reveal">
+        <h2 class="step-h2">Étape 6 — Saturation&nbsp;: Spectre → Saturn 2</h2>
+        <div class="prose-body">
+          <p>Ce sont les harmoniques qui rendent une voix présente et «&nbsp;forte&nbsp;» sans vraiment monter le volume.</p>
+          <ul>
+            <li><strong>Spectre</strong> ajoute de la saturation sur des fréquences précises&nbsp;: parfait pour l'air et la présence dans les aigus.</li>
+            <li><strong>FabFilter Saturn 2</strong> pour une légère saturation générale&nbsp;: subtile, juste assez de densité et de chaleur.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section-rule my-2"></div>
+
+      <!-- Step 7 -->
+      <div class="reveal">
+        <h2 class="step-h2">Étape 7 — Nettoyer les artéfacts&nbsp;: soothe2</h2>
+        <div class="prose-body">
+          <p>La saturation ajoute des harmoniques, mais elle réveille aussi des résonances agressives et des artéfacts. <strong>Oeksound soothe2</strong> les dompte de façon dynamique, et la voix garde un son doux et haut de gamme. Le placer <em>après</em> la saturation est voulu&nbsp;: il arrondit exactement ce qu'elle a fait ressortir.</p>
+        </div>
+      </div>
+
+      <div class="section-rule my-2"></div>
+
+      <!-- Step 8 -->
+      <div class="reveal">
+        <h2 class="step-h2">Étape 8 — Espace&nbsp;: réverbération (Valhalla plate + Seventh Heaven room)</h2>
+        <div class="prose-body">
+          <p>Deux réverbérations, deux rôles, et les deux sont sur des départs auxiliaires, pas en insertion&nbsp;:</p>
+          <ul>
+            <li><strong>Valhalla en mode «&nbsp;plate&nbsp;»</strong>&nbsp;: le brillant et la tenue classiques d'une voix.</li>
+            <li><strong>LiquidSonics Seventh Heaven</strong> pour une pièce naturelle&nbsp;: place la voix dans un espace crédible.</li>
+          </ul>
+          <p>Combiner une «&nbsp;plate&nbsp;» brillante et une pièce naturelle donne de la profondeur sans noyer la voix.</p>
+        </div>
+      </div>
+
+      <div class="section-rule my-2"></div>
+
+      <!-- Step 9 -->
+      <div class="reveal">
+        <h2 class="step-h2">Étape 9 — Profondeur et largeur&nbsp;: délai (H-Delay)</h2>
+        <div class="prose-body">
+          <ul>
+            <li><strong>Waves H-Delay à la croche (1/8)</strong>&nbsp;: des répétitions rythmiques qui ajoutent de la profondeur et du mouvement, surtout en fin de phrase.</li>
+            <li><strong>H-Delay à la double croche (1/16) en «&nbsp;slap delay&nbsp;»</strong>&nbsp;: très court, il épaissit et élargit la voix sans écho évident.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section-rule my-8"></div>
+
+      <!-- Why the order matters -->
+      <div class="reveal">
+        <h2 class="step-h2" style="margin-top: 0;">Pourquoi l'ordre est important</h2>
+        <div class="prose-body">
+          <p>Corriger → nettoyer → contrôler → colorer → saturer → adoucir → espacer. Chaque étape prépare la suivante&nbsp;: on nettoie avant de compresser pour que le compresseur ne coure pas après les problèmes&nbsp;; on sature avant soothe pour qu'il puisse nettoyer les artéfacts&nbsp;; la réverbération et le délai arrivent à la fin, sur des départs, pour se placer <em>autour de</em> la voix terminée plutôt qu'à l'intérieur du traitement.</p>
+          <p>Deux dernières choses&nbsp;: gardez des niveaux raisonnables entre les plugins pour que rien ne sature à l'étape suivante, et rappelez-vous que c'est mon <strong>point de départ, pas une règle</strong>. Chaque voix est différente, alors fiez-vous à vos oreilles.</p>
+        </div>
+      </div>
+
+      <div class="section-rule my-8"></div>
+
+      <!-- CTA -->
+      <div class="reveal">
+        <div class="cta-card">
+          <p class="font-heading text-xs font-semibold tracking-[0.2em] uppercase text-brand-red mb-3">Vous voulez cette chaîne&nbsp;?</p>
+          <h3 class="font-display text-2xl mb-3" style="letter-spacing: -0.01em;">OBTENEZ LE MODÈLE</h3>
+          <p class="font-body text-white/50 text-sm mb-6" style="line-height: 1.75; max-width: 480px;">J'en prépare un preset prêt à charger, pour que vous puissiez appliquer toute la chaîne sur vos voix en un clic. Inscrivez-vous à l'infolettre et vous le recevrez le jour de sa sortie. Ou, si vous préférez que je mixe votre voix avec cette chaîne, réservez une session.</p>
+          <div class="flex flex-wrap gap-3">
+            <a href="../index.html#contact" class="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-red text-white text-sm font-heading font-semibold rounded tracking-wide hover:opacity-90" style="transition: opacity 0.2s ease; box-shadow: 0 4px 20px rgba(232,37,44,0.35);">
+              S'inscrire à l'infolettre
+            </a>
+            <a href="../contact.html" class="inline-flex items-center gap-2 px-5 py-2.5 text-white text-sm font-heading font-semibold rounded tracking-wide hover:bg-white/10" style="border: 1px solid rgba(255,255,255,0.15); transition: background 0.2s ease;">
+              Réserver une session
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </article>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer style="border-top:1px solid rgba(255,255,255,0.07);background:rgba(0,0,0,0.2);">
+    <div style="border-bottom:1px solid rgba(255,255,255,0.06);" class="py-12">
+      <div class="max-w-xl mx-auto px-6 text-center">
+        <p class="font-heading text-xs font-semibold tracking-[0.2em] uppercase text-brand-red mb-2"><span data-i18n="footer.stay">Restez informé</span></p>
+        <h3 class="font-display text-2xl mb-2" style="letter-spacing:-0.01em;"><span data-i18n="footer.title">REJOIGNEZ LA LISTE</span></h3>
+        <p class="font-body text-white/40 text-sm mb-6" style="line-height:1.7;"><span data-i18n="footer.desc">Nouvelles sorties, actualités du studio et contenu exclusif — directement dans votre boîte mail.</span></p>
+        <form id="mail-form" class="flex gap-2 max-w-sm mx-auto" onsubmit="handleNewsletter(event)">
+          <input type="email" placeholder="votre@courriel.com" data-i18n-ph="ph.email" required="" class="flex-1 px-4 py-3 rounded font-body text-sm text-white placeholder-white/30 focus:outline-none" style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);transition:border-color 0.2s ease;" onfocus="this.style.borderColor='#E8252C'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'">
+          <button type="submit" class="px-5 py-3 bg-brand-red text-white font-heading font-semibold text-sm rounded hover:opacity-90" style="transition:opacity 0.2s ease;box-shadow:0 4px 20px rgba(232,37,44,0.3);flex-shrink:0;">
+            <span data-i18n="footer.sub">S'abonner</span>
+          </button>
+        </form>
+        <p id="subscribe-msg" class="font-body text-xs mt-3 text-brand-red" style="display:none;"><span data-i18n="footer.subMsg">Vous êtes sur la liste&nbsp;!</span></p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="font-body text-white/30 text-sm text-center"><span data-i18n="footer.copy">© 2026 AZ Music Studios. Tous droits réservés. Montréal, QC.</span></p>
+      <div class="flex items-center gap-5">
+        <a href="https://www.instagram.com/azmusicstudios?igsh=bnJuOW5mOTFqOHB5&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon text-white/40 hover:text-brand-red">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="https://www.facebook.com/share/1PXFc9gZhV/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon text-white/40 hover:text-brand-red">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+        <a href="https://www.tiktok.com/@azmusicbeats" target="_blank" rel="noopener" aria-label="TikTok" class="social-icon text-white/40 hover:text-brand-red">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"></path></svg>
+        </a>
+        <a href="https://www.youtube.com/azmusicstudios" target="_blank" rel="noopener" aria-label="YouTube" class="social-icon text-white/40 hover:text-brand-red">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"></path><polygon points="9.75,15.02 15.5,12 9.75,8.98"></polygon></svg>
+        </a>
+        <a href="https://x.com/azmusicstudios" target="_blank" rel="noopener" aria-label="X" class="social-icon text-white/40 hover:text-brand-red">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile menu toggle -->
+  <script>
+    document.getElementById('menu-btn').addEventListener('click', function() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+
+  <!-- Scroll reveal -->
+  <script>
+    (function() {
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.10 });
+      document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(function(el) {
+        observer.observe(el);
+      });
+    })();
+  </script>
+
+  <script src="/lang.js"></script>
+  <script src="/site.js"></script>
+
+
+</body></html>

@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cours de production musicale et de mixage à Montréal | AZ Music Studios</title>
+  <meta name="description" content="Cours privés de production musicale, de mixage et de mastering, en personne à Montréal ou en ligne sur Zoom. Apprenez Logic et Ableton en tête-à-tête.">
+  <meta property="og:title" content="Cours de production musicale et de mixage à Montréal | AZ Music Studios">
+  <meta property="og:description" content="Cours privés de production musicale, de mixage et de mastering, en personne à Montréal ou en ligne sur Zoom. Apprenez Logic et Ableton en tête-à-tête.">
+  <meta property="og:image" content="https://www.azmusicstudios.com/Images/Wide%202.jpg">
+  <meta property="og:url" content="https://www.azmusicstudios.com/fr/courses.html">
+  <meta property="og:locale" content="fr_CA">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.azmusicstudios.com/fr/courses.html">
+  <link rel="alternate" hreflang="en" href="https://www.azmusicstudios.com/courses.html">
+  <link rel="alternate" hreflang="fr" href="https://www.azmusicstudios.com/fr/courses.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.azmusicstudios.com/courses.html">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "itemListElement": [
+    {
+      "@type": "Course",
+      "name": "Le cours Fondation",
+      "description": "4 cours de deux heures en tête-à-tête : enregistrement, mixage, mastering, Logic et Ableton, plugins et équipement. En personne à Montréal ou en ligne sur Zoom.",
+      "provider": {
+        "@type": "Organization",
+        "name": "AZ Music Studios",
+        "sameAs": "https://www.azmusicstudios.com/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "999",
+        "priceCurrency": "CAD"
+      }
+    },
+    {
+      "@type": "Course",
+      "name": "Le cours Immersion totale",
+      "description": "8 cours de deux heures en tête-à-tête pour approfondir l'enregistrement, le mixage, le mastering, Logic et Ableton, les plugins et l'équipement. En personne à Montréal ou en ligne sur Zoom.",
+      "provider": {
+        "@type": "Organization",
+        "name": "AZ Music Studios",
+        "sameAs": "https://www.azmusicstudios.com/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "1999",
+        "priceCurrency": "CAD"
+      }
+    }
+  ],
+  "inLanguage": "fr"
+}
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Poppins:wght@400;500;600;700&amp;family=Karla:wght@400;500&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { brand: { dark:'#17182A', mid:'#70829B', red:'#E8252C' } },
+          fontFamily: {
+            display: ['Anton','sans-serif'],
+            heading: ['Poppins','sans-serif'],
+            body:    ['Karla','sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    ::-webkit-scrollbar { width:6px; }
+    ::-webkit-scrollbar-track { background:#17182A; }
+    ::-webkit-scrollbar-thumb { background:#E8252C; border-radius:3px; }
+    html { scroll-behavior:smooth; }
+
+    .nav-link { position:relative; }
+    .nav-link::after {
+      content:''; position:absolute; bottom:-2px; left:0;
+      width:0; height:2px; background:#E8252C;
+      transition:width 0.3s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    .nav-link:hover::after { width:100%; }
+    .social-icon { transition:transform 0.25s cubic-bezier(0.34,1.56,0.64,1), color 0.2s ease; }
+    .social-icon:hover { transform:scale(1.3); }
+    .waveform-line {
+      background:linear-gradient(90deg,transparent 0%,#E8252C 30%,#E8252C 70%,transparent 100%);
+      height:2px;
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity:0; transform:translateY(28px);
+      transition:opacity 0.75s cubic-bezier(0.4,0,0.2,1), transform 0.75s cubic-bezier(0.4,0,0.2,1);
+    }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+    .delay-1 { transition-delay:0.1s; }
+    .delay-2 { transition-delay:0.2s; }
+    .delay-3 { transition-delay:0.3s; }
+    .delay-4 { transition-delay:0.4s; }
+
+    /* Hero anim */
+    @keyframes fadeUp {
+      from { opacity:0; transform:translateY(20px); }
+      to   { opacity:1; transform:translateY(0); }
+    }
+    .ha1 { animation:fadeUp 0.9s cubic-bezier(0.4,0,0.2,1) 0.1s both; }
+    .ha2 { animation:fadeUp 0.9s cubic-bezier(0.4,0,0.2,1) 0.3s both; }
+    .ha3 { animation:fadeUp 0.9s cubic-bezier(0.4,0,0.2,1) 0.5s both; }
+
+    /* Bullet dots */
+    .learn-item {
+      display:flex; align-items:flex-start; gap:12px;
+      padding:10px 0;
+    }
+    .learn-dot {
+      width:6px; height:6px; border-radius:50%;
+      background:#E8252C; flex-shrink:0; margin-top:8px;
+    }
+
+    /* Course cards */
+    .course-card {
+      background:rgba(255,255,255,0.03);
+      border:1px solid rgba(255,255,255,0.08);
+      border-radius:20px;
+      overflow:hidden;
+      transition:transform 0.35s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.35s ease;
+    }
+    .course-card:hover {
+      transform:translateY(-6px);
+      box-shadow:0 24px 60px rgba(0,0,0,0.5), 0 8px 24px rgba(232,37,44,0.15);
+    }
+
+    /* Sale badge */
+    .sale-badge {
+      background:#E8252C;
+      color:white;
+      font-family:'Poppins',sans-serif;
+      font-weight:700;
+      font-size:11px;
+      letter-spacing:0.08em;
+      text-transform:uppercase;
+      padding:8px 16px;
+      display:flex; align-items:center; justify-content:space-between;
+    }
+
+    /* Feature row */
+    .feat-item {
+      display:flex; align-items:flex-start; gap:10px;
+      padding:10px 0;
+      border-bottom:1px solid rgba(255,255,255,0.06);
+      font-family:'Karla',sans-serif;
+      font-size:12px;
+      letter-spacing:0.04em;
+      text-transform:uppercase;
+      color:rgba(255,255,255,0.5);
+      line-height:1.5;
+    }
+    .feat-item:last-child { border-bottom:none; }
+    .feat-circle {
+      width:18px; height:18px; border-radius:50%;
+      border:1px solid rgba(232,37,44,0.5);
+      display:flex; align-items:center; justify-content:center;
+      flex-shrink:0; margin-top:1px;
+    }
+
+    /* Book button */
+    .book-btn {
+      display:block; width:100%;
+      background:#17182A;
+      border:2px solid white;
+      color:white;
+      font-family:'Poppins',sans-serif;
+      font-weight:700;
+      font-size:13px;
+      letter-spacing:0.12em;
+      text-transform:uppercase;
+      text-align:center;
+      padding:14px 24px;
+      border-radius:6px;
+      transition:background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+    .book-btn:hover {
+      background:#E8252C;
+      border-color:#E8252C;
+      color:white;
+    }
+
+    /* Sub-list indent */
+    .sub-list { padding-left:20px; margin-top:6px; }
+    .sub-list li {
+      list-style:none; position:relative; padding-left:14px;
+      font-family:'Karla',sans-serif; font-size:14px;
+      color:rgba(255,255,255,0.5); line-height:1.9;
+    }
+    .sub-list li::before {
+      content:'—'; position:absolute; left:0;
+      color:rgba(232,37,44,0.5); font-size:11px; top:3px;
+    }
+  </style>
+</head>
+<body class="bg-brand-dark font-body text-white overflow-x-hidden">
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <header id="top" class="fixed top-0 left-0 right-0 z-50" style="background:rgba(23,24,42,0.92);backdrop-filter:blur(16px);border-bottom:1px solid rgba(112,130,155,0.12);">
+    <nav class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between h-28">
+      <a href="index.html" class="flex-shrink-0 block overflow-hidden" style="height:76px;width:240px;">
+        <img src="/Brand_assets/Logo-White.png" alt="AZ Music Studios" style="height:360px;width:auto;max-width:none;margin-top:-140px;margin-left:-109px;" width="1500" height="1200">
+      </a>
+      <ul class="hidden md:flex items-center gap-8 font-heading text-sm font-medium tracking-wide text-white/70">
+        <li><a href="services.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.services">Services</span></a></li>
+        <li><a href="about.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.about">À propos</span></a></li>
+        <li><a href="studio.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.studio">Studio</span></a></li>
+        <li><a href="music.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.music">Musique</span></a></li>
+        <li><a href="films.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.films">AZ Films</span></a></li>
+        <li><a href="courses.html" class="nav-link text-white transition-colors duration-200"><span data-i18n="nav.courses">Cours</span></a></li>
+        <li><a href="consultation.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.consult">Consultation</span></a></li>
+        <li><a href="contact.html" class="nav-link hover:text-white transition-colors duration-200"><span data-i18n="nav.contact">Contact</span></a></li>
+      </ul>
+      <div class="hidden md:flex flex-col items-end gap-2">
+        <a href="index.html#contact" class="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-red text-white text-sm font-heading font-semibold rounded tracking-wide transition-opacity duration-200 hover:opacity-90" style="box-shadow:0 4px 20px rgba(232,37,44,0.35);">
+          <span data-i18n="nav.book">Réserver</span>
+        </a>
+        <div class="flex items-center gap-3">
+          <a href="/courses.html" hreflang="en" lang="en" aria-label="English version" class="lang-btn px-2.5 py-1 font-heading text-xs font-semibold tracking-widest text-white/50 hover:text-white rounded border border-white/15 hover:border-white/30 transition-colors duration-200 cursor-pointer" style="letter-spacing:0.1em;">EN</a>
+          <a href="https://www.instagram.com/azmusicstudios?igsh=bnJuOW5mOTFqOHB5&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon text-white/40 hover:text-brand-red">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+          <a href="https://www.facebook.com/share/1PXFc9gZhV/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon text-white/40 hover:text-brand-red">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+          </a>
+          <a href="https://www.tiktok.com/@azmusicbeats" target="_blank" rel="noopener" aria-label="TikTok" class="social-icon text-white/40 hover:text-brand-red">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"></path></svg>
+          </a>
+          <a href="https://www.youtube.com/azmusicstudios" target="_blank" rel="noopener" aria-label="YouTube" class="social-icon text-white/40 hover:text-brand-red">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"></path><polygon points="9.75,15.02 15.5,12 9.75,8.98"></polygon></svg>
+          </a>
+          <a href="https://x.com/azmusicstudios" target="_blank" rel="noopener" aria-label="X" class="social-icon text-white/40 hover:text-brand-red">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+          </a>
+        </div>
+      </div>
+      <button id="menu-btn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Ouvrir le menu">
+        <span class="w-6 h-0.5 bg-white rounded"></span>
+        <span class="w-6 h-0.5 bg-white rounded"></span>
+        <span class="w-6 h-0.5 bg-white rounded"></span>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-6 font-heading text-sm font-medium space-y-4 text-white/80 border-t border-white/10 pt-4">
+      <a href="services.html" class="block hover:text-white transition-colors"><span data-i18n="nav.services">Services</span></a>
+      <a href="about.html" class="block hover:text-white transition-colors"><span data-i18n="nav.about">À propos</span></a>
+      <a href="studio.html" class="block hover:text-white transition-colors"><span data-i18n="nav.studio">Studio</span></a>
+      <a href="music.html" class="block hover:text-white transition-colors"><span data-i18n="nav.music">Musique</span></a>
+      <a href="films.html" class="block hover:text-white transition-colors"><span data-i18n="nav.films">AZ Films</span></a>
+      <a href="courses.html" class="block text-white"><span data-i18n="nav.courses">Cours</span></a>
+      <a href="consultation.html" class="block hover:text-white transition-colors"><span data-i18n="nav.consult">Consultation</span></a>
+      <a href="contact.html" class="block hover:text-white transition-colors"><span data-i18n="nav.contact">Contact</span></a>
+      <a href="/courses.html" hreflang="en" lang="en" aria-label="English version" class="lang-btn block text-left text-white/50 hover:text-white font-heading font-semibold text-sm tracking-wide transition-colors">EN</a>
+      <a href="index.html#contact" class="inline-block mt-2 px-5 py-2.5 bg-brand-red text-white rounded text-sm font-semibold tracking-wide" data-i18n="nav.book">Réserver</a>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="relative pt-40 pb-24 overflow-hidden">
+    <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+      <div style="position:absolute;top:-5%;left:50%;transform:translateX(-50%);width:70%;height:70%;background:radial-gradient(ellipse at center,rgba(232,37,44,0.07) 0%,transparent 65%);"></div>
+      <div style="position:absolute;top:0;left:50%;transform:translateX(-50%);width:80%;height:1px;background:linear-gradient(90deg,transparent,rgba(112,130,155,0.2),transparent);"></div>
+    </div>
+
+    <div class="max-w-3xl mx-auto px-6 text-center">
+      <div class="ha1 flex items-center justify-center gap-3 mb-6">
+        <div class="waveform-line w-8"></div>
+        <span class="font-heading text-xs font-semibold tracking-[0.22em] uppercase text-brand-red"><span data-i18n="crs.heroLabel">Cours privés individuels</span></span>
+        <div class="waveform-line w-8"></div>
+      </div>
+
+      <h1 class="ha2 font-display leading-none mb-10" style="font-size:clamp(52px,9vw,104px);letter-spacing:-0.02em;">
+        COURS DE<br><span class="text-brand-red">PRODUCTION</span>
+      </h1>
+
+      <div class="ha3 space-y-5 text-white/55 font-body text-base" style="line-height:1.85;max-width:640px;margin:0 auto;">
+        <p>AZ Music Studios offre des cours privés, en tête-à-tête, à tous ceux qui veulent apprendre l'ingénierie sonore. Que vous soyez débutant et vouliez commencer par la base, ou que vous ayez déjà des connaissances et vouliez aller plus loin, ces cours sont faits pour vous.</p>
+        <p>Les écoles d'ingénierie sonore peuvent coûter <strong class="text-white/80 font-medium">très cher</strong>, et bien souvent, les cours ne sont pas si intéressants. Avec les cours d'AZ, on se concentre sur ce qui compte vraiment, sans remplissage.</p>
+        <p>Si vous débutez, on part de zéro&nbsp;: les bases de Logic et d'Ableton, des techniques simples d'enregistrement et de mixage, puis on progresse. Si vous êtes déjà à l'aise avec la base, on passe directement au mixage et au mastering avancés. Les cours avancent à <em class="text-white/70">votre rythme</em>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WHAT YOU WILL LEARN
+  ============================================================ -->
+  <section class="relative overflow-hidden" style="border-top:1px solid rgba(255,255,255,0.06);">
+    <!-- Background image -->
+    <div class="absolute inset-0">
+      <img src="/Images/Wide.jpg" alt="Régie d'AZ Music Studios, Montréal" class="w-full h-full object-cover object-center" style="filter:brightness(0.18) saturate(0.6);" width="1920" height="1080">
+      <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(23,24,42,0.7) 0%,rgba(23,24,42,0.55) 50%,rgba(23,24,42,0.85) 100%);"></div>
+    </div>
+
+    <div class="relative z-10 py-24 px-6">
+      <div class="max-w-3xl mx-auto">
+        <div class="reveal text-center mb-14">
+          <div class="flex items-center justify-center gap-3 mb-4">
+            <div class="waveform-line w-8"></div>
+            <span class="font-heading text-xs font-semibold tracking-[0.22em] uppercase text-brand-red"><span data-i18n="crs.currLabel">Programme</span></span>
+            <div class="waveform-line w-8"></div>
+          </div>
+          <h2 class="font-display text-4xl md:text-6xl leading-none" style="letter-spacing: -0.02em; line-height: 1.16;">
+            CE QUE VOUS<br><span class="text-brand-red">ALLEZ APPRENDRE</span>
+          </h2>
+        </div>
+
+        <div class="space-y-0 max-w-xl mx-auto">
+          <div class="reveal delay-1 learn-item">
+            <span class="learn-dot"></span>
+            <p class="font-body text-white/70 text-base" style="line-height:1.75;">Comment utiliser <strong class="text-white font-medium">Logic et Ableton</strong>, les logiciels de référence de l'industrie pour l'enregistrement, le mixage et le mastering.</p>
+          </div>
+          <div class="reveal delay-1 learn-item">
+            <span class="learn-dot"></span>
+            <p class="font-body text-white/70 text-base" style="line-height:1.75;">Les bonnes techniques d'enregistrement.</p>
+          </div>
+          <div class="reveal delay-2 learn-item">
+            <span class="learn-dot"></span>
+            <p class="font-body text-white/70 text-base" style="line-height:1.75;">Quels micros et quel équipement choisir pour votre studio maison.</p>
+          </div>
+          <div class="reveal delay-2 learn-item">
+            <span class="learn-dot"></span>
+            <div>
+              <p class="font-body text-white/70 text-base" style="line-height:1.75;">Comment utiliser différents plugins pour améliorer la qualité de votre musique&nbsp;:</p>
+              <ul class="sub-list mt-2">
+                <li>Égalisation (EQ)</li>
+                <li>Compression</li>
+                <li>Dé-essage</li>
+                <li>Saturation</li>
+                <li>Réverbération et délai</li>
+                <li>Correction de justesse</li>
+                <li>Et bien plus…</li>
+              </ul>
+            </div>
+          </div>
+          <div class="reveal delay-3 learn-item">
+            <span class="learn-dot"></span>
+            <p class="font-body text-white/70 text-base" style="line-height:1.75;">Des techniques de mixage qui donneront un son professionnel à votre musique.</p>
+          </div>
+          <div class="reveal delay-3 learn-item">
+            <span class="learn-dot"></span>
+            <p class="font-body text-white/70 text-base" style="line-height:1.75;">Des techniques de mastering de haut niveau.</p>
+          </div>
+          <div class="reveal delay-4 learn-item">
+            <span class="learn-dot"></span>
+            <p class="font-body text-white/70 text-base" style="line-height:1.75;">Des conseils professionnels pour lancer votre carrière&nbsp;: trouver des clients, monter votre studio, bâtir votre marque.</p>
+          </div>
+          <div class="reveal delay-4 learn-item">
+            <span class="learn-dot"></span>
+            <p class="font-body text-white/70 text-base" style="line-height:1.75;">Des démonstrations de mixage en personne.</p>
+          </div>
+          <div class="reveal delay-4 learn-item">
+            <span class="learn-dot"></span>
+            <p class="font-body text-white/70 text-base" style="line-height:1.75;">Des techniques de création de beats et de production musicale.</p>
+          </div>
+          <div class="reveal delay-4 learn-item">
+            <span class="learn-dot"></span>
+            <p class="font-body text-white/70 text-base" style="line-height:1.75;">Et bien plus…</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       COURSE OPTIONS & PRICING
+  ============================================================ -->
+  <section id="pricing" class="py-28 overflow-hidden" style="border-top:1px solid rgba(255,255,255,0.06);">
+    <div class="absolute pointer-events-none" aria-hidden="true" style="top:60%;left:50%;transform:translate(-50%,-50%);width:80%;height:80%;background:radial-gradient(ellipse at center,rgba(232,37,44,0.05) 0%,transparent 65%);position:absolute;"></div>
+
+    <div class="max-w-5xl mx-auto px-6">
+
+      <!-- Section header -->
+      <div class="reveal text-center mb-6">
+        <div class="flex items-center justify-center gap-3 mb-4">
+          <div class="waveform-line w-8"></div>
+          <span class="font-heading text-xs font-semibold tracking-[0.22em] uppercase text-brand-red"><span data-i18n="crs.pricingLabel">Tarifs</span></span>
+          <div class="waveform-line w-8"></div>
+        </div>
+        <h2 class="font-display text-4xl md:text-6xl leading-none mb-6" style="letter-spacing: -0.02em; line-height: 1.16;">
+          OPTIONS DE COURS<br><span class="text-brand-red">ET TARIFS</span>
+        </h2>
+        <p class="font-body text-white/50 text-base max-w-lg mx-auto mb-2" style="line-height:1.8;">
+          Tous les cours sont en tête-à-tête. Toute personne additionnelle paie le même tarif&nbsp;: les prix sont <strong class="text-white/70">par personne</strong>.
+        </p>
+        <p class="font-body text-white/40 text-sm mb-8" style="line-height:1.7;">
+          Pour toute question avant l'achat, écrivez ou téléphonez directement à Anthony Zappavigna.
+        </p>
+        <a href="index.html#contact" class="inline-flex items-center gap-2 px-8 py-3 border border-white/25 text-white font-heading font-semibold text-sm tracking-wider rounded hover:border-brand-red hover:text-brand-red transition-colors duration-200">
+          Contact
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </a>
+      </div>
+
+      <!-- Cards -->
+      <div class="grid md:grid-cols-2 gap-8 mt-16">
+
+        <!-- ---- CARD 1: The Foundation Course ---- -->
+        <div class="reveal delay-1 course-card">
+          <!-- Photo -->
+          <div style="height:200px;overflow:hidden;position:relative;">
+            <img loading="lazy" decoding="async" src="/Images/Keyboard 1.jpg" alt="Clavier Arturia Keylab 88 MKII, cours Fondation d'AZ Music Studios" style="width:100%;height:100%;object-fit:cover;object-position:center;" width="1920" height="1080">
+            <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(23,24,42,0.7) 0%,transparent 60%);"></div>
+          </div>
+
+          <!-- Sale badge -->
+          <div class="sale-badge">
+            <span>🔥 EN PROMOTION&nbsp;! 200&nbsp;$ DE RABAIS&nbsp;!</span>
+            <span style="font-weight:400;opacity:0.75;font-size:10px;">PRIX RÉGULIER&nbsp;: 1 199&nbsp;$</span>
+          </div>
+
+          <!-- Card body -->
+          <div class="p-7">
+            <p class="font-heading text-xs font-semibold tracking-[0.15em] uppercase text-white/40 mb-1"><span data-i18n="crs.opt1Label">Option 01</span></p>
+            <h3 class="font-display text-2xl leading-tight mb-4" style="letter-spacing:-0.01em;" data-i18n="crs.opt1Title">Le cours<br>Fondation</h3>
+
+            <!-- Price -->
+            <div class="flex items-start gap-1 mb-5">
+              
+              <span class="font-display text-6xl text-white leading-none" style="letter-spacing:-0.02em;">999</span><span class="font-heading text-xl font-semibold text-white/50 mt-1" style="margin-left: 6px;">$</span>
+            </div>
+
+            <p class="font-body text-white/55 text-sm mb-6" style="line-height:1.75;">
+              Que vous débutiez ou que vous ayez déjà quelques connaissances à approfondir, ce cours convient à tous les niveaux.
+            </p>
+
+            <a href="index.html#contact" class="book-btn mb-7" data-i18n="svc.bookNow">Réserver</a>
+
+            <!-- Features -->
+            <div class="mt-6 space-y-0">
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>4 cours au total</span>
+              </div>
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>Chaque cours dure 2 heures</span>
+              </div>
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>1 cours par semaine pendant un mois (ou 2 par semaine pendant deux semaines)</span>
+              </div>
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>En personne ou sur Zoom</span>
+              </div>
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>Approfondissez vos connaissances en ingénierie sonore</span>
+              </div>
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>Apprenez les techniques de mixage, de mastering et d'enregistrement</span>
+              </div>
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>Apprenez à utiliser Logic et Ableton</span>
+              </div>
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>Découvrez différents plugins</span>
+              </div>
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>Comprenez l'équipement audio, les micros, les interfaces, etc.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ---- CARD 2: The Full Immersion Course ---- -->
+        <div class="reveal delay-2 course-card" style="border-color:rgba(232,37,44,0.3);">
+          <!-- Photo -->
+          <div style="height:200px;overflow:hidden;position:relative;">
+            <img loading="lazy" decoding="async" src="/Images/Neve.jpg" alt="Équipement Neve, cours Immersion totale d'AZ Music Studios" style="width:100%;height:100%;object-fit:cover;object-position:center;" width="1920" height="1080">
+            <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(23,24,42,0.7) 0%,transparent 60%);"></div>
+          </div>
+
+          <!-- Sale badge -->
+          <div class="sale-badge" style="background:rgba(232,37,44,0.85);">
+            <span>🔥 EN PROMOTION&nbsp;! 200&nbsp;$ DE RABAIS&nbsp;!</span>
+            <span style="font-weight:400;opacity:0.75;font-size:10px;">PRIX RÉGULIER&nbsp;: 2 199&nbsp;$</span>
+          </div>
+
+          <!-- Card body -->
+          <div class="p-7">
+            <p class="font-heading text-xs font-semibold tracking-[0.15em] uppercase text-brand-red mb-1"><span data-i18n="crs.opt2Label">Option 02 — Le plus populaire</span></p>
+            <h3 class="font-display text-2xl leading-tight mb-4" style="letter-spacing:-0.01em;" data-i18n="crs.opt2Title">Le cours<br>Immersion totale</h3>
+
+            <!-- Price -->
+            <div class="flex items-start gap-1 mb-5">
+              
+              <span class="font-display text-6xl text-white leading-none" style="letter-spacing:-0.02em;">1&nbsp;999</span><span class="font-heading text-xl font-semibold text-white/50 mt-1" style="margin-left: 6px;">$</span>
+            </div>
+
+            <p class="font-body text-white/55 text-sm mb-6" style="line-height:1.75;">
+              Ce cours s'adresse à ceux qui veulent un apprentissage plus poussé et plus immersif. Les deux cours couvrent les mêmes sujets&nbsp;: celui-ci vous donne simplement plus de temps et de profondeur.
+            </p>
+
+            <a href="index.html#contact" class="book-btn mb-7" style="background:#E8252C;border-color:#E8252C;" data-i18n="svc.bookNow">Réserver</a>
+
+            <!-- Features -->
+            <div class="mt-6 space-y-0">
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>8 cours au total</span>
+              </div>
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>Chaque cours dure 2 heures</span>
+              </div>
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>1 cours par semaine pendant deux mois (ou 2 par semaine pendant un mois)</span>
+              </div>
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>En personne ou sur Zoom</span>
+              </div>
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>Approfondissez vos connaissances en ingénierie sonore</span>
+              </div>
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>Apprenez les techniques de mixage, de mastering et d'enregistrement</span>
+              </div>
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>Apprenez à utiliser Logic et Ableton</span>
+              </div>
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>Découvrez différents plugins</span>
+              </div>
+              <div class="feat-item">
+                <div class="feat-circle"><svg width="8" height="8" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#E8252C"></circle></svg></div>
+                <span>Comprenez l'équipement audio, les micros, les interfaces, etc.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="border-top:1px solid rgba(255,255,255,0.07);background:rgba(0,0,0,0.2);">
+    <div style="border-bottom:1px solid rgba(255,255,255,0.06);" class="py-12">
+      <div class="max-w-xl mx-auto px-6 text-center">
+        <p class="font-heading text-xs font-semibold tracking-[0.2em] uppercase text-brand-red mb-2"><span data-i18n="footer.stay">Restez informé</span></p>
+        <h3 class="font-display text-2xl mb-2" style="letter-spacing:-0.01em;"><span data-i18n="footer.title">REJOIGNEZ LA LISTE</span></h3>
+        <p class="font-body text-white/40 text-sm mb-6" style="line-height:1.7;"><span data-i18n="footer.desc">Nouvelles sorties, actualités du studio et contenu exclusif — directement dans votre boîte mail.</span></p>
+        <form id="mail-form" class="flex gap-2 max-w-sm mx-auto" onsubmit="handleNewsletter(event)">
+          <input type="email" placeholder="votre@courriel.com" data-i18n-ph="ph.email" required="" class="flex-1 px-4 py-3 rounded font-body text-sm text-white placeholder-white/30 focus:outline-none" style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);transition:border-color 0.2s ease;" onfocus="this.style.borderColor='#E8252C'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'">
+          <button type="submit" class="px-5 py-3 bg-brand-red text-white font-heading font-semibold text-sm rounded hover:opacity-90" style="transition:opacity 0.2s ease;box-shadow:0 4px 20px rgba(232,37,44,0.3);flex-shrink:0;">
+            <span data-i18n="footer.sub">S'abonner</span>
+          </button>
+        </form>
+        <p id="subscribe-msg" class="font-body text-xs mt-3 text-brand-red" style="display:none;"><span data-i18n="footer.subMsg">Vous êtes sur la liste&nbsp;!</span></p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="font-body text-white/30 text-sm text-center"><span data-i18n="footer.copy">© 2026 AZ Music Studios. Tous droits réservés. Montréal, QC.</span></p>
+      <div class="flex items-center gap-5">
+        <a href="https://www.instagram.com/azmusicstudios?igsh=bnJuOW5mOTFqOHB5&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon text-white/40 hover:text-brand-red">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="https://www.facebook.com/share/1PXFc9gZhV/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon text-white/40 hover:text-brand-red">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+        <a href="https://www.tiktok.com/@azmusicbeats" target="_blank" rel="noopener" aria-label="TikTok" class="social-icon text-white/40 hover:text-brand-red">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"></path></svg>
+        </a>
+        <a href="https://www.youtube.com/azmusicstudios" target="_blank" rel="noopener" aria-label="YouTube" class="social-icon text-white/40 hover:text-brand-red">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"></path><polygon points="9.75,15.02 15.5,12 9.75,8.98"></polygon></svg>
+        </a>
+        <a href="https://x.com/azmusicstudios" target="_blank" rel="noopener" aria-label="X" class="social-icon text-white/40 hover:text-brand-red">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menu-btn').addEventListener('click', function() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+  <script>
+    (function() {
+      var obs = new IntersectionObserver(function(entries) {
+        entries.forEach(function(e) {
+          if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+        });
+      }, { threshold: 0.06 });
+      document.querySelectorAll('.reveal').forEach(function(el) { obs.observe(el); });
+    })();
+  </script>
+
+  <script src="/lang.js"></script>
+  <script src="/site.js"></script>
+
+
+</body></html>
