@@ -1179,16 +1179,22 @@
           <div class="grid sm:grid-cols-2 gap-5">
             <div>
               <label class="font-heading text-xs font-semibold tracking-wide text-white/50 uppercase block mb-2" data-i18n="idx.fName">First Name</label>
-              <input type="text" name="first_name" placeholder="Anthony" class="form-input w-full rounded px-4 py-3 font-body text-sm text-white placeholder-white/25 transition-colors duration-200" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);" />
+              <input type="text" name="first_name" required autocomplete="given-name" placeholder="Anthony" class="form-input w-full rounded px-4 py-3 font-body text-sm text-white placeholder-white/25 transition-colors duration-200" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);" />
             </div>
             <div>
               <label class="font-heading text-xs font-semibold tracking-wide text-white/50 uppercase block mb-2" data-i18n="idx.lName">Last Name</label>
               <input type="text" name="last_name" placeholder="Zappavigna" class="form-input w-full rounded px-4 py-3 font-body text-sm text-white placeholder-white/25 transition-colors duration-200" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);" />
             </div>
           </div>
-          <div>
-            <label class="font-heading text-xs font-semibold tracking-wide text-white/50 uppercase block mb-2" data-i18n="idx.formEmail">Email</label>
-            <input type="email" name="email" placeholder="your@email.com" class="form-input w-full rounded px-4 py-3 font-body text-sm text-white placeholder-white/25 transition-colors duration-200" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);" />
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="font-heading text-xs font-semibold tracking-wide text-white/50 uppercase block mb-2" data-i18n="idx.formEmail">Email</label>
+              <input type="email" name="email" required autocomplete="email" placeholder="your@email.com" class="form-input w-full rounded px-4 py-3 font-body text-sm text-white placeholder-white/25 transition-colors duration-200" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);" />
+            </div>
+            <div>
+              <label class="font-heading text-xs font-semibold tracking-wide text-white/50 uppercase block mb-2" data-i18n="idx.formPhone">Phone (optional)</label>
+              <input type="tel" name="phone" autocomplete="tel" placeholder="(514) 555-0123" class="form-input w-full rounded px-4 py-3 font-body text-sm text-white placeholder-white/25 transition-colors duration-200" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);" />
+            </div>
           </div>
           <div>
             <label class="font-heading text-xs font-semibold tracking-wide text-white/50 uppercase block mb-2" data-i18n="idx.formSvc">Service</label>
@@ -1202,7 +1208,7 @@
           </div>
           <div>
             <label class="font-heading text-xs font-semibold tracking-wide text-white/50 uppercase block mb-2" data-i18n="idx.formMsg">Message</label>
-            <textarea name="message" rows="4" placeholder="Tell us about your project..." class="form-input w-full rounded px-4 py-3 font-body text-sm text-white placeholder-white/25 transition-colors duration-200 resize-none" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);"></textarea>
+            <textarea name="message" required rows="4" placeholder="Tell us about your project..." class="form-input w-full rounded px-4 py-3 font-body text-sm text-white placeholder-white/25 transition-colors duration-200 resize-none" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);"></textarea>
           </div>
           <button type="submit" id="home-submit-btn"
                   class="btn-primary w-full py-4 bg-brand-red text-white font-heading font-semibold text-sm tracking-wider rounded transition-opacity duration-200 hover:opacity-90 focus-visible:ring-2 focus-visible:ring-brand-red focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark"
@@ -1225,7 +1231,7 @@
         <h3 class="font-display text-2xl mb-2" style="letter-spacing:-0.01em;"><span data-i18n="footer.title">JOIN THE MAILING LIST</span></h3>
         <p class="font-body text-white/40 text-sm mb-6" style="line-height:1.7;"><span data-i18n="footer.desc">New releases, studio news, and exclusive content — straight to your inbox.</span></p>
         <form id="mail-form" class="flex gap-2 max-w-sm mx-auto"
-              onsubmit="event.preventDefault();document.getElementById('subscribe-msg').style.display='block';this.reset();">
+              onsubmit="handleNewsletter(event)">
           <input type="email" placeholder="your@email.com" required
             class="flex-1 px-4 py-3 rounded font-body text-sm text-white placeholder-white/30 focus:outline-none"
             style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);transition:border-color 0.2s ease;"
@@ -1486,5 +1492,6 @@
   </script>
 
   <script src="lang.js"></script>
+  <script src="site.js"></script>
 </body>
 </html>

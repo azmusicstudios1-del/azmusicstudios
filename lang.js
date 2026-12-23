@@ -20,6 +20,7 @@
       'footer.desc':      'New releases, studio news, and exclusive content — straight to your inbox.',
       'footer.sub':       'Subscribe',
       'footer.subMsg':    "You're on the list!",
+      'footer.subErr':    'Sign-up failed. Please try again or email us at azmusicstudios1@gmail.com.',
       'footer.copy':      '© 2026 AZ Music Studios. All rights reserved. Montreal, QC.',
       /* INDEX — hero */
       'idx.heroLabel':    "Montreal's Premier Recording Studio",
@@ -87,6 +88,7 @@
       'idx.fName':        'First Name',
       'idx.lName':        'Last Name',
       'idx.formEmail':    'Email',
+      'idx.formPhone':    'Phone (optional)',
       'idx.formSvc':      'Service',
       'idx.svcDefault':   'Select a service...',
       'idx.svcRec':       'Recording',
@@ -292,6 +294,7 @@
       'footer.desc':      'Nouvelles sorties, actualités du studio et contenu exclusif — directement dans votre boîte mail.',
       'footer.sub':       "S'abonner",
       'footer.subMsg':    'Vous êtes sur la liste !',
+      'footer.subErr':    "L'inscription n'a pas fonctionné. Réessayez ou écrivez-nous à azmusicstudios1@gmail.com.",
       'footer.copy':      '© 2026 AZ Music Studios. Tous droits réservés. Montréal, QC.',
       /* INDEX — hero */
       'idx.heroLabel':    "Le studio d'enregistrement de référence à Montréal",
@@ -359,6 +362,7 @@
       'idx.fName':        'Prénom',
       'idx.lName':        'Nom de famille',
       'idx.formEmail':    'Email',
+      'idx.formPhone':    'Téléphone (facultatif)',
       'idx.formSvc':      'Service',
       'idx.svcDefault':   'Choisir un service...',
       'idx.svcRec':       'Enregistrement',
@@ -564,6 +568,11 @@
     document.documentElement.lang = lang;
     localStorage.setItem('az_lang', lang);
   }
+
+  /* Translate one key into the current language */
+  window.t = function (key) {
+    return T[document.documentElement.lang === 'fr' ? 'fr' : 'en'][key];
+  };
 
   /* Re-apply the saved language to content added after page load */
   window.applyLang = function () {
