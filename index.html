@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AZ Music Studios — Recording Studio in Montreal</title>
-  <meta name="description" content="Montreal recording studio for pro recording, mixing, mastering & production. 20M+ streams, 5.0-star rated, founded 2016 by Anthony Zappavigna. Book a session.">
+  <meta name="description" content="Montreal recording studio for pro recording, mixing, mastering & production. 30M+ streams, 5.0-star rated, founded 2016 by Anthony Zappavigna. Book a session.">
   <meta property="og:title" content="AZ Music Studios — Recording Studio in Montreal">
-  <meta property="og:description" content="Pro recording, mixing, mastering & production. 20M+ streams, 5-star rated.">
+  <meta property="og:description" content="Pro recording, mixing, mastering & production. 30M+ streams, 5-star rated.">
   <meta property="og:image" content="https://www.azmusicstudios.com/Images/Wide%202.jpg">
   <meta property="og:url" content="https://www.azmusicstudios.com/">
   <meta property="og:type" content="website">
@@ -561,7 +561,7 @@
             <div class="w-5 h-5 rounded-full bg-brand-red/20 flex items-center justify-center flex-shrink-0 mt-0.5">
               <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
-            <span class="font-body text-white/70 text-sm" data-i18n="idx.feat3">Over 20 million streams worldwide</span>
+            <span class="font-body text-white/70 text-sm" data-i18n="idx.feat3">Over 30 million streams worldwide</span>
           </li>
         </ul>
 
@@ -823,7 +823,7 @@
       <div class="artist-card"><img loading="lazy" decoding="async" src="Images/Artists/Lemind.jpg" alt="LeMind" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">LeMind</span></div>
       <div class="artist-card"><img loading="lazy" decoding="async" src="Images/Artists/Lilou.jpeg" alt="Lilou Morin" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Lilou Morin</span></div>
       <div class="artist-card"><img loading="lazy" decoding="async" src="Images/Artists/Lydia.jpeg" alt="Lydia Blouin" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Lydia Blouin</span></div>
-      <div class="artist-card"><img loading="lazy" decoding="async" src="Images/Artists/Maeva.jpeg" alt="Maeva Grelet" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Maeva Grelet</span></div>
+      <div class="artist-card"><img loading="lazy" decoding="async" src="Images/Artists/Maeva.jpeg" alt="Maëva Grelet" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Maëva Grelet</span></div>
       <div class="artist-card"><img loading="lazy" decoding="async" src="Images/Artists/Og.jpeg" alt="Og Cyrus" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Og Cyrus</span></div>
       <div class="artist-card"><img loading="lazy" decoding="async" src="Images/Artists/Raccoon.png" alt="Racoon" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Racoon</span></div>
       <div class="artist-card"><img loading="lazy" decoding="async" src="Images/Artists/Reney.jpeg" alt="Reney Ray" class="artist-photo"><div class="artist-overlay"></div><span class="artist-name">Reney Ray</span></div>
@@ -1297,7 +1297,7 @@
         <span data-i18n="idx.modalBook">Book This Service</span>
         <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
-      <p class="text-center font-body text-white/30 text-xs mt-3"><span data-i18n="idx.modalNote">Rates are negotiable — contact us for custom packages.</span></p>
+      <p class="text-center font-body text-white/30 text-xs mt-3"><span data-i18n="idx.modalNote">All prices in CAD. Rates are negotiable — contact us for custom packages.</span></p>
     </div>
   </div>
 
@@ -1309,43 +1309,47 @@
 
     const ratesData = {
       recording: {
+        key: 'rates.rec',
         label: 'Recording',
         title: 'RECORDING\nRATES',
         rates: [
-          { name: 'Hourly Rate (2h minimum)', price: '$80 / hr' },
-          { name: 'Half Day (4 hrs)',          price: '$300' },
-          { name: 'Full Day (8 hrs)',          price: '$600' },
-          { name: 'Block Booking',             price: 'Contact us' },
+          { name: 'Hourly Rate (2h minimum)', nameKey: 'rates.hourly', price: '$80 / hr', priceKey: 'rates.pHour' },
+          { name: 'Half Day (4 hrs)',          nameKey: 'rates.half', price: '$300', priceKey: 'rates.pHalf' },
+          { name: 'Full Day (8 hrs)',          nameKey: 'rates.full', price: '$600', priceKey: 'rates.pFull' },
+          { name: 'Block Booking',             nameKey: 'rates.block', price: 'Contact us', priceKey: 'svc.contactUs' },
         ]
       },
       mixing: {
+        key: 'rates.mix',
         label: 'Mixing',
         title: 'MIXING\nRATES',
         rates: [
-          { name: 'Single (Mastering included)', price: '$250' },
-          { name: 'EP (up to 6 songs)',          price: 'Contact us' },
-          { name: 'Album (7+ songs)',             price: 'Contact us' },
-          { name: 'Stems included',              price: 'Contact us' },
+          { name: 'Single (Mastering included)', nameKey: 'rates.mixSingle', price: '$250 – $500', priceKey: 'rates.pMix' },
+          { name: 'EP (up to 6 songs)',          nameKey: 'rates.ep', price: 'Contact us', priceKey: 'svc.contactUs' },
+          { name: 'Album (7+ songs)',             nameKey: 'rates.album', price: 'Contact us', priceKey: 'svc.contactUs' },
+          { name: 'Stems included',              nameKey: 'rates.stems', price: 'Contact us', priceKey: 'svc.contactUs' },
         ]
       },
       mastering: {
+        key: 'rates.master',
         label: 'Mastering',
         title: 'MASTERING\nRATES',
         rates: [
-          { name: 'Single',             price: '$100 / track' },
-          { name: 'EP (up to 6 songs)', price: 'Contact us' },
-          { name: 'Album (7+ songs)',    price: 'Contact us' },
-          { name: 'Stem Mastering',     price: 'Contact us' },
+          { name: 'Single',             nameKey: 'rates.single', price: '$100 / track', priceKey: 'rates.pMaster' },
+          { name: 'EP (up to 6 songs)', nameKey: 'rates.ep', price: 'Contact us', priceKey: 'svc.contactUs' },
+          { name: 'Album (7+ songs)',    nameKey: 'rates.album', price: 'Contact us', priceKey: 'svc.contactUs' },
+          { name: 'Stem Mastering',     nameKey: 'rates.stemMaster', price: 'Contact us', priceKey: 'svc.contactUs' },
         ]
       },
       production: {
+        key: 'rates.prod',
         label: 'Production',
         title: 'PRODUCTION\nRATES',
         rates: [
-          { name: 'Beat Lease',      price: 'Contact us' },
-          { name: 'Exclusive Beat',  price: 'Contact us' },
-          { name: 'Full Production', price: 'Contact us' },
-          { name: 'Co-Production',   price: 'Contact us' },
+          { name: 'Beat Lease',      nameKey: 'rates.lease', price: 'Contact us', priceKey: 'svc.contactUs' },
+          { name: 'Exclusive Beat',  nameKey: 'rates.exclusive', price: 'Contact us', priceKey: 'svc.contactUs' },
+          { name: 'Full Production', nameKey: 'rates.fullProd', price: '$1,000 – $1,500', priceKey: 'rates.pProd' },
+          { name: 'Co-Production',   nameKey: 'rates.coProd', price: 'Contact us', priceKey: 'svc.contactUs' },
         ]
       }
     };
@@ -1355,16 +1359,19 @@
       const modal = document.getElementById('rates-modal');
       const panel = document.getElementById('modal-panel');
 
+      document.getElementById('modal-label').setAttribute('data-i18n', data.key + 'Label');
+      document.getElementById('modal-title').setAttribute('data-i18n', data.key + 'Title');
       document.getElementById('modal-label').textContent = data.label + ' Rates';
       document.getElementById('modal-title').innerHTML = data.title.replace('\n', '<br/>');
 
       const list = document.getElementById('modal-rates');
       list.innerHTML = data.rates.map(r => `
         <li class="flex items-center justify-between py-3" style="border-bottom: 1px solid rgba(255,255,255,0.06);">
-          <span class="font-body text-white/70 text-sm">${r.name}</span>
-          <span class="font-heading text-sm font-semibold text-brand-red">${r.price}</span>
+          <span class="font-body text-white/70 text-sm" data-i18n="${r.nameKey}">${r.name}</span>
+          <span class="font-heading text-sm font-semibold text-brand-red" data-i18n="${r.priceKey}">${r.price}</span>
         </li>
       `).join('');
+      if (document.documentElement.lang === 'fr') window.applyLang();
 
       modal.style.opacity = '1';
       modal.style.pointerEvents = 'auto';

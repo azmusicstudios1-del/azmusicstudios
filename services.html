@@ -168,6 +168,8 @@
       box-shadow: 0 12px 40px rgba(0,0,0,0.4);
       border-color: rgba(232,37,44,0.2);
     }
+    .price-range { white-space: nowrap; }
+    @media (min-width: 1024px) { .pricing-card .price-range { font-size: clamp(1.5rem, 2.3vw, 2rem); } }
   </style>
 </head>
 <body class="bg-brand-dark font-body text-white overflow-x-hidden">
@@ -264,7 +266,7 @@
         SERVICES &amp;<br/><span class="text-brand-red">RATES</span>
       </h1>
       <p class="font-body text-white/55 text-lg max-w-xl mx-auto" style="line-height:1.75;">
-        Professional recording, mixing, mastering, and production — all under one roof. No hidden fees.
+        Professional recording, mixing, mastering, and production — all under one roof. No hidden fees. All prices in CAD.
       </p>
     </div>
   </section>
@@ -288,22 +290,22 @@
           <div class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-brand-red mb-2" data-i18n="svc.recLabel">Recording</div>
 
           <!-- Price -->
-          <div class="font-display text-4xl text-white mb-1" style="letter-spacing:-0.02em;">$80<span class="text-white/40 text-xl font-body font-normal">/hr</span></div>
+          <div class="font-display text-4xl text-white mb-1" style="letter-spacing:-0.02em;" data-i18n="svc.recPrice">$80<span class="text-white/40 text-xl font-body font-normal">/hr</span></div>
           <div class="font-body text-white/40 text-xs mb-6" style="border-bottom: 1px solid rgba(255,255,255,0.07); padding-bottom: 20px;"><span data-i18n="svc.recMin">2 hour minimum</span></div>
 
           <!-- Benefits -->
           <div class="space-y-3 flex-1 mb-8">
             <div class="flex items-center gap-3">
               <div class="benefit-check"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-              <span class="font-body text-white/65 text-sm">Hourly — $80/h</span>
+              <span class="font-body text-white/65 text-sm" data-i18n="svc.recHourly">Hourly — $80/h</span>
             </div>
             <div class="flex items-center gap-3">
               <div class="benefit-check"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-              <span class="font-body text-white/65 text-sm">Half day — $300</span>
+              <span class="font-body text-white/65 text-sm" data-i18n="svc.recHalf">Half day — $300</span>
             </div>
             <div class="flex items-center gap-3">
               <div class="benefit-check"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-              <span class="font-body text-white/65 text-sm">Full day — $600</span>
+              <span class="font-body text-white/65 text-sm" data-i18n="svc.recFull">Full day — $600</span>
             </div>
             <div class="flex items-center gap-3">
               <div class="benefit-check"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
@@ -347,21 +349,21 @@
           </div>
 
           <div class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-brand-red mb-2" data-i18n="svc.mixLabel">Mixing</div>
-          <div class="font-display text-4xl text-white mb-1" style="letter-spacing:-0.02em;">$250</div>
+          <div class="font-display text-4xl text-white mb-1 price-range" style="letter-spacing:-0.02em;" data-i18n="svc.mixPrice">$250–500</div>
           <div class="font-body text-white/40 text-xs mb-6" style="border-bottom: 1px solid rgba(232,37,44,0.15); padding-bottom: 20px;" data-i18n="svc.mixPer">per single</div>
 
           <div class="space-y-3 flex-1 mb-8">
             <div class="flex items-center gap-3">
               <div class="benefit-check"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-              <span class="font-body text-white/65 text-sm">Single — $250</span>
+              <span class="font-body text-white/65 text-sm" data-i18n="svc.mixSingle">Single — $250 to $500</span>
             </div>
             <div class="flex items-center gap-3">
               <div class="benefit-check"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-              <span class="font-body text-white/65 text-sm">Mastering included</span>
+              <span class="font-body text-white/65 text-sm" data-i18n="svc.mixMaster">Mastering included</span>
             </div>
             <div class="flex items-center gap-3">
               <div class="benefit-check"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-              <span class="font-body text-white/65 text-sm">EP / Album — Contact us</span>
+              <span class="font-body text-white/65 text-sm" data-i18n="svc.epAlbum">EP / Album — Contact us</span>
             </div>
             <div class="flex items-center gap-3">
               <div class="benefit-check"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
@@ -387,17 +389,17 @@
           </div>
 
           <div class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-brand-red mb-2" data-i18n="svc.masterLabel">Mastering</div>
-          <div class="font-display text-4xl text-white mb-1" style="letter-spacing:-0.02em;">$100</div>
-          <div class="font-body text-white/40 text-xs mb-6" style="border-bottom: 1px solid rgba(255,255,255,0.07); padding-bottom: 20px;">per single</div>
+          <div class="font-display text-4xl text-white mb-1" style="letter-spacing:-0.02em;" data-i18n="svc.masterPrice">$100</div>
+          <div class="font-body text-white/40 text-xs mb-6" style="border-bottom: 1px solid rgba(255,255,255,0.07); padding-bottom: 20px;" data-i18n="svc.masterPer">per single</div>
 
           <div class="space-y-3 flex-1 mb-8">
             <div class="flex items-center gap-3">
               <div class="benefit-check"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-              <span class="font-body text-white/65 text-sm">Single — $100</span>
+              <span class="font-body text-white/65 text-sm" data-i18n="svc.masterSingle">Single — $100</span>
             </div>
             <div class="flex items-center gap-3">
               <div class="benefit-check"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-              <span class="font-body text-white/65 text-sm">EP / Album — Contact us</span>
+              <span class="font-body text-white/65 text-sm" data-i18n="svc.epAlbum">EP / Album — Contact us</span>
             </div>
             <div class="flex items-center gap-3">
               <div class="benefit-check"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
@@ -409,11 +411,11 @@
             </div>
             <div class="flex items-center gap-3">
               <div class="benefit-x"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M3 3l6 6M9 3l-6 6" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" stroke-linecap="round"/></svg></div>
-              <span class="font-body text-white/35 text-sm">Custom packages — Contact us</span>
+              <span class="font-body text-white/35 text-sm" data-i18n="svc.masterCustom">Custom packages — Contact us</span>
             </div>
             <div class="flex items-center gap-3">
               <div class="benefit-x"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M3 3l6 6M9 3l-6 6" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" stroke-linecap="round"/></svg></div>
-              <span class="font-body text-white/35 text-sm">Vinyl prep — Contact us</span>
+              <span class="font-body text-white/35 text-sm" data-i18n="svc.masterVinyl">Vinyl prep — Contact us</span>
             </div>
           </div>
 
@@ -427,7 +429,7 @@
           </div>
 
           <div class="font-heading text-xs font-semibold tracking-[0.18em] uppercase text-brand-red mb-2" data-i18n="svc.prodLabel">Production</div>
-          <div class="font-display text-4xl text-white mb-1" style="letter-spacing:-0.02em;">Custom</div>
+          <div class="font-display text-4xl text-white mb-1 price-range" style="letter-spacing:-0.02em;" data-i18n="svc.prodPrice">$1,000–1,500</div>
           <div class="font-body text-white/40 text-xs mb-6" style="border-bottom: 1px solid rgba(255,255,255,0.07); padding-bottom: 20px;"><span data-i18n="svc.prodPer">tailored to your project</span></div>
 
           <div class="space-y-3 flex-1 mb-8">
@@ -445,15 +447,15 @@
             </div>
             <div class="flex items-center gap-3">
               <div class="benefit-check"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-              <span class="font-body text-white/65 text-sm">Rates — Contact us</span>
+              <span class="font-body text-white/65 text-sm" data-i18n="svc.prodFull">Full production — $1,000 to $1,500</span>
             </div>
             <div class="flex items-center gap-3">
               <div class="benefit-check"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-              <span class="font-body text-white/65 text-sm">EP / Album — Contact us</span>
+              <span class="font-body text-white/65 text-sm" data-i18n="svc.epAlbum">EP / Album — Contact us</span>
             </div>
             <div class="flex items-center gap-3">
               <div class="benefit-check"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#E8252C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-              <span class="font-body text-white/65 text-sm">Mix &amp; master — Contact us</span>
+              <span class="font-body text-white/65 text-sm" data-i18n="svc.prodMix">Mix &amp; master — Contact us</span>
             </div>
           </div>
 
@@ -487,19 +489,19 @@
         <div class="reveal delay-1 addon-card">
           <div class="font-heading text-sm font-semibold text-white mb-1"><span data-i18n="svc.vidLabel">Music Video / Reels</span></div>
           <div class="font-body text-white/40 text-xs mb-3"><span data-i18n="svc.vidDesc">Professional video production</span></div>
-          <div class="font-display text-2xl text-brand-red" style="letter-spacing:-0.01em;">Contact us</div>
+          <div class="font-display text-2xl text-brand-red" style="letter-spacing:-0.01em;" data-i18n="svc.contactUs">Contact us</div>
         </div>
 
         <div class="reveal delay-2 addon-card">
           <div class="font-heading text-sm font-semibold text-white mb-1"><span data-i18n="svc.beatLabel">Instrumental / Beat</span></div>
           <div class="font-body text-white/40 text-xs mb-3"><span data-i18n="svc.beatDesc">Custom beat production</span></div>
-          <div class="font-display text-2xl text-brand-red" style="letter-spacing:-0.01em;">Contact us</div>
+          <div class="font-display text-2xl text-brand-red" style="letter-spacing:-0.01em;" data-i18n="svc.contactUs">Contact us</div>
         </div>
 
         <div class="reveal delay-3 addon-card">
           <div class="font-heading text-sm font-semibold text-white mb-1"><span data-i18n="svc.rushLabel">Rush Delivery</span></div>
           <div class="font-body text-white/40 text-xs mb-3"><span data-i18n="svc.rushDesc">24–48 hr turnaround</span></div>
-          <div class="font-display text-2xl text-brand-red" style="letter-spacing:-0.01em;">Contact us</div>
+          <div class="font-display text-2xl text-brand-red" style="letter-spacing:-0.01em;" data-i18n="svc.contactUs">Contact us</div>
         </div>
 
       </div>
