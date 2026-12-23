@@ -101,6 +101,8 @@ for (const page of Object.keys(META)) {
     return { html: '<!DOCTYPE html>\n' + d.documentElement.outerHTML + '\n', missing };
   }, fs.readFileSync(ROOT + file, 'utf8'), T.fr, T.en, texts, META[page], LD, enUrl, frUrl);
   res.missing.forEach(m => same.add(m));
+  // The home page also answers at /fr (no slash), so its links must not be relative
+  if (page === 'index') res.html = res.html.replace(/href="((?:tutorials\/)?[\w-]+\.html)/g, 'href="/fr/$1');
   const out = res.html
     .replace(/(["'(`]|&quot;)(?:\.\.\/)?(Images|Brand_assets|Video|audio)\//g, '$1/$2/')
     .replace(/src="(?:\.\.\/)?(lang|site)\.js"/g, 'src="/$1.js"');
