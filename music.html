@@ -409,14 +409,14 @@
         <p class="font-body text-white/40 text-sm mb-6" style="line-height:1.7;"><span data-i18n="footer.desc">New releases, studio news, and exclusive content — straight to your inbox.</span></p>
         <form id="mail-form" class="flex gap-2 max-w-sm mx-auto"
               onsubmit="handleNewsletter(event)">
-          <input type="email" placeholder="your@email.com" required
+          <input type="email" placeholder="your@email.com" data-i18n-ph="ph.email" required
             class="flex-1 px-4 py-3 rounded font-body text-sm text-white placeholder-white/30 focus:outline-none"
             style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);transition:border-color 0.2s ease;"
             onfocus="this.style.borderColor='#E8252C'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'" />
           <button type="submit"
             class="px-5 py-3 bg-brand-red text-white font-heading font-semibold text-sm rounded hover:opacity-90"
             style="transition:opacity 0.2s ease;box-shadow:0 4px 20px rgba(232,37,44,0.3);flex-shrink:0;">
-            Subscribe
+            <span data-i18n="footer.sub">Subscribe</span>
           </button>
         </form>
         <p id="subscribe-msg" class="font-body text-xs mt-3 text-brand-red" style="display:none;"><span data-i18n="footer.subMsg">You're on the list!</span></p>
