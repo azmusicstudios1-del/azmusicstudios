@@ -75,6 +75,17 @@
       'idx.andMore':      'and many more',
       /* INDEX — reviews */
       'idx.revLabel':     'Client Reviews',
+      // Before / after player
+      'ba.label': "Before / After",
+      'ba.title': "HEAR THE DIFFERENCE",
+      'ba.sub': "Press play, then switch between the raw recording and the finished song.",
+      'ba.folk': "Folk Rock",
+      'ba.pop': "Pop",
+      'ba.rap': "Rap",
+      'ba.before': "Before",
+      'ba.after': "After",
+      'ba.note': "Both versions play in sync, so you can switch at any moment.",
+      'ba.err': "The audio could not load. Please try again.",
       'idx.revTitle':     'SEE WHAT OUR CLIENTS HAVE TO SAY',
       /* INDEX — contact */
       'idx.ctaLabel':     'Get In Touch',
@@ -376,6 +387,17 @@
       'idx.andMore':      "et bien d'autres",
       /* INDEX — reviews */
       'idx.revLabel':     'Avis clients',
+      // Before / after player
+      'ba.label': "Avant / Après",
+      'ba.title': "ÉCOUTEZ LA DIFFÉRENCE",
+      'ba.sub': "Lancez la lecture, puis passez de l'enregistrement brut à la chanson terminée.",
+      'ba.folk': "Folk rock",
+      'ba.pop': "Pop",
+      'ba.rap': "Rap",
+      'ba.before': "Avant",
+      'ba.after': "Après",
+      'ba.note': "Les deux versions jouent en même temps : vous pouvez changer à tout moment.",
+      'ba.err': "L'audio n'a pas pu charger. Veuillez réessayer.",
       'idx.revTitle':     'CE QUE NOS CLIENTS DISENT',
       /* INDEX — contact */
       'idx.ctaLabel':     'Contactez-nous',
