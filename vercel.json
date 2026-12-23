@@ -1,11 +1,70 @@
 {
+  "redirects": [
+    {"source": "/mixing-services-in-montreal/", "destination": "/services.html", "permanent": true},
+    {"source": "/mixing-services-in-montreal", "destination": "/services.html", "permanent": true},
+    {"source": "/mastering-services-in-montreal/", "destination": "/services.html", "permanent": true},
+    {"source": "/mastering-services-in-montreal", "destination": "/services.html", "permanent": true},
+    {"source": "/music-production-in-montreal/", "destination": "/services.html", "permanent": true},
+    {"source": "/music-production-in-montreal", "destination": "/services.html", "permanent": true},
+    {"source": "/music-studio-services-in-montreal/", "destination": "/services.html", "permanent": true},
+    {"source": "/music-studio-services-in-montreal", "destination": "/services.html", "permanent": true},
+    {"source": "/recording-studio-in-montreal/", "destination": "/services.html", "permanent": true},
+    {"source": "/recording-studio-in-montreal", "destination": "/services.html", "permanent": true},
+    {"source": "/services-2/", "destination": "/services.html", "permanent": true},
+    {"source": "/services-2", "destination": "/services.html", "permanent": true},
+    {"source": "/beatmaking-mixing-mastering/", "destination": "/services.html", "permanent": true},
+    {"source": "/beatmaking-mixing-mastering", "destination": "/services.html", "permanent": true},
+    {"source": "/music-videos-in-montreal/", "destination": "/films.html", "permanent": true},
+    {"source": "/music-videos-in-montreal", "destination": "/films.html", "permanent": true},
+    {"source": "/equipment/", "destination": "/studio.html", "permanent": true},
+    {"source": "/equipment", "destination": "/studio.html", "permanent": true},
+    {"source": "/about/", "destination": "/about.html", "permanent": true},
+    {"source": "/about", "destination": "/about.html", "permanent": true},
+    {"source": "/about-us/", "destination": "/about.html", "permanent": true},
+    {"source": "/about-us", "destination": "/about.html", "permanent": true},
+    {"source": "/contact-us/", "destination": "/contact.html", "permanent": true},
+    {"source": "/contact-us", "destination": "/contact.html", "permanent": true},
+    {"source": "/blog/", "destination": "/", "permanent": true},
+    {"source": "/blog", "destination": "/", "permanent": true},
+    {"source": "/looking-for-a-recording-studio-in-montreal/", "destination": "/", "permanent": true},
+    {"source": "/looking-for-a-recording-studio-in-montreal", "destination": "/", "permanent": true},
+    {"source": "/tips-to-find-the-best-recording-studio-in-montreal/", "destination": "/", "permanent": true},
+    {"source": "/tips-to-find-the-best-recording-studio-in-montreal", "destination": "/", "permanent": true},
+    {"source": "/how-to-select-the-right-recording-studio-in-montreal/", "destination": "/", "permanent": true},
+    {"source": "/how-to-select-the-right-recording-studio-in-montreal", "destination": "/", "permanent": true},
+    {"source": "/factors-to-consider-when-choosing-a-recording-studio-in-montreal/", "destination": "/", "permanent": true},
+    {"source": "/factors-to-consider-when-choosing-a-recording-studio-in-montreal", "destination": "/", "permanent": true},
+    {"source": "/components-to-use-when-choosing-recording-studio-in-montreal/", "destination": "/", "permanent": true},
+    {"source": "/components-to-use-when-choosing-recording-studio-in-montreal", "destination": "/", "permanent": true},
+    {"source": "/points-to-use-when-selecting-a-recording-studio-in-montreal/", "destination": "/", "permanent": true},
+    {"source": "/points-to-use-when-selecting-a-recording-studio-in-montreal", "destination": "/", "permanent": true},
+    {"source": "/what-to-look-for-when-choosing-a-music-recording-studios-in-montreal/", "destination": "/", "permanent": true},
+    {"source": "/what-to-look-for-when-choosing-a-music-recording-studios-in-montreal", "destination": "/", "permanent": true},
+    {"source": "/what-to-contemplate-on-when-choosing-a-recording-studio/", "destination": "/", "permanent": true},
+    {"source": "/what-to-contemplate-on-when-choosing-a-recording-studio", "destination": "/", "permanent": true},
+    {"source": "/how-to-go-about-finding-the-best-recording-services-in-montreal/", "destination": "/", "permanent": true},
+    {"source": "/how-to-go-about-finding-the-best-recording-services-in-montreal", "destination": "/", "permanent": true},
+    {"source": "/things-to-examine-when-finding-a-music-recording-services-in-montreal/", "destination": "/", "permanent": true},
+    {"source": "/things-to-examine-when-finding-a-music-recording-services-in-montreal", "destination": "/", "permanent": true},
+    {"source": "/(.*)hints-for-choosing-the-best-recording-studio-in-montreal/", "destination": "/", "permanent": true},
+    {"source": "/(.*)hints-for-choosing-the-best-recording-studio-in-montreal", "destination": "/", "permanent": true}
+  ],
   "headers": [
     {
       "source": "/(.*)\\.html",
       "headers": [
-        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" },
-        { "key": "Pragma", "value": "no-cache" },
-        { "key": "Expires", "value": "0" }
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        },
+        {
+          "key": "Pragma",
+          "value": "no-cache"
+        },
+        {
+          "key": "Expires",
+          "value": "0"
+        }
       ]
     }
   ]
