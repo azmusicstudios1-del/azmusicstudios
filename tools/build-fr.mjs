@@ -11,6 +11,7 @@ const SITE = 'https://www.azmusicstudios.com/';
 const META = {
   index: ["Studio d'enregistrement à Montréal | AZ Music Studios", "Studio d'enregistrement à Montréal-Nord : enregistrement, mixage, mastering et production musicale. Plus de 30 millions d'écoutes, note de 5,0. Réservez une session."],
   services: ['Enregistrement, mixage et mastering à Montréal : tarifs | AZ Music Studios', "Services et tarifs d'AZ Music Studios à Montréal : enregistrement, mixage, mastering et production musicale. Consultez les prix et réservez votre session."],
+  'mixing-mastering': ['Mixage et mastering à Montréal et en ligne | AZ Music Studios', "Mixage et mastering professionnels par Anthony Zappavigna à Montréal. 250 à 500 $ par chanson, mastering et 3 révisions inclus. Envoyez vos fichiers d'où vous êtes."],
   about: ["À propos du studio | AZ Music Studios Montréal", "AZ Music Studios a été fondé à Montréal en 2016 par Anthony Zappavigna, producteur, auteur-compositeur et ingénieur du son. Plus de 30 millions d'écoutes."],
   studio: ["Le studio : équipement et régie | AZ Music Studios Montréal", "Visitez AZ Music Studios à Montréal : préamplis Neve, micro Neumann U87, équipement UAD, régie traitée acoustiquement et cabine d'enregistrement."],
   music: ['Musique produite à Montréal | AZ Music Studios', "Écoutez la musique enregistrée, mixée et produite chez AZ Music Studios à Montréal : pop, rock, R&B, EDM, folk et rap. Sur Spotify."],
@@ -21,6 +22,9 @@ const META = {
   'tutorials/vocal-chain': ['Comment mixer une voix : ma chaîne vocale complète | AZ Music Studios', "La chaîne vocale exacte que j'utilise chez AZ Music Studios : Melodyne, compression 1176 et LA-2A, Pultec, Saturn, soothe2 et réverbération, plugin par plugin."],
 };
 const LD = {
+  'Mixing and mastering': 'Mixage et mastering',
+  'Mixing': 'Mixage',
+  'Online and in-studio mixing and mastering for singles, EPs and albums, by producer and engineer Anthony Zappavigna in Montreal.': "Mixage et mastering en ligne ou au studio, pour un single, un EP ou un album, par le producteur et ingénieur du son Anthony Zappavigna à Montréal.",
   'Professional recording, mixing, mastering and music production studio in Montreal, founded in 2016 by producer and engineer Anthony Zappavigna.': "Studio professionnel d'enregistrement, de mixage, de mastering et de production musicale à Montréal, fondé en 2016 par le producteur et ingénieur du son Anthony Zappavigna.",
   'The Foundation Course': 'Le cours Fondation',
   '4 two-hour one-on-one classes covering recording, mixing, mastering, Logic and Ableton, plugins and gear. In person in Montreal or online via Zoom.': "4 cours de deux heures en tête-à-tête : enregistrement, mixage, mastering, Logic et Ableton, plugins et équipement. En personne à Montréal ou en ligne sur Zoom.",
@@ -94,7 +98,7 @@ for (const page of Object.keys(META)) {
       const strip = x => { const e = d.createElement('div'); e.innerHTML = x; return e.textContent.replace(/\s+/g, ' ').trim(); };
       const back = {}; Object.keys(en).forEach(k => { if (/^cnt\.[qa]\d/.test(k)) back[strip(en[k])] = strip(fr[k]); });
       const walk = o => { for (const k in o) { if (typeof o[k] === 'object') walk(o[k]); else if (['name', 'description', 'text', 'headline'].includes(k)) { const q = strip(o[k]); if (LD[q] || back[q]) o[k] = LD[q] || back[q]; else if (q.length > 25) missing.push('LD ' + q.slice(0, 60)); } else if (k === 'mainEntityOfPage') o[k] = frUrl; } };
-      const o = JSON.parse(s.textContent); walk(o); if (o['@type'] !== 'LocalBusiness') o.inLanguage = 'fr';
+      const o = JSON.parse(s.textContent); walk(o); if (o['@type'] === 'Service') o.url = frUrl; else if (o['@type'] !== 'LocalBusiness') o.inLanguage = 'fr';
       s.textContent = '\n' + JSON.stringify(o, null, 2) + '\n  ';
     });
     d.querySelectorAll('a.lang-btn').forEach(a => { a.setAttribute('href', new URL(enUrl).pathname); a.setAttribute('hreflang', 'en'); a.setAttribute('lang', 'en'); a.setAttribute('aria-label', 'English version'); a.textContent = 'EN'; });
