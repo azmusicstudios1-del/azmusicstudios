@@ -12,6 +12,7 @@ const META = {
   index: ["Studio d'enregistrement à Montréal | AZ Music Studios", "Studio d'enregistrement à Montréal-Nord : enregistrement, mixage, mastering et production musicale. Plus de 30 millions d'écoutes, note de 5,0. Réservez une session."],
   services: ['Enregistrement, mixage et mastering à Montréal : tarifs | AZ Music Studios', "Services et tarifs d'AZ Music Studios à Montréal : enregistrement, mixage, mastering et production musicale. Consultez les prix et réservez votre session."],
   'mixing-mastering': ['Mixage et mastering à Montréal et en ligne | AZ Music Studios', "Mixage et mastering professionnels par Anthony Zappavigna à Montréal. 250 à 500 $ par chanson, mastering et 3 révisions inclus. Envoyez vos fichiers d'où vous êtes."],
+  online: ['Mixage, mastering et production en ligne | AZ Music Studios', "Travaillez à distance avec le producteur et ingénieur Anthony Zappavigna : mixage, mastering ou production complète. Plus de 30 millions d'écoutes, note de 5,0."],
   about: ["À propos du studio | AZ Music Studios Montréal", "AZ Music Studios a été fondé à Montréal en 2016 par Anthony Zappavigna, producteur, auteur-compositeur et ingénieur du son. Plus de 30 millions d'écoutes."],
   studio: ["Le studio : équipement et régie | AZ Music Studios Montréal", "Visitez AZ Music Studios à Montréal : préamplis Neve, micro Neumann U87, équipement UAD, régie traitée acoustiquement et cabine d'enregistrement."],
   music: ['Musique produite à Montréal | AZ Music Studios', "Écoutez la musique enregistrée, mixée et produite chez AZ Music Studios à Montréal : pop, rock, R&B, EDM, folk et rap. Sur Spotify."],
@@ -22,6 +23,8 @@ const META = {
   'tutorials/vocal-chain': ['Comment mixer une voix : ma chaîne vocale complète | AZ Music Studios', "La chaîne vocale exacte que j'utilise chez AZ Music Studios : Melodyne, compression 1176 et LA-2A, Pultec, Saturn, soothe2 et réverbération, plugin par plugin."],
 };
 const LD = {
+  'Online mixing, mastering and production': 'Mixage, mastering et production en ligne',
+  'Remote mixing, mastering and music production for artists anywhere, by producer and engineer Anthony Zappavigna in Montreal.': "Mixage, mastering et production musicale à distance, pour les artistes de partout, par le producteur et ingénieur du son Anthony Zappavigna à Montréal.",
   'Mixing and mastering': 'Mixage et mastering',
   'Mixing': 'Mixage',
   'Online and in-studio mixing and mastering for singles, EPs and albums, by producer and engineer Anthony Zappavigna in Montreal.': "Mixage et mastering en ligne ou au studio, pour un single, un EP ou un album, par le producteur et ingénieur du son Anthony Zappavigna à Montréal.",

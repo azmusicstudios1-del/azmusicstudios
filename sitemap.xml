@@ -37,6 +37,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.azmusicstudios.com/mixing-mastering.html"/>
   </url>
   <url>
+    <loc>https://www.azmusicstudios.com/online.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.azmusicstudios.com/online.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.azmusicstudios.com/fr/online.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.azmusicstudios.com/online.html"/>
+  </url>
+  <url>
+    <loc>https://www.azmusicstudios.com/fr/online.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.azmusicstudios.com/online.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.azmusicstudios.com/fr/online.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.azmusicstudios.com/online.html"/>
+  </url>
+  <url>
     <loc>https://www.azmusicstudios.com/about.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.azmusicstudios.com/about.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.azmusicstudios.com/fr/about.html"/>
