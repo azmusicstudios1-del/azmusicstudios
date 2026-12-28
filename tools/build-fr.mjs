@@ -109,6 +109,8 @@ for (const page of Object.keys(META)) {
   }, fs.readFileSync(ROOT + file, 'utf8'), T.fr, T.en, texts, META[page], LD, enUrl, frUrl);
   res.missing.forEach(m => same.add(m));
   // The home page also answers at /fr (no slash), so its links must not be relative
+  // Tutorial screenshots still to come are commented out in English: leave them out of the French page
+  res.html = res.html.replace(/ *<!-- Screenshot \d: hidden[\s\S]*?-->\n/g, '');
   if (page === 'index') res.html = res.html.replace(/href="((?:tutorials\/)?[\w-]+\.html)/g, 'href="/fr/$1');
   const out = res.html
     .replace(/(["'(`]|&quot;)(?:\.\.\/)?(Images|Brand_assets|Video|audio)\//g, '$1/$2/')
